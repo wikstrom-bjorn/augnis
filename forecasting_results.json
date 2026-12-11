@@ -1,0 +1,329 @@
+{
+  "timestamp": "2026-12-11T14:13:24.393667+00:00",
+  "results": [
+    {
+      "question_id": "gdpr_fine_2024",
+      "model": "twil-8b-balanced:latest",
+      "with_augnis": false,
+      "prediction": 0.99,
+      "actual_outcome": true,
+      "brier_score": 0.00010000000000000018,
+      "analogs_used": [],
+      "reasoning": "",
+      "response_time_ms": 32926
+    },
+    {
+      "question_id": "gdpr_fine_2024",
+      "model": "twil-8b-balanced:latest",
+      "with_augnis": true,
+      "prediction": 0.6,
+      "actual_outcome": true,
+      "brier_score": 0.16000000000000003,
+      "analogs_used": [],
+      "reasoning": "",
+      "response_time_ms": 8707
+    },
+    {
+      "question_id": "nis2_sweden_delay",
+      "model": "twil-8b-balanced:latest",
+      "with_augnis": false,
+      "prediction": 0.99,
+      "actual_outcome": true,
+      "brier_score": 0.00010000000000000018,
+      "analogs_used": [],
+      "reasoning": "",
+      "response_time_ms": 64985
+    },
+    {
+      "question_id": "nis2_sweden_delay",
+      "model": "twil-8b-balanced:latest",
+      "with_augnis": true,
+      "prediction": 0.4,
+      "actual_outcome": true,
+      "brier_score": 0.36,
+      "analogs_used": [],
+      "reasoning": "",
+      "response_time_ms": 11105
+    },
+    {
+      "question_id": "gpt5_2024",
+      "model": "twil-8b-balanced:latest",
+      "with_augnis": false,
+      "prediction": 0.99,
+      "actual_outcome": false,
+      "brier_score": 0.9801,
+      "analogs_used": [],
+      "reasoning": "",
+      "response_time_ms": 16055
+    },
+    {
+      "question_id": "gpt5_2024",
+      "model": "twil-8b-balanced:latest",
+      "with_augnis": true,
+      "prediction": 0.4,
+      "actual_outcome": false,
+      "brier_score": 0.16000000000000003,
+      "analogs_used": [],
+      "reasoning": "",
+      "response_time_ms": 10293
+    },
+    {
+      "question_id": "eu_ai_office_2024",
+      "model": "twil-8b-balanced:latest",
+      "with_augnis": false,
+      "prediction": 0.99,
+      "actual_outcome": true,
+      "brier_score": 0.00010000000000000018,
+      "analogs_used": [],
+      "reasoning": "",
+      "response_time_ms": 42136
+    },
+    {
+      "question_id": "eu_ai_office_2024",
+      "model": "twil-8b-balanced:latest",
+      "with_augnis": true,
+      "prediction": 0.65,
+      "actual_outcome": true,
+      "brier_score": 0.12249999999999998,
+      "analogs_used": [],
+      "reasoning": "",
+      "response_time_ms": 16719
+    },
+    {
+      "question_id": "uk_ai_safety_bill_2024",
+      "model": "twil-8b-balanced:latest",
+      "with_augnis": false,
+      "prediction": 0.99,
+      "actual_outcome": false,
+      "brier_score": 0.9801,
+      "analogs_used": [],
+      "reasoning": "",
+      "response_time_ms": 31589
+    },
+    {
+      "question_id": "uk_ai_safety_bill_2024",
+      "model": "twil-8b-balanced:latest",
+      "with_augnis": true,
+      "prediction": 0.3,
+      "actual_outcome": false,
+      "brier_score": 0.09,
+      "analogs_used": [],
+      "reasoning": "",
+      "response_time_ms": 14989
+    },
+    {
+      "question_id": "china_ai_regulation_2024",
+      "model": "twil-8b-balanced:latest",
+      "with_augnis": false,
+      "prediction": 0.99,
+      "actual_outcome": true,
+      "brier_score": 0.00010000000000000018,
+      "analogs_used": [],
+      "reasoning": "",
+      "response_time_ms": 32888
+    },
+    {
+      "question_id": "china_ai_regulation_2024",
+      "model": "twil-8b-balanced:latest",
+      "with_augnis": true,
+      "prediction": 0.99,
+      "actual_outcome": true,
+      "brier_score": 0.00010000000000000018,
+      "analogs_used": [],
+      "reasoning": "",
+      "response_time_ms": 15538
+    },
+    {
+      "question_id": "fusion_milestone_2024",
+      "model": "twil-8b-balanced:latest",
+      "with_augnis": false,
+      "prediction": 0.99,
+      "actual_outcome": false,
+      "brier_score": 0.9801,
+      "analogs_used": [],
+      "reasoning": "",
+      "response_time_ms": 39759
+    },
+    {
+      "question_id": "fusion_milestone_2024",
+      "model": "twil-8b-balanced:latest",
+      "with_augnis": true,
+      "prediction": 0.1,
+      "actual_outcome": false,
+      "brier_score": 0.010000000000000002,
+      "analogs_used": [],
+      "reasoning": "",
+      "response_time_ms": 21630
+    },
+    {
+      "question_id": "gdpr_fine_2024",
+      "model": "qwen3.5:2b",
+      "with_augnis": false,
+      "prediction": 0.99,
+      "actual_outcome": true,
+      "brier_score": 0.00010000000000000018,
+      "analogs_used": [],
+      "reasoning": "",
+      "response_time_ms": 45444
+    },
+    {
+      "question_id": "gdpr_fine_2024",
+      "model": "qwen3.5:2b",
+      "with_augnis": true,
+      "prediction": 0.99,
+      "actual_outcome": true,
+      "brier_score": 0.00010000000000000018,
+      "analogs_used": [],
+      "reasoning": "",
+      "response_time_ms": 37905
+    },
+    {
+      "question_id": "nis2_sweden_delay",
+      "model": "qwen3.5:2b",
+      "with_augnis": false,
+      "prediction": 0.9,
+      "actual_outcome": true,
+      "brier_score": 0.009999999999999995,
+      "analogs_used": [],
+      "reasoning": "",
+      "response_time_ms": 19009
+    },
+    {
+      "question_id": "nis2_sweden_delay",
+      "model": "qwen3.5:2b",
+      "with_augnis": true,
+      "prediction": 0.4,
+      "actual_outcome": true,
+      "brier_score": 0.36,
+      "analogs_used": [],
+      "reasoning": "",
+      "response_time_ms": 38418
+    },
+    {
+      "question_id": "gpt5_2024",
+      "model": "qwen3.5:2b",
+      "with_augnis": false,
+      "prediction": 0.99,
+      "actual_outcome": false,
+      "brier_score": 0.9801,
+      "analogs_used": [],
+      "reasoning": "",
+      "response_time_ms": 40117
+    },
+    {
+      "question_id": "gpt5_2024",
+      "model": "qwen3.5:2b",
+      "with_augnis": true,
+      "prediction": 0.4,
+      "actual_outcome": false,
+      "brier_score": 0.16000000000000003,
+      "analogs_used": [],
+      "reasoning": "",
+      "response_time_ms": 38300
+    },
+    {
+      "question_id": "eu_ai_office_2024",
+      "model": "qwen3.5:2b",
+      "with_augnis": false,
+      "prediction": 0.99,
+      "actual_outcome": true,
+      "brier_score": 0.00010000000000000018,
+      "analogs_used": [],
+      "reasoning": "",
+      "response_time_ms": 39902
+    },
+    {
+      "question_id": "eu_ai_office_2024",
+      "model": "qwen3.5:2b",
+      "with_augnis": true,
+      "prediction": 0.99,
+      "actual_outcome": true,
+      "brier_score": 0.00010000000000000018,
+      "analogs_used": [],
+      "reasoning": "",
+      "response_time_ms": 38385
+    },
+    {
+      "question_id": "uk_ai_safety_bill_2024",
+      "model": "qwen3.5:2b",
+      "with_augnis": false,
+      "prediction": 0.99,
+      "actual_outcome": false,
+      "brier_score": 0.9801,
+      "analogs_used": [],
+      "reasoning": "",
+      "response_time_ms": 39869
+    },
+    {
+      "question_id": "uk_ai_safety_bill_2024",
+      "model": "qwen3.5:2b",
+      "with_augnis": true,
+      "prediction": 0.3,
+      "actual_outcome": false,
+      "brier_score": 0.09,
+      "analogs_used": [],
+      "reasoning": "",
+      "response_time_ms": 38793
+    },
+    {
+      "question_id": "china_ai_regulation_2024",
+      "model": "qwen3.5:2b",
+      "with_augnis": false,
+      "prediction": 0.99,
+      "actual_outcome": true,
+      "brier_score": 0.00010000000000000018,
+      "analogs_used": [],
+      "reasoning": "",
+      "response_time_ms": 40274
+    },
+    {
+      "question_id": "china_ai_regulation_2024",
+      "model": "qwen3.5:2b",
+      "with_augnis": true,
+      "prediction": 0.99,
+      "actual_outcome": true,
+      "brier_score": 0.00010000000000000018,
+      "analogs_used": [],
+      "reasoning": "",
+      "response_time_ms": 38747
+    },
+    {
+      "question_id": "fusion_milestone_2024",
+      "model": "qwen3.5:2b",
+      "with_augnis": false,
+      "prediction": 0.99,
+      "actual_outcome": false,
+      "brier_score": 0.9801,
+      "analogs_used": [],
+      "reasoning": "",
+      "response_time_ms": 8221
+    },
+    {
+      "question_id": "fusion_milestone_2024",
+      "model": "qwen3.5:2b",
+      "with_augnis": true,
+      "prediction": 0.99,
+      "actual_outcome": false,
+      "brier_score": 0.9801,
+      "analogs_used": [],
+      "reasoning": "",
+      "response_time_ms": 38646
+    }
+  ],
+  "summary": {
+    "twil-8b-balanced:latest": {
+      "n": 7,
+      "bare_brier": 0.4201,
+      "augnis_brier": 0.1289,
+      "delta": 0.2912,
+      "improvement_pct": 69.3
+    },
+    "qwen3.5:2b": {
+      "n": 7,
+      "bare_brier": 0.4215,
+      "augnis_brier": 0.2272,
+      "delta": 0.1943,
+      "improvement_pct": 46.1
+    }
+  }
+}
