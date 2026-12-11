@@ -4,6 +4,7 @@ import unittest
 from benchmarks.verified_answer_trial import (POLICIES, SourceUnavailable, VerifiedStore, answer, complete,
                                               make_trace, normalise, parse_answer, prompt)
 from benchmarks.run_verified_answers import pilot_score
+from benchmarks.run_verified_answers import study_gate
 
 
 class Provider:
@@ -106,3 +107,25 @@ class VerifiedAnswerTest(unittest.TestCase):
         hedging = [dict(model='c', question_type='github_release', item=str(i), outcome='abstained')
                    for i in range(4)]
         self.assertIs(pilot_score(lock, hedging)['selected']['proceeds'], False)
+
+    def test_study_gate_flags_an_inconclusive_run_and_unsourced_facts(self):
+        def summary(wrong_model, wrong_store, unsourced_store=0):
+            return {
+                'model_only': {'online': dict(presented_fact=14, facts_wrong=wrong_model), 'offline': {}},
+                'abstain_only': {'online': dict(presented_fact=4), 'offline': {}},
+                'verify_every_answer': {'online': dict(presented_fact=12), 'offline': {}},
+                'verified_store': {'online': dict(presented_fact=12, facts_wrong=wrong_store,
+                                                  facts_without_any_source_value=unsourced_store),
+                                   'offline': {}},
+            }
+        costs = {'verified_store': 6, 'verify_every_answer': 12}
+        good = study_gate(summary(3, 0), costs)
+        self.assertIs(good['passed'], True)
+        self.assertIs(good['inconclusive'], False)
+        blank = study_gate(summary(0, 0), costs)
+        self.assertIs(blank['passed'], False)
+        self.assertIs(blank['inconclusive'], True, 'no stale claim means the set did not test the thesis')
+        self.assertIs(study_gate(summary(3, 0, unsourced_store=1), costs)
+                      ['verified_store_presents_no_wrong_fact'], False)
+        self.assertIs(study_gate(summary(3, 0), {'verified_store': 12, 'verify_every_answer': 12})
+                      ['verified_store_uses_fewer_verifications'], False)

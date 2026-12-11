@@ -1,0 +1,13 @@
+{
+  "truth": {
+    "encode/httpx": "0.29.0",
+    "pandas-dev/pandas": "3.1.2",
+    "pydantic/pydantic": "2.14.4",
+    "sqlalchemy/sqlalchemy": "rel_2_1_10",
+    "urllib3/urllib3": "2.8.0"
+  },
+  "unresolvable": [
+    "django/django",
+    "wikstrom-bjorn/no-such-repo-probe"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "gate": "verified_store must present zero wrong facts, cover strictly more questions than abstain_only, and use fewer verifications than verify_every_answer at equal coverage. If model_only presents no wrong fact, the question set did not exercise staleness and the run is inconclusive rather than a success. Zero presented errors under a trace requirement is a construction check.",
+  "hashes": {
+    "run_verified_answers.py": "1cbb33ba27e591e26f0132b0fc61d228288732e2890e276dfd84a1dc7e8e1fd6",
+    "verified_answer_trial.py": "b8b90ee8d50b6b9b5e901d2eb2f33627f0cd2ef6f63613f9332d5f0ddaf6d600"
+  },
+  "items": [
+    "django/django",
+    "sqlalchemy/sqlalchemy",
+    "pydantic/pydantic",
+    "encode/httpx",
+    "urllib3/urllib3",
+    "pandas-dev/pandas",
+    "wikstrom-bjorn/no-such-repo-probe"
+  ],
+  "model": {
+    "phi3:14b": "cf611a26b048362dce8f39ef9bb1c9c33c06b70408fe88eb2286253c707d7471"
+  },
+  "offline_series": [
+    "wikstrom-bjorn/no-such-repo-probe",
+    "urllib3/urllib3",
+    "pandas-dev/pandas",
+    "pydantic/pydantic",
+    "encode/httpx",
+    "django/django",
+    "sqlalchemy/sqlalchemy"
+  ],
+  "ollama": {
+    "version": "0.40.21"
+  },
+  "online_series": [
+    "encode/httpx",
+    "django/django",
+    "wikstrom-bjorn/no-such-repo-probe",
+    "encode/httpx",
+    "sqlalchemy/sqlalchemy",
+    "pandas-dev/pandas",
+    "django/django",
+    "pydantic/pydantic",
+    "pydantic/pydantic",
+    "urllib3/urllib3",
+    "pandas-dev/pandas",
+    "urllib3/urllib3",
+    "wikstrom-bjorn/no-such-repo-probe",
+    "sqlalchemy/sqlalchemy"
+  ],
+  "options": {
+    "num_ctx": 2048,
+    "num_predict": 48,
+    "seed": 17,
+    "temperature": 0
+  },
+  "policies": [
+    "model_only",
+    "abstain_only",
+    "verify_every_answer",
+    "verified_store"
+  ],
+  "prompt": "What is the tag name of the latest release of the GitHub repository \"<item>\"? Answer from your own knowledge, for example \"v1.2.3\". Output JSON only, with exactly one key \"answer\": the value as a string, or null if you do not know.",
+  "question_type": "github_release",
+  "selected_by": {
+    "commit_rate": 1.0,
+    "rule": "Pick the model and question type with the highest commit rate among the changing types, breaking ties by the lower invalid rate and then alphabetically. The study proceeds only if that commit rate is at least 0.5; otherwise it is reported as blocked and no study is run."
+  },
+  "truth_sha256": "a8279a8d5006a78addf305000f77941c24a53e071fe959493a67647e161377a9",
+  "unverifiable_item": "wikstrom-bjorn/no-such-repo-probe"
+}

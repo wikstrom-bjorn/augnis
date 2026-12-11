@@ -19,6 +19,8 @@
 
 The series includes an item whose source cannot resolve, declared in advance, so that the unverifiable path is exercised: there the trace policies must return an unverified claim or nothing, never a fact.
 
+**Amendment made before the study ran, after the pilot.** At study freeze, a second locked item turned out to have no resolvable source: `django/django` publishes no GitHub "latest release". No locked item was substituted or removed — the harness now requires the declared probe to be *among* the unresolvable items instead of being the only one, so the study keeps every item from the published pilot lock and simply records two unverifiable cases. This amendment was committed before any study inference.
+
 **Primary measure.** Not cost, but **claims presented as fact that disagree with the source**, reported against **coverage** — the share of questions answered authoritatively at all. The trace policies should reach zero presented errors *by construction*; that is a construction check, not a discovery, and will be reported as such. The informative numbers are how much coverage the discipline costs against `model_only`, and how much of that coverage `verified_store` recovers from the store without a new fetch.
 
 **Declared falsification condition for the study.** `verified_store` must show zero presented errors, strictly higher coverage than `abstain_only`, and fewer verifications than `verify_every_answer` at equal coverage. In addition, `model_only` must present at least one wrong fact — if it does not, the question set did not exercise staleness and the study is **inconclusive**, not a success. We will not reinterpret an inconclusive run as support.

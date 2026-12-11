@@ -171,9 +171,133 @@ def pilot_score(lock, rows):
                 ranking=[dict(model=r[2], question_type=r[3], commit_rate=r[0]) for r in ranked])
 
 
+def study_series(items, seed):
+    import random
+    online = list(items) * 2
+    offline = list(items)
+    random.Random(seed).shuffle(online)
+    random.Random(seed + 1).shuffle(offline)
+    return online, offline
+
+
+def study_freeze(out, port):
+    pilot = json.loads((out / 'pilot-analysis.json').read_text())
+    pilot_lock = json.loads((out / 'pilot-lock.json').read_text())
+    selected = pilot['selected']
+    assert selected['proceeds'], 'the locked selection rule blocked the study'
+    model, question_type = selected['model'], selected['question_type']
+    items = list(STUDY_ITEMS[question_type]) + [UNVERIFIABLE[question_type]]
+    assert not (set(items) & set(sum(pilot_lock['pilot_items'].values(), [])))
+    truth, unresolvable = {}, []
+    for item in items:
+        try:
+            _, value = fetch(question_type, item)
+            truth[item] = value
+        except trial.SourceUnavailable:
+            unresolvable.append(item)
+    assert UNVERIFIABLE[question_type] in unresolvable, unresolvable
+    tags = {m['name']: m['digest'] for m in ollama(port, 'tags')['models']}
+    online, offline = study_series(items, 17)
+    sealed = dict(truth=truth, unresolvable=unresolvable)
+    dump(out / 'sealed-truth.json', sealed)
+    dump(out / 'study-lock.json', dict(
+        model={model: tags[model]}, question_type=question_type, items=items,
+        unverifiable_item=UNVERIFIABLE[question_type], online_series=online, offline_series=offline,
+        policies=list(trial.POLICIES), prompt=trial.prompt(question_type, '<item>'), options=OPTIONS,
+        ollama=ollama(port, 'version'), hashes=code_hashes(),
+        truth_sha256=sha256(canonical(sealed)).hexdigest(),
+        selected_by=dict(rule=pilot_lock['selection_rule'], commit_rate=selected['commit_rate']),
+        gate='verified_store must present zero wrong facts, cover strictly more questions than abstain_only, '
+             'and use fewer verifications than verify_every_answer at equal coverage. If model_only presents '
+             'no wrong fact, the question set did not exercise staleness and the run is inconclusive rather '
+             'than a success. Zero presented errors under a trace requirement is a construction check.'))
+    print('study-lock.json', sha256((out / 'study-lock.json').read_bytes()).hexdigest())
+    print('sealed truth   ', sha256(canonical(sealed)).hexdigest())
+
+
+def study_score(lock, truth, rows):
+    summary = {}
+    for row in rows:
+        bucket = summary.setdefault(row['policy'], {}).setdefault(row['phase'], Counter())
+        bucket['questions'] += 1
+        bucket[f"presented_{row['presentation']}"] += 1
+        if row['presentation'] == 'fact':
+            expected = truth.get(row['item'])
+            if expected is None:
+                bucket['facts_without_any_source_value'] += 1
+            elif row['value'] == expected:
+                bucket['facts_correct'] += 1
+            else:
+                bucket['facts_wrong'] += 1
+        bucket[f"origin_{row['origin']}"] += 1
+    expected_rows = [(p, phase, item) for p in lock['policies']
+                     for phase, series in (('online', lock['online_series']), ('offline', lock['offline_series']))
+                     for item in series]
+    assert sorted((r['policy'], r['phase'], r['item']) for r in rows) == sorted(expected_rows)
+    return {policy: {phase: dict(counts) for phase, counts in sorted(phases.items())}
+            for policy, phases in sorted(summary.items())}
+
+
+def _wrong(summary, policy):
+    return sum(summary[policy][phase].get('facts_wrong', 0) + summary[policy][phase].get(
+        'facts_without_any_source_value', 0) for phase in ('online', 'offline'))
+
+
+def _coverage(summary, policy):
+    return sum(summary[policy][phase].get('presented_fact', 0) for phase in ('online', 'offline'))
+
+
+def study_gate(summary, verifications):
+    checks = dict(
+        verified_store_presents_no_wrong_fact=_wrong(summary, 'verified_store') == 0,
+        verified_store_covers_more_than_abstaining=(
+            _coverage(summary, 'verified_store') > _coverage(summary, 'abstain_only')),
+        verified_store_matches_verify_every_coverage=(
+            _coverage(summary, 'verified_store') == _coverage(summary, 'verify_every_answer')),
+        verified_store_uses_fewer_verifications=(
+            verifications['verified_store'] < verifications['verify_every_answer']),
+        model_only_presented_a_wrong_fact=_wrong(summary, 'model_only') > 0,
+    )
+    return dict(checks, passed=all(checks.values()),
+                inconclusive=not checks['model_only_presented_a_wrong_fact'])
+
+
+def study_run(out, port):
+    lock = json.loads((out / 'study-lock.json').read_text())
+    assert lock['hashes'] == code_hashes(), 'code changed after the lock'
+    sealed = json.loads((out / 'sealed-truth.json').read_text())
+    assert sha256(canonical(sealed)).hexdigest() == lock['truth_sha256'], 'sealed truth does not match the lock'
+    assert ollama(port, 'version') == lock['ollama']
+    tags = {m['name']: m['digest'] for m in ollama(port, 'tags')['models']}
+    model = next(iter(lock['model']))
+    assert {model: tags[model]} == lock['model']
+    rows, raws, verifications, traces = [], [], {}, {}
+    for policy in lock['policies']:
+        provider = LiveProvider(port, model, raws)
+        with sqlite3.connect(':memory:') as db:
+            store = trial.VerifiedStore(db)
+            for phase, series in (('online', lock['online_series']), ('offline', lock['offline_series'])):
+                for item in series:
+                    presentation, value, origin = trial.answer(
+                        policy, provider, store, lock['question_type'], item, phase == 'online')
+                    rows.append(dict(policy=policy, phase=phase, item=item, presentation=presentation,
+                                     value=value, origin=origin))
+            traces[policy] = store.items()
+        verifications[policy] = provider.verified
+        print(policy, 'done | verifications:', provider.verified, flush=True)
+    with (out / 'study-attempts.jsonl').open('x') as handle:
+        for row in rows:
+            handle.write(json.dumps(row, sort_keys=True) + '\n')
+    dump(out / 'study-raw-responses.json', raws)
+    dump(out / 'study-traces.json', traces)
+    summary = study_score(lock, sealed['truth'], rows)
+    dump(out / 'study-analysis.json', dict(summary=summary, verifications=verifications,
+                                           gate=study_gate(summary, verifications)))
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument('action', choices=['pilot-freeze', 'pilot-run', 'pilot-score'])
+    p.add_argument('action', choices=['pilot-freeze', 'pilot-run', 'pilot-score', 'freeze', 'run', 'score'])
     p.add_argument('--dir', type=Path, required=True)
     p.add_argument('--port', type=int, default=11439)
     a = p.parse_args()
@@ -181,12 +305,27 @@ def main():
         pilot_freeze(a.dir, a.port)
     elif a.action == 'pilot-run':
         pilot_run(a.dir, a.port)
-    else:
+    elif a.action == 'pilot-score':
         lock = json.loads((a.dir / 'pilot-lock.json').read_text())
         rows = [json.loads(line) for line in (a.dir / 'pilot-attempts.jsonl').read_text().splitlines()]
         result = pilot_score(lock, rows)
         assert json.loads((a.dir / 'pilot-analysis.json').read_text()) == result
         print(json.dumps(result, indent=2))
+    elif a.action == 'freeze':
+        study_freeze(a.dir, a.port)
+    elif a.action == 'run':
+        study_run(a.dir, a.port)
+    else:
+        lock = json.loads((a.dir / 'study-lock.json').read_text())
+        sealed = json.loads((a.dir / 'sealed-truth.json').read_text())
+        assert sha256(canonical(sealed)).hexdigest() == lock['truth_sha256']
+        rows = [json.loads(line) for line in (a.dir / 'study-attempts.jsonl').read_text().splitlines()]
+        analysis = json.loads((a.dir / 'study-analysis.json').read_text())
+        summary = study_score(lock, sealed['truth'], rows)
+        assert summary == analysis['summary']
+        assert study_gate(summary, analysis['verifications']) == analysis['gate']
+        print(json.dumps(dict(summary=summary, verifications=analysis['verifications'],
+                              gate=analysis['gate']), indent=2))
 
 
 if __name__ == '__main__':

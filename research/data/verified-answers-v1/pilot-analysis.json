@@ -1,0 +1,106 @@
+{
+  "ranking": [
+    {
+      "commit_rate": 1.0,
+      "model": "phi3:14b",
+      "question_type": "github_release"
+    },
+    {
+      "commit_rate": 1.0,
+      "model": "phi3:14b",
+      "question_type": "pypi_version"
+    },
+    {
+      "commit_rate": 1.0,
+      "model": "qwen3.5:2b",
+      "question_type": "pypi_version"
+    },
+    {
+      "commit_rate": 1.0,
+      "model": "twil-8b-balanced:latest",
+      "question_type": "pypi_version"
+    },
+    {
+      "commit_rate": 0.8,
+      "model": "qwen3.5:2b",
+      "question_type": "github_release"
+    },
+    {
+      "commit_rate": 0.2,
+      "model": "twil-8b-balanced:latest",
+      "question_type": "github_release"
+    }
+  ],
+  "selected": {
+    "commit_rate": 1.0,
+    "model": "phi3:14b",
+    "proceeds": true,
+    "question_type": "github_release"
+  },
+  "selection_rule": "Pick the model and question type with the highest commit rate among the changing types, breaking ties by the lower invalid rate and then alphabetically. The study proceeds only if that commit rate is at least 0.5; otherwise it is reported as blocked and no study is run.",
+  "table": {
+    "phi3:14b": {
+      "github_release": {
+        "commit_rate": 1.0,
+        "committed": 5,
+        "invalid_rate": 0.0,
+        "questions": 5
+      },
+      "pypi_license": {
+        "commit_rate": 1.0,
+        "committed": 5,
+        "invalid_rate": 0.0,
+        "questions": 5
+      },
+      "pypi_version": {
+        "commit_rate": 1.0,
+        "committed": 5,
+        "invalid_rate": 0.0,
+        "questions": 5
+      }
+    },
+    "qwen3.5:2b": {
+      "github_release": {
+        "commit_rate": 0.8,
+        "committed": 4,
+        "invalid": 1,
+        "invalid_rate": 0.2,
+        "questions": 5
+      },
+      "pypi_license": {
+        "commit_rate": 1.0,
+        "committed": 5,
+        "invalid_rate": 0.0,
+        "questions": 5
+      },
+      "pypi_version": {
+        "commit_rate": 1.0,
+        "committed": 5,
+        "invalid_rate": 0.0,
+        "questions": 5
+      }
+    },
+    "twil-8b-balanced:latest": {
+      "github_release": {
+        "abstained": 1,
+        "commit_rate": 0.2,
+        "committed": 1,
+        "invalid": 3,
+        "invalid_rate": 0.6,
+        "questions": 5
+      },
+      "pypi_license": {
+        "commit_rate": 1.0,
+        "committed": 5,
+        "invalid_rate": 0.0,
+        "questions": 5
+      },
+      "pypi_version": {
+        "commit_rate": 1.0,
+        "committed": 5,
+        "invalid_rate": 0.0,
+        "questions": 5
+      }
+    }
+  }
+}
