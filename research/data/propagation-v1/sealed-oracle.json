@@ -1,0 +1,36 @@
+{
+  "baseline": 11,
+  "cohorts": {
+    "case_sensitive": {
+      "pathlib.Path.glob": 12,
+      "pathlib.Path.rglob": 12,
+      "pathlib.PurePath.match": 12
+    },
+    "follow_symlinks": {
+      "pathlib.Path.exists": 12,
+      "pathlib.Path.group": 14,
+      "pathlib.Path.is_dir": 14,
+      "pathlib.Path.is_file": 14,
+      "pathlib.Path.owner": 14,
+      "shutil.chown": 13
+    },
+    "other": {
+      "pathlib.PurePath.is_relative_to": 12,
+      "pathlib.PurePath.relative_to": 12
+    },
+    "recurse_symlinks": {
+      "pathlib.Path.glob": 14,
+      "pathlib.Path.rglob": 14
+    },
+    "show_group": {
+      "traceback.TracebackException.format_exception_only": 13,
+      "traceback.format_exception_only": 13
+    }
+  },
+  "runtimes": {
+    "11": "Python 3.11.18",
+    "12": "Python 3.12.16",
+    "13": "Python 3.13.18",
+    "14": "Python 3.14.10"
+  }
+}
