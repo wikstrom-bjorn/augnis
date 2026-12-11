@@ -1,0 +1,35 @@
+{
+  "cases": 10,
+  "gate": "met",
+  "arms": {
+    "frozen": {
+      "brier": 0.5,
+      "valid": 10
+    },
+    "uncritical": {
+      "brier": 0.4,
+      "valid": 10
+    },
+    "verified": {
+      "brier": 0.1,
+      "valid": 6
+    },
+    "text": {
+      "brier": 0.25,
+      "valid": 10
+    }
+  },
+  "updates": [
+    "change-to-parallel",
+    "change-to-serial",
+    "change-with-noisy-copy"
+  ],
+  "abstentions": [
+    "conflicting",
+    "missing",
+    "untrusted",
+    "wrong-version"
+  ],
+  "verified_replay_and_independent_ok": true,
+  "text_errors": 0
+}

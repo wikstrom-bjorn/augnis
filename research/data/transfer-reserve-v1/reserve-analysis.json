@@ -1,0 +1,78 @@
+{
+  "decision": "not_met",
+  "coverage": {
+    "facts": {
+      "attempted": 16,
+      "valid": 16
+    },
+    "correct_mapping": {
+      "attempted": 16,
+      "valid": 16
+    },
+    "wrong_mapping": {
+      "attempted": 16,
+      "valid": 16
+    }
+  },
+  "families": {
+    "quorum": {
+      "matched": 4,
+      "brier": {
+        "facts": 0.215,
+        "correct_mapping": 0.20750000000000002,
+        "wrong_mapping": 0.20750000000000002
+      },
+      "gains": {
+        "facts": 0.007499999999999979,
+        "wrong_mapping": 0.0
+      }
+    },
+    "capacity": {
+      "matched": 4,
+      "brier": {
+        "facts": 0.40750000000000003,
+        "correct_mapping": 0.40750000000000003,
+        "wrong_mapping": 0.40750000000000003
+      },
+      "gains": {
+        "facts": 0.0,
+        "wrong_mapping": 0.0
+      }
+    },
+    "parity": {
+      "matched": 4,
+      "brier": {
+        "facts": 0.25,
+        "correct_mapping": 0.25,
+        "wrong_mapping": 0.25
+      },
+      "gains": {
+        "facts": 0.0,
+        "wrong_mapping": 0.0
+      }
+    },
+    "reachability": {
+      "matched": 4,
+      "brier": {
+        "facts": 0.5,
+        "correct_mapping": 0.5,
+        "wrong_mapping": 0.5
+      },
+      "gains": {
+        "facts": 0.0,
+        "wrong_mapping": 0.0
+      }
+    }
+  },
+  "macro_brier": {
+    "facts": 0.343125,
+    "correct_mapping": 0.34125,
+    "wrong_mapping": 0.34125
+  },
+  "macro_gains": {
+    "facts": 0.0018750000000000155,
+    "wrong_mapping": 0.0
+  },
+  "families_beating_both": 0,
+  "constant_50_macro_brier": 0.25
+}

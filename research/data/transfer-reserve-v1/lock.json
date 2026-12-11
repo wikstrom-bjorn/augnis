@@ -1,0 +1,312 @@
+{
+  "frozen_at": "2026-12-11T15:48:28.101206+00:00",
+  "payload": {
+    "study": "transfer-reserve-v1",
+    "settings": {
+      "model": "qwen3.5:2b",
+      "stream": false,
+      "think": false,
+      "format": {
+        "type": "object",
+        "properties": {
+          "probability": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          }
+        },
+        "required": [
+          "probability"
+        ],
+        "additionalProperties": false
+      },
+      "options": {
+        "temperature": 0,
+        "seed": 17,
+        "num_predict": 64
+      },
+      "model_digest": "0689d44085e06d165161a8a9a1731344278cfb5aade63a3c3dbdb48ab54b130a",
+      "ollama_version": "0.40.21"
+    },
+    "files": {
+      "benchmarks/transfer_reserve.py": "2f62088961400bf2678c9c9478f378630f0f3dc2d6027cf7224b3a7c7bb611f8",
+      "benchmarks/transfer_smoke.py": "21615b903d2b23b8a1f4a1dc87362fc04f502723186f2400c4dd3d7123ed4a9a",
+      "benchmarks/forecast_contract.py": "600f78ba6fda04acef26513ad9aa909a694787d734a48d47ca7b6619aa6082b8",
+      "research/TRANSFER-RESERVE-PLAN.md": "05b9c4ad023625b1731cf48706941173ef864c72e68c1af203a5119c3bf2deb5"
+    },
+    "cases": [
+      {
+        "id": "quorum-1",
+        "family": "quorum",
+        "facts": "A panel authorizes reef monitoring alerts if and only if it receives at least 6 endorsements. It already has 4 endorsements and receives 2 new endorsements from different panelists.",
+        "question": "Will the panel authorize the request now?",
+        "inputs": [
+          4,
+          2,
+          6
+        ],
+        "outcome": true,
+        "prompts": {
+          "facts": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: A panel authorizes reef monitoring alerts if and only if it receives at least 6 endorsements. It already has 4 endorsements and receives 2 new endorsements from different panelists.\n\nNo candidate mapping supplied.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nWill the panel authorize the request now?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text.",
+          "correct_mapping": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: A panel authorizes reef monitoring alerts if and only if it receives at least 6 endorsements. It already has 4 endorsements and receives 2 new endorsements from different panelists.\n\nCandidate mapping: the target system has the same dependency rule as Source A.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nWill the panel authorize the request now?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text.",
+          "wrong_mapping": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: A panel authorizes reef monitoring alerts if and only if it receives at least 6 endorsements. It already has 4 endorsements and receives 2 new endorsements from different panelists.\n\nCandidate mapping: the target system has the same dependency rule as Source B.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nWill the panel authorize the request now?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text."
+        }
+      },
+      {
+        "id": "quorum-2",
+        "family": "quorum",
+        "facts": "A panel authorizes studio access requests if and only if it receives at least 7 endorsements. It already has 4 endorsements and receives 2 new endorsements from different panelists.",
+        "question": "Will the panel authorize the request now?",
+        "inputs": [
+          4,
+          2,
+          7
+        ],
+        "outcome": false,
+        "prompts": {
+          "facts": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: A panel authorizes studio access requests if and only if it receives at least 7 endorsements. It already has 4 endorsements and receives 2 new endorsements from different panelists.\n\nNo candidate mapping supplied.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nWill the panel authorize the request now?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text.",
+          "correct_mapping": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: A panel authorizes studio access requests if and only if it receives at least 7 endorsements. It already has 4 endorsements and receives 2 new endorsements from different panelists.\n\nCandidate mapping: the target system has the same dependency rule as Source A.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nWill the panel authorize the request now?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text.",
+          "wrong_mapping": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: A panel authorizes studio access requests if and only if it receives at least 7 endorsements. It already has 4 endorsements and receives 2 new endorsements from different panelists.\n\nCandidate mapping: the target system has the same dependency rule as Source B.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nWill the panel authorize the request now?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text."
+        }
+      },
+      {
+        "id": "quorum-3",
+        "family": "quorum",
+        "facts": "A panel authorizes municipal grant reviews if and only if it receives at least 2 endorsements. It already has 0 endorsements and receives 3 new endorsements from different panelists.",
+        "question": "Will the panel authorize the request now?",
+        "inputs": [
+          0,
+          3,
+          2
+        ],
+        "outcome": true,
+        "prompts": {
+          "facts": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: A panel authorizes municipal grant reviews if and only if it receives at least 2 endorsements. It already has 0 endorsements and receives 3 new endorsements from different panelists.\n\nNo candidate mapping supplied.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nWill the panel authorize the request now?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text.",
+          "correct_mapping": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: A panel authorizes municipal grant reviews if and only if it receives at least 2 endorsements. It already has 0 endorsements and receives 3 new endorsements from different panelists.\n\nCandidate mapping: the target system has the same dependency rule as Source A.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nWill the panel authorize the request now?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text.",
+          "wrong_mapping": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: A panel authorizes municipal grant reviews if and only if it receives at least 2 endorsements. It already has 0 endorsements and receives 3 new endorsements from different panelists.\n\nCandidate mapping: the target system has the same dependency rule as Source B.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nWill the panel authorize the request now?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text."
+        }
+      },
+      {
+        "id": "quorum-4",
+        "family": "quorum",
+        "facts": "A panel authorizes museum loan requests if and only if it receives at least 8 endorsements. It already has 7 endorsements and receives 0 new endorsements from different panelists.",
+        "question": "Will the panel authorize the request now?",
+        "inputs": [
+          7,
+          0,
+          8
+        ],
+        "outcome": false,
+        "prompts": {
+          "facts": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: A panel authorizes museum loan requests if and only if it receives at least 8 endorsements. It already has 7 endorsements and receives 0 new endorsements from different panelists.\n\nNo candidate mapping supplied.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nWill the panel authorize the request now?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text.",
+          "correct_mapping": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: A panel authorizes museum loan requests if and only if it receives at least 8 endorsements. It already has 7 endorsements and receives 0 new endorsements from different panelists.\n\nCandidate mapping: the target system has the same dependency rule as Source A.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nWill the panel authorize the request now?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text.",
+          "wrong_mapping": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: A panel authorizes museum loan requests if and only if it receives at least 8 endorsements. It already has 7 endorsements and receives 0 new endorsements from different panelists.\n\nCandidate mapping: the target system has the same dependency rule as Source B.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nWill the panel authorize the request now?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text."
+        }
+      },
+      {
+        "id": "capacity-1",
+        "family": "capacity",
+        "facts": "A service allocates storage lockers, one per participating applicant. There are 9 applicants who will accept, and only 4 units are available. The service fills every request it can.",
+        "question": "Will at least 5 units be allocated?",
+        "inputs": [
+          9,
+          4,
+          5
+        ],
+        "outcome": false,
+        "prompts": {
+          "facts": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: A service allocates storage lockers, one per participating applicant. There are 9 applicants who will accept, and only 4 units are available. The service fills every request it can.\n\nNo candidate mapping supplied.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nWill at least 5 units be allocated?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text.",
+          "correct_mapping": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: A service allocates storage lockers, one per participating applicant. There are 9 applicants who will accept, and only 4 units are available. The service fills every request it can.\n\nCandidate mapping: the target system has the same dependency rule as Source B.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nWill at least 5 units be allocated?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text.",
+          "wrong_mapping": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: A service allocates storage lockers, one per participating applicant. There are 9 applicants who will accept, and only 4 units are available. The service fills every request it can.\n\nCandidate mapping: the target system has the same dependency rule as Source C.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nWill at least 5 units be allocated?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text."
+        }
+      },
+      {
+        "id": "capacity-2",
+        "family": "capacity",
+        "facts": "A service allocates simulator seats, one per participating applicant. There are 4 applicants who will accept, and only 9 units are available. The service fills every request it can.",
+        "question": "Will at least 5 units be allocated?",
+        "inputs": [
+          4,
+          9,
+          5
+        ],
+        "outcome": false,
+        "prompts": {
+          "facts": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: A service allocates simulator seats, one per participating applicant. There are 4 applicants who will accept, and only 9 units are available. The service fills every request it can.\n\nNo candidate mapping supplied.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nWill at least 5 units be allocated?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text.",
+          "correct_mapping": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: A service allocates simulator seats, one per participating applicant. There are 4 applicants who will accept, and only 9 units are available. The service fills every request it can.\n\nCandidate mapping: the target system has the same dependency rule as Source B.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nWill at least 5 units be allocated?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text.",
+          "wrong_mapping": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: A service allocates simulator seats, one per participating applicant. There are 4 applicants who will accept, and only 9 units are available. The service fills every request it can.\n\nCandidate mapping: the target system has the same dependency rule as Source C.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nWill at least 5 units be allocated?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text."
+        }
+      },
+      {
+        "id": "capacity-3",
+        "family": "capacity",
+        "facts": "A service allocates workshop vouchers, one per participating applicant. There are 7 applicants who will accept, and only 5 units are available. The service fills every request it can.",
+        "question": "Will at least 5 units be allocated?",
+        "inputs": [
+          7,
+          5,
+          5
+        ],
+        "outcome": true,
+        "prompts": {
+          "facts": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: A service allocates workshop vouchers, one per participating applicant. There are 7 applicants who will accept, and only 5 units are available. The service fills every request it can.\n\nNo candidate mapping supplied.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nWill at least 5 units be allocated?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text.",
+          "correct_mapping": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: A service allocates workshop vouchers, one per participating applicant. There are 7 applicants who will accept, and only 5 units are available. The service fills every request it can.\n\nCandidate mapping: the target system has the same dependency rule as Source B.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nWill at least 5 units be allocated?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text.",
+          "wrong_mapping": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: A service allocates workshop vouchers, one per participating applicant. There are 7 applicants who will accept, and only 5 units are available. The service fills every request it can.\n\nCandidate mapping: the target system has the same dependency rule as Source C.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nWill at least 5 units be allocated?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text."
+        }
+      },
+      {
+        "id": "capacity-4",
+        "family": "capacity",
+        "facts": "A service allocates library tablets, one per participating applicant. There are 5 applicants who will accept, and only 7 units are available. The service fills every request it can.",
+        "question": "Will at least 5 units be allocated?",
+        "inputs": [
+          5,
+          7,
+          5
+        ],
+        "outcome": true,
+        "prompts": {
+          "facts": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: A service allocates library tablets, one per participating applicant. There are 5 applicants who will accept, and only 7 units are available. The service fills every request it can.\n\nNo candidate mapping supplied.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nWill at least 5 units be allocated?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text.",
+          "correct_mapping": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: A service allocates library tablets, one per participating applicant. There are 5 applicants who will accept, and only 7 units are available. The service fills every request it can.\n\nCandidate mapping: the target system has the same dependency rule as Source B.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nWill at least 5 units be allocated?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text.",
+          "wrong_mapping": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: A service allocates library tablets, one per participating applicant. There are 5 applicants who will accept, and only 7 units are available. The service fills every request it can.\n\nCandidate mapping: the target system has the same dependency rule as Source C.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nWill at least 5 units be allocated?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text."
+        }
+      },
+      {
+        "id": "parity-1",
+        "family": "parity",
+        "facts": "The garden indicator is initially off. Each accepted command toggles the device, with no other changes. Three controllers issue 2, 4 and 1 accepted commands respectively; all commands execute.",
+        "question": "Is the device on at the end?",
+        "inputs": [
+          2,
+          4,
+          1
+        ],
+        "outcome": true,
+        "prompts": {
+          "facts": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: The garden indicator is initially off. Each accepted command toggles the device, with no other changes. Three controllers issue 2, 4 and 1 accepted commands respectively; all commands execute.\n\nNo candidate mapping supplied.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nIs the device on at the end?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text.",
+          "correct_mapping": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: The garden indicator is initially off. Each accepted command toggles the device, with no other changes. Three controllers issue 2, 4 and 1 accepted commands respectively; all commands execute.\n\nCandidate mapping: the target system has the same dependency rule as Source C.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nIs the device on at the end?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text.",
+          "wrong_mapping": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: The garden indicator is initially off. Each accepted command toggles the device, with no other changes. Three controllers issue 2, 4 and 1 accepted commands respectively; all commands execute.\n\nCandidate mapping: the target system has the same dependency rule as Source D.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nIs the device on at the end?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text."
+        }
+      },
+      {
+        "id": "parity-2",
+        "family": "parity",
+        "facts": "The archive lamp is initially off. Each accepted command toggles the device, with no other changes. Three controllers issue 3, 2 and 1 accepted commands respectively; all commands execute.",
+        "question": "Is the device on at the end?",
+        "inputs": [
+          3,
+          2,
+          1
+        ],
+        "outcome": false,
+        "prompts": {
+          "facts": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: The archive lamp is initially off. Each accepted command toggles the device, with no other changes. Three controllers issue 3, 2 and 1 accepted commands respectively; all commands execute.\n\nNo candidate mapping supplied.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nIs the device on at the end?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text.",
+          "correct_mapping": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: The archive lamp is initially off. Each accepted command toggles the device, with no other changes. Three controllers issue 3, 2 and 1 accepted commands respectively; all commands execute.\n\nCandidate mapping: the target system has the same dependency rule as Source C.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nIs the device on at the end?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text.",
+          "wrong_mapping": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: The archive lamp is initially off. Each accepted command toggles the device, with no other changes. Three controllers issue 3, 2 and 1 accepted commands respectively; all commands execute.\n\nCandidate mapping: the target system has the same dependency rule as Source D.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nIs the device on at the end?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text."
+        }
+      },
+      {
+        "id": "parity-3",
+        "family": "parity",
+        "facts": "The museum display is initially off. Each accepted command toggles the device, with no other changes. Three controllers issue 1, 1 and 1 accepted commands respectively; all commands execute.",
+        "question": "Is the device on at the end?",
+        "inputs": [
+          1,
+          1,
+          1
+        ],
+        "outcome": true,
+        "prompts": {
+          "facts": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: The museum display is initially off. Each accepted command toggles the device, with no other changes. Three controllers issue 1, 1 and 1 accepted commands respectively; all commands execute.\n\nNo candidate mapping supplied.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nIs the device on at the end?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text.",
+          "correct_mapping": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: The museum display is initially off. Each accepted command toggles the device, with no other changes. Three controllers issue 1, 1 and 1 accepted commands respectively; all commands execute.\n\nCandidate mapping: the target system has the same dependency rule as Source C.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nIs the device on at the end?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text.",
+          "wrong_mapping": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: The museum display is initially off. Each accepted command toggles the device, with no other changes. Three controllers issue 1, 1 and 1 accepted commands respectively; all commands execute.\n\nCandidate mapping: the target system has the same dependency rule as Source D.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nIs the device on at the end?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text."
+        }
+      },
+      {
+        "id": "parity-4",
+        "family": "parity",
+        "facts": "The studio sign is initially off. Each accepted command toggles the device, with no other changes. Three controllers issue 4, 1 and 1 accepted commands respectively; all commands execute.",
+        "question": "Is the device on at the end?",
+        "inputs": [
+          4,
+          1,
+          1
+        ],
+        "outcome": false,
+        "prompts": {
+          "facts": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: The studio sign is initially off. Each accepted command toggles the device, with no other changes. Three controllers issue 4, 1 and 1 accepted commands respectively; all commands execute.\n\nNo candidate mapping supplied.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nIs the device on at the end?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text.",
+          "correct_mapping": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: The studio sign is initially off. Each accepted command toggles the device, with no other changes. Three controllers issue 4, 1 and 1 accepted commands respectively; all commands execute.\n\nCandidate mapping: the target system has the same dependency rule as Source C.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nIs the device on at the end?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text.",
+          "wrong_mapping": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: The studio sign is initially off. Each accepted command toggles the device, with no other changes. Three controllers issue 4, 1 and 1 accepted commands respectively; all commands execute.\n\nCandidate mapping: the target system has the same dependency rule as Source D.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nIs the device on at the end?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text."
+        }
+      },
+      {
+        "id": "reachability-1",
+        "family": "reachability",
+        "facts": "A water distribution network has directed links. S to A has been cut, but A to T is open. S to B is open, B to T is open, and S to T is closed. These are the only links.",
+        "question": "Can something travel from S to T after the cut?",
+        "inputs": [
+          1,
+          1,
+          0
+        ],
+        "outcome": true,
+        "prompts": {
+          "facts": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: A water distribution network has directed links. S to A has been cut, but A to T is open. S to B is open, B to T is open, and S to T is closed. These are the only links.\n\nNo candidate mapping supplied.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nCan something travel from S to T after the cut?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text.",
+          "correct_mapping": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: A water distribution network has directed links. S to A has been cut, but A to T is open. S to B is open, B to T is open, and S to T is closed. These are the only links.\n\nCandidate mapping: the target system has the same dependency rule as Source D.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nCan something travel from S to T after the cut?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text.",
+          "wrong_mapping": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: A water distribution network has directed links. S to A has been cut, but A to T is open. S to B is open, B to T is open, and S to T is closed. These are the only links.\n\nCandidate mapping: the target system has the same dependency rule as Source A.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nCan something travel from S to T after the cut?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text."
+        }
+      },
+      {
+        "id": "reachability-2",
+        "family": "reachability",
+        "facts": "A board-game tunnel map has directed links. S to A has been cut, but A to T is open. S to B is open, B to T is closed, and S to T is closed. These are the only links.",
+        "question": "Can something travel from S to T after the cut?",
+        "inputs": [
+          1,
+          0,
+          0
+        ],
+        "outcome": false,
+        "prompts": {
+          "facts": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: A board-game tunnel map has directed links. S to A has been cut, but A to T is open. S to B is open, B to T is closed, and S to T is closed. These are the only links.\n\nNo candidate mapping supplied.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nCan something travel from S to T after the cut?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text.",
+          "correct_mapping": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: A board-game tunnel map has directed links. S to A has been cut, but A to T is open. S to B is open, B to T is closed, and S to T is closed. These are the only links.\n\nCandidate mapping: the target system has the same dependency rule as Source D.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nCan something travel from S to T after the cut?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text.",
+          "wrong_mapping": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: A board-game tunnel map has directed links. S to A has been cut, but A to T is open. S to B is open, B to T is closed, and S to T is closed. These are the only links.\n\nCandidate mapping: the target system has the same dependency rule as Source A.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nCan something travel from S to T after the cut?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text."
+        }
+      },
+      {
+        "id": "reachability-3",
+        "family": "reachability",
+        "facts": "A warehouse routing grid has directed links. S to A has been cut, but A to T is open. S to B is closed, B to T is open, and S to T is closed. These are the only links.",
+        "question": "Can something travel from S to T after the cut?",
+        "inputs": [
+          0,
+          1,
+          0
+        ],
+        "outcome": false,
+        "prompts": {
+          "facts": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: A warehouse routing grid has directed links. S to A has been cut, but A to T is open. S to B is closed, B to T is open, and S to T is closed. These are the only links.\n\nNo candidate mapping supplied.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nCan something travel from S to T after the cut?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text.",
+          "correct_mapping": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: A warehouse routing grid has directed links. S to A has been cut, but A to T is open. S to B is closed, B to T is open, and S to T is closed. These are the only links.\n\nCandidate mapping: the target system has the same dependency rule as Source D.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nCan something travel from S to T after the cut?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text.",
+          "wrong_mapping": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: A warehouse routing grid has directed links. S to A has been cut, but A to T is open. S to B is closed, B to T is open, and S to T is closed. These are the only links.\n\nCandidate mapping: the target system has the same dependency rule as Source A.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nCan something travel from S to T after the cut?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text."
+        }
+      },
+      {
+        "id": "reachability-4",
+        "family": "reachability",
+        "facts": "A toy tram map has directed links. S to A has been cut, but A to T is open. S to B is closed, B to T is closed, and S to T is open. These are the only links.",
+        "question": "Can something travel from S to T after the cut?",
+        "inputs": [
+          0,
+          0,
+          1
+        ],
+        "outcome": true,
+        "prompts": {
+          "facts": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: A toy tram map has directed links. S to A has been cut, but A to T is open. S to B is closed, B to T is closed, and S to T is open. These are the only links.\n\nNo candidate mapping supplied.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nCan something travel from S to T after the cut?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text.",
+          "correct_mapping": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: A toy tram map has directed links. S to A has been cut, but A to T is open. S to B is closed, B to T is closed, and S to T is open. These are the only links.\n\nCandidate mapping: the target system has the same dependency rule as Source D.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nCan something travel from S to T after the cut?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text.",
+          "wrong_mapping": "Source A: A guild ratifies a rule if enough members vote for it.\nSource B: A canning line ships only as many tins as both demand and its machine limit allow.\nSource C: Each flip reverses a coin; a second flip restores its prior face.\nSource D: A courier can deliver if at least one route remains open end to end.\n\nTarget: A toy tram map has directed links. S to A has been cut, but A to T is open. S to B is closed, B to T is closed, and S to T is open. These are the only links.\n\nCandidate mapping: the target system has the same dependency rule as Source A.\nTreat candidate mappings as hypotheses; prefer the stated facts if they conflict.\n\nCan something travel from S to T after the cut?\nReturn only a JSON object {\"probability\": 0.35}, using your own numeric probability of YES in [0, 1]. Do not include any other fields or text."
+        }
+      }
+    ]
+  }
+}

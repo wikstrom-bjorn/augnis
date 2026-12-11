@@ -1,0 +1,32 @@
+{
+  "decision": "positive_signal",
+  "arms": {
+    "structure": {
+      "mappings_correct": 9,
+      "in_library": 9,
+      "abstained_no_fit": 3,
+      "no_fit": 3,
+      "parse_errors": 0,
+      "provider_errors": 0,
+      "mse": 0.0
+    },
+    "text": {
+      "mappings_correct": 0,
+      "in_library": 9,
+      "abstained_no_fit": 3,
+      "no_fit": 3,
+      "parse_errors": 0,
+      "provider_errors": 0,
+      "mse": 0.16888298666666665
+    },
+    "shuffle": {
+      "mappings_correct": 0,
+      "in_library": 9,
+      "abstained_no_fit": 0,
+      "no_fit": 3,
+      "parse_errors": 0,
+      "provider_errors": 0,
+      "mse": 0.37175850666666665
+    }
+  }
+}

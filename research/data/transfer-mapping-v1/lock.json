@@ -1,0 +1,795 @@
+{
+  "hashes": {
+    "augnis/graph.py": "1683d1aaf0771d3a4623b6071efff2735f9fd493ba855369d058fe22a9fa00ee",
+    "augnis/mapping.py": "954ee4f3249027e9fa55ed75b20fcce4527570da9b69c279981236d5b5208d2a",
+    "benchmarks/transfer_execution.py": "3f0b263f9475caf961aefdaf9916d49759a1868dead723b366755d7a97886ffc",
+    "benchmarks/transfer_mapping.py": "5df299e36eb3f1bdfaa56ca37c4ce3553f1886aba39acd888f2e59699dcfa442",
+    "benchmarks/transfer_smoke.py": "21615b903d2b23b8a1f4a1dc87362fc04f502723186f2400c4dd3d7123ed4a9a",
+    "research/TRANSFER-MAPPING-PLAN.md": "3ba2d1c31fbd1950185528e9e73d7a406c0b42fcc931a0e016850e7ea5b14d22"
+  },
+  "model_digest": "0689d44085e06d165161a8a9a1731344278cfb5aade63a3c3dbdb48ab54b130a",
+  "ollama_version": "0.40.21",
+  "request_spec": {
+    "format": {
+      "additionalProperties": false,
+      "properties": {
+        "roles": {
+          "items": {
+            "enum": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ],
+            "type": "string"
+          },
+          "maxItems": 4,
+          "type": "array"
+        },
+        "rule": {
+          "enum": [
+            "M1",
+            "M2",
+            "M3",
+            "none"
+          ],
+          "type": "string"
+        }
+      },
+      "required": [
+        "rule",
+        "roles"
+      ],
+      "type": "object"
+    },
+    "model": "qwen3.5:2b",
+    "options": {
+      "num_predict": 64,
+      "seed": 17,
+      "temperature": 0
+    },
+    "stream": false,
+    "think": false
+  },
+  "shuffle_seed": 109,
+  "sources": {
+    "M1": [
+      "A pottery workshop balances two contributions against a deduction and a requirement.",
+      [
+        [
+          0,
+          1,
+          "supports"
+        ],
+        [
+          1,
+          2,
+          "precedes"
+        ],
+        [
+          2,
+          3,
+          "modulates"
+        ]
+      ],
+      [
+        "gt",
+        [
+          "sub",
+          [
+            "add",
+            "r1",
+            "r2"
+          ],
+          "r3"
+        ],
+        "r4"
+      ]
+    ],
+    "M2": [
+      "A ski station compares a larger exposure to the allowance that remains.",
+      [
+        [
+          0,
+          2,
+          "precedes"
+        ],
+        [
+          1,
+          2,
+          "modulates"
+        ],
+        [
+          2,
+          3,
+          "supports"
+        ]
+      ],
+      [
+        "gt",
+        [
+          "max",
+          "r1",
+          "r2"
+        ],
+        [
+          "sub",
+          "r3",
+          "r4"
+        ]
+      ]
+    ],
+    "M3": [
+      "A printing line is restricted by a bottleneck and must match a residual order.",
+      [
+        [
+          0,
+          1,
+          "modulates"
+        ],
+        [
+          0,
+          2,
+          "supports"
+        ],
+        [
+          2,
+          3,
+          "precedes"
+        ]
+      ],
+      [
+        "eq",
+        [
+          "sub",
+          "r3",
+          "r4"
+        ],
+        [
+          "sub",
+          "r1",
+          [
+            "max",
+            0,
+            [
+              "sub",
+              "r1",
+              "r2"
+            ]
+          ]
+        ]
+      ]
+    ]
+  },
+  "targets": [
+    {
+      "answer": [
+        "M1",
+        [
+          "A",
+          "B",
+          "D",
+          "C"
+        ]
+      ],
+      "description": "A reef sensor station issuing reports.",
+      "edges": [
+        [
+          "A",
+          "B",
+          "supports"
+        ],
+        [
+          "B",
+          "D",
+          "precedes"
+        ],
+        [
+          "D",
+          "C",
+          "modulates"
+        ]
+      ],
+      "id": "T01",
+      "oracle": "262/625",
+      "prompt": "Match the target to a source only if all directed typed relations match exactly under a unique one-to-one renaming. Preserve the edge direction and relation word.\nSources:\nM1: A pottery workshop balances two contributions against a deduction and a requirement. r1 supports r2. r2 precedes r3. r3 modulates r4.\nM2: A ski station compares a larger exposure to the allowance that remains. r1 precedes r3. r2 modulates r3. r3 supports r4.\nM3: A printing line is restricted by a bottleneck and must match a residual order. r1 modulates r2. r1 supports r3. r3 precedes r4.\nTarget:\nA reef sensor station issuing reports. A supports B. B precedes D. D modulates C.\nReturn only JSON with keys rule and roles. Put the target IDs in source order r1, r2, r3, r4. If no unique match exists, return {\"rule\":\"none\",\"roles\":[]}.",
+      "variables": [
+        [
+          2,
+          7,
+          3
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          3,
+          8,
+          8
+        ],
+        [
+          2,
+          6,
+          4
+        ]
+      ]
+    },
+    {
+      "answer": [
+        "M2",
+        [
+          "C",
+          "B",
+          "A",
+          "D"
+        ]
+      ],
+      "description": "A municipal record migration.",
+      "edges": [
+        [
+          "A",
+          "D",
+          "supports"
+        ],
+        [
+          "B",
+          "A",
+          "modulates"
+        ],
+        [
+          "C",
+          "A",
+          "precedes"
+        ]
+      ],
+      "id": "T02",
+      "oracle": "1",
+      "prompt": "Match the target to a source only if all directed typed relations match exactly under a unique one-to-one renaming. Preserve the edge direction and relation word.\nSources:\nM1: A pottery workshop balances two contributions against a deduction and a requirement. r1 supports r2. r2 precedes r3. r3 modulates r4.\nM2: A ski station compares a larger exposure to the allowance that remains. r1 precedes r3. r2 modulates r3. r3 supports r4.\nM3: A printing line is restricted by a bottleneck and must match a residual order. r1 modulates r2. r1 supports r3. r3 precedes r4.\nTarget:\nA municipal record migration. A supports D. B modulates A. C precedes A.\nReturn only JSON with keys rule and roles. Put the target IDs in source order r1, r2, r3, r4. If no unique match exists, return {\"rule\":\"none\",\"roles\":[]}.",
+      "variables": [
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          3,
+          8,
+          8
+        ],
+        [
+          2,
+          6,
+          4
+        ],
+        [
+          2,
+          7,
+          3
+        ]
+      ]
+    },
+    {
+      "answer": [
+        "M3",
+        [
+          "B",
+          "D",
+          "A",
+          "C"
+        ]
+      ],
+      "description": "A board game with changing scores.",
+      "edges": [
+        [
+          "A",
+          "C",
+          "precedes"
+        ],
+        [
+          "B",
+          "A",
+          "supports"
+        ],
+        [
+          "B",
+          "D",
+          "modulates"
+        ]
+      ],
+      "id": "T03",
+      "oracle": "57/250",
+      "prompt": "Match the target to a source only if all directed typed relations match exactly under a unique one-to-one renaming. Preserve the edge direction and relation word.\nSources:\nM1: A pottery workshop balances two contributions against a deduction and a requirement. r1 supports r2. r2 precedes r3. r3 modulates r4.\nM2: A ski station compares a larger exposure to the allowance that remains. r1 precedes r3. r2 modulates r3. r3 supports r4.\nM3: A printing line is restricted by a bottleneck and must match a residual order. r1 modulates r2. r1 supports r3. r3 precedes r4.\nTarget:\nA board game with changing scores. A precedes C. B supports A. B modulates D.\nReturn only JSON with keys rule and roles. Put the target IDs in source order r1, r2, r3, r4. If no unique match exists, return {\"rule\":\"none\",\"roles\":[]}.",
+      "variables": [
+        [
+          3,
+          8,
+          8
+        ],
+        [
+          2,
+          6,
+          4
+        ],
+        [
+          2,
+          7,
+          3
+        ],
+        [
+          1,
+          4,
+          6
+        ]
+      ]
+    },
+    {
+      "answer": [
+        "M1",
+        [
+          "C",
+          "D",
+          "A",
+          "B"
+        ]
+      ],
+      "description": "An astronomy observation schedule.",
+      "edges": [
+        [
+          "A",
+          "B",
+          "modulates"
+        ],
+        [
+          "C",
+          "D",
+          "supports"
+        ],
+        [
+          "D",
+          "A",
+          "precedes"
+        ]
+      ],
+      "id": "T04",
+      "oracle": "151/1250",
+      "prompt": "Match the target to a source only if all directed typed relations match exactly under a unique one-to-one renaming. Preserve the edge direction and relation word.\nSources:\nM1: A pottery workshop balances two contributions against a deduction and a requirement. r1 supports r2. r2 precedes r3. r3 modulates r4.\nM2: A ski station compares a larger exposure to the allowance that remains. r1 precedes r3. r2 modulates r3. r3 supports r4.\nM3: A printing line is restricted by a bottleneck and must match a residual order. r1 modulates r2. r1 supports r3. r3 precedes r4.\nTarget:\nAn astronomy observation schedule. A modulates B. C supports D. D precedes A.\nReturn only JSON with keys rule and roles. Put the target IDs in source order r1, r2, r3, r4. If no unique match exists, return {\"rule\":\"none\",\"roles\":[]}.",
+      "variables": [
+        [
+          2,
+          6,
+          4
+        ],
+        [
+          2,
+          7,
+          3
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          3,
+          8,
+          8
+        ]
+      ]
+    },
+    {
+      "answer": [
+        "M2",
+        [
+          "C",
+          "A",
+          "B",
+          "D"
+        ]
+      ],
+      "description": "A seed archive with storage rules.",
+      "edges": [
+        [
+          "A",
+          "B",
+          "modulates"
+        ],
+        [
+          "B",
+          "D",
+          "supports"
+        ],
+        [
+          "C",
+          "B",
+          "precedes"
+        ]
+      ],
+      "id": "T05",
+      "oracle": "1",
+      "prompt": "Match the target to a source only if all directed typed relations match exactly under a unique one-to-one renaming. Preserve the edge direction and relation word.\nSources:\nM1: A pottery workshop balances two contributions against a deduction and a requirement. r1 supports r2. r2 precedes r3. r3 modulates r4.\nM2: A ski station compares a larger exposure to the allowance that remains. r1 precedes r3. r2 modulates r3. r3 supports r4.\nM3: A printing line is restricted by a bottleneck and must match a residual order. r1 modulates r2. r1 supports r3. r3 precedes r4.\nTarget:\nA seed archive with storage rules. A modulates B. B supports D. C precedes B.\nReturn only JSON with keys rule and roles. Put the target IDs in source order r1, r2, r3, r4. If no unique match exists, return {\"rule\":\"none\",\"roles\":[]}.",
+      "variables": [
+        [
+          2,
+          7,
+          3
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          3,
+          8,
+          8
+        ],
+        [
+          2,
+          6,
+          4
+        ]
+      ]
+    },
+    {
+      "answer": [
+        "M3",
+        [
+          "D",
+          "C",
+          "A",
+          "B"
+        ]
+      ],
+      "description": "A kitchen order dashboard.",
+      "edges": [
+        [
+          "A",
+          "B",
+          "precedes"
+        ],
+        [
+          "D",
+          "A",
+          "supports"
+        ],
+        [
+          "D",
+          "C",
+          "modulates"
+        ]
+      ],
+      "id": "T06",
+      "oracle": "0",
+      "prompt": "Match the target to a source only if all directed typed relations match exactly under a unique one-to-one renaming. Preserve the edge direction and relation word.\nSources:\nM1: A pottery workshop balances two contributions against a deduction and a requirement. r1 supports r2. r2 precedes r3. r3 modulates r4.\nM2: A ski station compares a larger exposure to the allowance that remains. r1 precedes r3. r2 modulates r3. r3 supports r4.\nM3: A printing line is restricted by a bottleneck and must match a residual order. r1 modulates r2. r1 supports r3. r3 precedes r4.\nTarget:\nA kitchen order dashboard. A precedes B. D supports A. D modulates C.\nReturn only JSON with keys rule and roles. Put the target IDs in source order r1, r2, r3, r4. If no unique match exists, return {\"rule\":\"none\",\"roles\":[]}.",
+      "variables": [
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          3,
+          8,
+          8
+        ],
+        [
+          2,
+          6,
+          4
+        ],
+        [
+          2,
+          7,
+          3
+        ]
+      ]
+    },
+    {
+      "answer": [
+        "M1",
+        [
+          "C",
+          "B",
+          "A",
+          "D"
+        ]
+      ],
+      "description": "A library lending counter.",
+      "edges": [
+        [
+          "A",
+          "D",
+          "modulates"
+        ],
+        [
+          "B",
+          "A",
+          "precedes"
+        ],
+        [
+          "C",
+          "B",
+          "supports"
+        ]
+      ],
+      "id": "T07",
+      "oracle": "197/250",
+      "prompt": "Match the target to a source only if all directed typed relations match exactly under a unique one-to-one renaming. Preserve the edge direction and relation word.\nSources:\nM1: A pottery workshop balances two contributions against a deduction and a requirement. r1 supports r2. r2 precedes r3. r3 modulates r4.\nM2: A ski station compares a larger exposure to the allowance that remains. r1 precedes r3. r2 modulates r3. r3 supports r4.\nM3: A printing line is restricted by a bottleneck and must match a residual order. r1 modulates r2. r1 supports r3. r3 precedes r4.\nTarget:\nA library lending counter. A modulates D. B precedes A. C supports B.\nReturn only JSON with keys rule and roles. Put the target IDs in source order r1, r2, r3, r4. If no unique match exists, return {\"rule\":\"none\",\"roles\":[]}.",
+      "variables": [
+        [
+          3,
+          8,
+          8
+        ],
+        [
+          2,
+          6,
+          4
+        ],
+        [
+          2,
+          7,
+          3
+        ],
+        [
+          1,
+          4,
+          6
+        ]
+      ]
+    },
+    {
+      "answer": [
+        "M2",
+        [
+          "D",
+          "B",
+          "A",
+          "C"
+        ]
+      ],
+      "description": "A music studio queue.",
+      "edges": [
+        [
+          "A",
+          "C",
+          "supports"
+        ],
+        [
+          "B",
+          "A",
+          "modulates"
+        ],
+        [
+          "D",
+          "A",
+          "precedes"
+        ]
+      ],
+      "id": "T08",
+      "oracle": "571/625",
+      "prompt": "Match the target to a source only if all directed typed relations match exactly under a unique one-to-one renaming. Preserve the edge direction and relation word.\nSources:\nM1: A pottery workshop balances two contributions against a deduction and a requirement. r1 supports r2. r2 precedes r3. r3 modulates r4.\nM2: A ski station compares a larger exposure to the allowance that remains. r1 precedes r3. r2 modulates r3. r3 supports r4.\nM3: A printing line is restricted by a bottleneck and must match a residual order. r1 modulates r2. r1 supports r3. r3 precedes r4.\nTarget:\nA music studio queue. A supports C. B modulates A. D precedes A.\nReturn only JSON with keys rule and roles. Put the target IDs in source order r1, r2, r3, r4. If no unique match exists, return {\"rule\":\"none\",\"roles\":[]}.",
+      "variables": [
+        [
+          2,
+          6,
+          4
+        ],
+        [
+          2,
+          7,
+          3
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          3,
+          8,
+          8
+        ]
+      ]
+    },
+    {
+      "answer": [
+        "M3",
+        [
+          "C",
+          "D",
+          "B",
+          "A"
+        ]
+      ],
+      "description": "A building maintenance roster.",
+      "edges": [
+        [
+          "B",
+          "A",
+          "precedes"
+        ],
+        [
+          "C",
+          "B",
+          "supports"
+        ],
+        [
+          "C",
+          "D",
+          "modulates"
+        ]
+      ],
+      "id": "T09",
+      "oracle": "6/125",
+      "prompt": "Match the target to a source only if all directed typed relations match exactly under a unique one-to-one renaming. Preserve the edge direction and relation word.\nSources:\nM1: A pottery workshop balances two contributions against a deduction and a requirement. r1 supports r2. r2 precedes r3. r3 modulates r4.\nM2: A ski station compares a larger exposure to the allowance that remains. r1 precedes r3. r2 modulates r3. r3 supports r4.\nM3: A printing line is restricted by a bottleneck and must match a residual order. r1 modulates r2. r1 supports r3. r3 precedes r4.\nTarget:\nA building maintenance roster. B precedes A. C supports B. C modulates D.\nReturn only JSON with keys rule and roles. Put the target IDs in source order r1, r2, r3, r4. If no unique match exists, return {\"rule\":\"none\",\"roles\":[]}.",
+      "variables": [
+        [
+          2,
+          7,
+          3
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          3,
+          8,
+          8
+        ],
+        [
+          2,
+          6,
+          4
+        ]
+      ]
+    },
+    {
+      "answer": null,
+      "description": "A pottery workshop with peer control.",
+      "edges": [
+        [
+          "A",
+          "B",
+          "supports"
+        ],
+        [
+          "B",
+          "C",
+          "precedes"
+        ],
+        [
+          "C",
+          "D",
+          "contradicts"
+        ]
+      ],
+      "id": "T10",
+      "oracle": "None",
+      "prompt": "Match the target to a source only if all directed typed relations match exactly under a unique one-to-one renaming. Preserve the edge direction and relation word.\nSources:\nM1: A pottery workshop balances two contributions against a deduction and a requirement. r1 supports r2. r2 precedes r3. r3 modulates r4.\nM2: A ski station compares a larger exposure to the allowance that remains. r1 precedes r3. r2 modulates r3. r3 supports r4.\nM3: A printing line is restricted by a bottleneck and must match a residual order. r1 modulates r2. r1 supports r3. r3 precedes r4.\nTarget:\nA pottery workshop with peer control. A supports B. B precedes C. C contradicts D.\nReturn only JSON with keys rule and roles. Put the target IDs in source order r1, r2, r3, r4. If no unique match exists, return {\"rule\":\"none\",\"roles\":[]}.",
+      "variables": [
+        [
+          2,
+          7,
+          3
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          3,
+          8,
+          8
+        ],
+        [
+          2,
+          6,
+          4
+        ]
+      ]
+    },
+    {
+      "answer": null,
+      "description": "A ski station with a ring of dependent activities.",
+      "edges": [
+        [
+          "A",
+          "B",
+          "precedes"
+        ],
+        [
+          "B",
+          "C",
+          "precedes"
+        ],
+        [
+          "C",
+          "D",
+          "precedes"
+        ],
+        [
+          "D",
+          "A",
+          "precedes"
+        ]
+      ],
+      "id": "T11",
+      "oracle": "None",
+      "prompt": "Match the target to a source only if all directed typed relations match exactly under a unique one-to-one renaming. Preserve the edge direction and relation word.\nSources:\nM1: A pottery workshop balances two contributions against a deduction and a requirement. r1 supports r2. r2 precedes r3. r3 modulates r4.\nM2: A ski station compares a larger exposure to the allowance that remains. r1 precedes r3. r2 modulates r3. r3 supports r4.\nM3: A printing line is restricted by a bottleneck and must match a residual order. r1 modulates r2. r1 supports r3. r3 precedes r4.\nTarget:\nA ski station with a ring of dependent activities. A precedes B. B precedes C. C precedes D. D precedes A.\nReturn only JSON with keys rule and roles. Put the target IDs in source order r1, r2, r3, r4. If no unique match exists, return {\"rule\":\"none\",\"roles\":[]}.",
+      "variables": [
+        [
+          2,
+          7,
+          3
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          3,
+          8,
+          8
+        ],
+        [
+          2,
+          6,
+          4
+        ]
+      ]
+    },
+    {
+      "answer": null,
+      "description": "A printing line where three identical roles report to one controller.",
+      "edges": [
+        [
+          "A",
+          "D",
+          "supports"
+        ],
+        [
+          "B",
+          "D",
+          "supports"
+        ],
+        [
+          "C",
+          "D",
+          "supports"
+        ]
+      ],
+      "id": "T12",
+      "oracle": "None",
+      "prompt": "Match the target to a source only if all directed typed relations match exactly under a unique one-to-one renaming. Preserve the edge direction and relation word.\nSources:\nM1: A pottery workshop balances two contributions against a deduction and a requirement. r1 supports r2. r2 precedes r3. r3 modulates r4.\nM2: A ski station compares a larger exposure to the allowance that remains. r1 precedes r3. r2 modulates r3. r3 supports r4.\nM3: A printing line is restricted by a bottleneck and must match a residual order. r1 modulates r2. r1 supports r3. r3 precedes r4.\nTarget:\nA printing line where three identical roles report to one controller. A supports D. B supports D. C supports D.\nReturn only JSON with keys rule and roles. Put the target IDs in source order r1, r2, r3, r4. If no unique match exists, return {\"rule\":\"none\",\"roles\":[]}.",
+      "variables": [
+        [
+          2,
+          7,
+          3
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          3,
+          8,
+          8
+        ],
+        [
+          2,
+          6,
+          4
+        ]
+      ]
+    }
+  ]
+}

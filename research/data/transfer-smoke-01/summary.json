@@ -1,0 +1,1 @@
+{"arms": {"correct_mapping": {"attempted": 4, "matched_brier": 0.0049999999999999975, "valid": 4}, "facts": {"attempted": 4, "matched_brier": 0.20750000000000002, "valid": 4}, "wrong_mapping": {"attempted": 4, "matched_brier": 0.20750000000000002, "valid": 4}}, "cases": 4, "complete_cases": 4, "constant_50_matched_brier": 0.25}

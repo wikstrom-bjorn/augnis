@@ -1,0 +1,40 @@
+{
+  "decision": "positive_signal",
+  "cases": 12,
+  "matched": {
+    "streak": 4,
+    "race": 4,
+    "overflow": 4
+  },
+  "family_mse": {
+    "streak": {
+      "prompt_only": 0.21298435999999998,
+      "symbolic": 0.0,
+      "reversed_binding": 0.008946
+    },
+    "race": {
+      "prompt_only": 0.08511748000000001,
+      "symbolic": 0.0,
+      "reversed_binding": 0.26394744
+    },
+    "overflow": {
+      "prompt_only": 0.04592399999999999,
+      "symbolic": 0.0,
+      "reversed_binding": 0.24621200000000004
+    }
+  },
+  "macro_mse": {
+    "prompt_only": 0.11467527999999999,
+    "symbolic": 0.0,
+    "reversed_binding": 0.17303514666666667
+  },
+  "improvement": 0.11467527999999999,
+  "family_wins": 3,
+  "max_symbolic_absolute_error": 0.0,
+  "constant_50_macro_mse": 0.08415528,
+  "model_status": {
+    "valid": 12,
+    "parse_error": 0,
+    "provider_error": 0
+  }
+}
