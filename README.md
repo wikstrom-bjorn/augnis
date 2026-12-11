@@ -1,7 +1,7 @@
 # Augnis
 
 <p align="center">
-  <img src="design/augnis-mark.svg" alt="Augnis logo mark" width="128">
+  <img src="design/augnis-mark-open-a.svg" alt="Augnis logo mark" width="128">
 </p>
 
 <p align="center"><strong>Augmented Cognition Substrate for LLMs</strong></p>
