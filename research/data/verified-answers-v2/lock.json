@@ -1,0 +1,116 @@
+{
+  "cells": {
+    "github_release": {
+      "items": [
+        "fastapi/fastapi",
+        "python-attrs/attrs",
+        "scrapy/scrapy",
+        "tornadoweb/tornado",
+        "aio-libs/aiohttp",
+        "celery/celery",
+        "wikstrom-bjorn/no-such-repo-probe-v2"
+      ],
+      "offline_series": [
+        "wikstrom-bjorn/no-such-repo-probe-v2",
+        "aio-libs/aiohttp",
+        "celery/celery",
+        "scrapy/scrapy",
+        "tornadoweb/tornado",
+        "fastapi/fastapi",
+        "python-attrs/attrs"
+      ],
+      "online_series": [
+        "tornadoweb/tornado",
+        "fastapi/fastapi",
+        "wikstrom-bjorn/no-such-repo-probe-v2",
+        "tornadoweb/tornado",
+        "python-attrs/attrs",
+        "celery/celery",
+        "fastapi/fastapi",
+        "scrapy/scrapy",
+        "scrapy/scrapy",
+        "aio-libs/aiohttp",
+        "celery/celery",
+        "aio-libs/aiohttp",
+        "wikstrom-bjorn/no-such-repo-probe-v2",
+        "python-attrs/attrs"
+      ],
+      "unresolvable": [
+        "tornadoweb/tornado",
+        "wikstrom-bjorn/no-such-repo-probe-v2"
+      ]
+    },
+    "pypi_version": {
+      "items": [
+        "fastapi",
+        "attrs",
+        "scrapy",
+        "tornado",
+        "aiohttp",
+        "celery",
+        "augnis-nonexistent-probe-v2"
+      ],
+      "offline_series": [
+        "augnis-nonexistent-probe-v2",
+        "aiohttp",
+        "celery",
+        "scrapy",
+        "tornado",
+        "fastapi",
+        "attrs"
+      ],
+      "online_series": [
+        "tornado",
+        "fastapi",
+        "augnis-nonexistent-probe-v2",
+        "tornado",
+        "attrs",
+        "celery",
+        "fastapi",
+        "scrapy",
+        "scrapy",
+        "aiohttp",
+        "celery",
+        "aiohttp",
+        "augnis-nonexistent-probe-v2",
+        "attrs"
+      ],
+      "unresolvable": [
+        "augnis-nonexistent-probe-v2"
+      ]
+    }
+  },
+  "gate": "Within every model and question-type cell: verified_store must present zero wrong or unsourced facts, cover strictly more questions than abstain_only, match verify_every_answer on ONLINE coverage, and use strictly fewer verifications ONLINE. A cell is informative only if model_only presents at least one wrong fact there; cells where it does not are reported as inconclusive and excluded from the pass. The study passes only if every informative cell passes and at least three cells are informative.",
+  "hashes": {
+    "run_verified_answers_v2.py": "e134a4b2cd1aa5e677741159b69cc180f5df2e4483dd353cf5bd5ad4b55b9f65",
+    "verified_answer_trial.py": "b8b90ee8d50b6b9b5e901d2eb2f33627f0cd2ef6f63613f9332d5f0ddaf6d600"
+  },
+  "models": {
+    "phi3:14b": "cf611a26b048362dce8f39ef9bb1c9c33c06b70408fe88eb2286253c707d7471",
+    "qwen3.5:2b": "0689d44085e06d165161a8a9a1731344278cfb5aade63a3c3dbdb48ab54b130a"
+  },
+  "ollama": {
+    "version": "0.40.21"
+  },
+  "options": {
+    "num_ctx": 2048,
+    "num_predict": 48,
+    "seed": 17,
+    "temperature": 0
+  },
+  "policies": [
+    "model_only",
+    "abstain_only",
+    "verify_every_answer",
+    "verified_store"
+  ],
+  "prompts": {
+    "github_release": "What is the tag name of the latest release of the GitHub repository \"<item>\"? Answer from your own knowledge, for example \"v1.2.3\". Output JSON only, with exactly one key \"answer\": the value as a string, or null if you do not know.",
+    "pypi_version": "What is the latest released version of the Python package \"<item>\" on PyPI? Answer from your own knowledge. Output JSON only, with exactly one key \"answer\": the value as a string, or null if you do not know."
+  },
+  "question_types": [
+    "github_release",
+    "pypi_version"
+  ],
+  "truth_sha256": "7afc0a5a9098f71fa3c4b0cc2104072b1b8f0ba393c8f80e3b29c523fb7991e3"
+}

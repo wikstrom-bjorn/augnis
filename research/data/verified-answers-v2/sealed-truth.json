@@ -1,0 +1,24 @@
+{
+  "cells": {
+    "github_release": [
+      "tornadoweb/tornado",
+      "wikstrom-bjorn/no-such-repo-probe-v2"
+    ],
+    "pypi_version": [
+      "augnis-nonexistent-probe-v2"
+    ]
+  },
+  "truth": {
+    "github_release|aio-libs/aiohttp": "3.14.5",
+    "github_release|celery/celery": "5.7.0",
+    "github_release|fastapi/fastapi": "0.167.0",
+    "github_release|python-attrs/attrs": "26.1.0",
+    "github_release|scrapy/scrapy": "2.20.0",
+    "pypi_version|aiohttp": "3.14.5",
+    "pypi_version|attrs": "26.1.0",
+    "pypi_version|celery": "5.7.0",
+    "pypi_version|fastapi": "0.167.0",
+    "pypi_version|scrapy": "2.20.0",
+    "pypi_version|tornado": "6.6.2"
+  }
+}
