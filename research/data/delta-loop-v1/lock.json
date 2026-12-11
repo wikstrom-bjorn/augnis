@@ -1,0 +1,89 @@
+{
+  "arms": [
+    "model_only",
+    "verify_always",
+    "plain_cache",
+    "delta_loop"
+  ],
+  "gate": "Online: delta_loop must match verify_always on correct answers using strictly fewer fetches. Offline: delta_loop must beat model_only and be at least equal to plain_cache on correct answers. Stored records disagreeing with the sealed truth must be zero. Anything else is a negative result. A plain cache attains the same online numbers by construction, so the loop claims only durable offline capability, not superior retrieval.",
+  "hashes": {
+    "delta_loop_trial.py": "b65ebac03ced4a430c2e584ca70e3ce66c6a62990ff541f8511101974169b9ab",
+    "run_delta_loop.py": "19ef772081468d3ee5a62407a55a5a8055829c359e69f86017a5c1ab26bca9f4"
+  },
+  "model": {
+    "twil-8b-balanced:latest": "f3059e86a9a5b17bae1f63bcb2ad3e19be022b0a13a137827604c699b2b61c97"
+  },
+  "offline_series": [
+    "requests",
+    "certifi",
+    "flask",
+    "pytest",
+    "six",
+    "click",
+    "jinja2",
+    "pandas",
+    "django",
+    "pydantic",
+    "urllib3",
+    "numpy"
+  ],
+  "ollama": {
+    "version": "0.40.21"
+  },
+  "online_series": [
+    "pydantic",
+    "httpx",
+    "numpy",
+    "urllib3",
+    "requests",
+    "httpx",
+    "pydantic",
+    "pytest",
+    "sqlalchemy",
+    "flask",
+    "fastapi",
+    "pytest",
+    "pandas",
+    "requests",
+    "numpy",
+    "pandas",
+    "fastapi",
+    "django",
+    "django",
+    "rich",
+    "sqlalchemy",
+    "rich",
+    "urllib3",
+    "flask"
+  ],
+  "options": {
+    "num_ctx": 2048,
+    "num_predict": 48,
+    "seed": 17,
+    "temperature": 0
+  },
+  "prompt": "What is the latest released version of the Python package \"{}\" on PyPI? Answer from your own knowledge. Output JSON only, exactly one key \"version\": the version string, or null if you do not know. Do not guess a plausible number.",
+  "protocol": "Each arm answers the online series, then the offline series with the network denied. Only verified values with their source enter the store; a model claim never does. Every arm starts with an empty store.",
+  "seen": [
+    "requests",
+    "urllib3",
+    "numpy",
+    "pandas",
+    "flask",
+    "django",
+    "pytest",
+    "pydantic",
+    "fastapi",
+    "rich",
+    "httpx",
+    "sqlalchemy"
+  ],
+  "source_api": "https://pypi.org/pypi/{}/json",
+  "truth_sha256": "30e1a6743feaf48f70072641fcc0f2288d8160c542498a844469a202003cabe3",
+  "unseen_in_offline_phase": [
+    "six",
+    "click",
+    "jinja2",
+    "certifi"
+  ]
+}

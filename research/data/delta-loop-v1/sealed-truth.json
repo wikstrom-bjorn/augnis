@@ -1,0 +1,68 @@
+{
+  "truth": {
+    "certifi": {
+      "source": "https://pypi.org/pypi/certifi/json",
+      "version": "2026.11.20"
+    },
+    "click": {
+      "source": "https://pypi.org/pypi/click/json",
+      "version": "8.5.1"
+    },
+    "django": {
+      "source": "https://pypi.org/pypi/django/json",
+      "version": "6.1.4"
+    },
+    "fastapi": {
+      "source": "https://pypi.org/pypi/fastapi/json",
+      "version": "0.167.0"
+    },
+    "flask": {
+      "source": "https://pypi.org/pypi/flask/json",
+      "version": "3.1.3"
+    },
+    "httpx": {
+      "source": "https://pypi.org/pypi/httpx/json",
+      "version": "0.29.0"
+    },
+    "jinja2": {
+      "source": "https://pypi.org/pypi/jinja2/json",
+      "version": "3.1.6"
+    },
+    "numpy": {
+      "source": "https://pypi.org/pypi/numpy/json",
+      "version": "2.5.5"
+    },
+    "pandas": {
+      "source": "https://pypi.org/pypi/pandas/json",
+      "version": "3.1.2"
+    },
+    "pydantic": {
+      "source": "https://pypi.org/pypi/pydantic/json",
+      "version": "2.14.4"
+    },
+    "pytest": {
+      "source": "https://pypi.org/pypi/pytest/json",
+      "version": "9.2.0"
+    },
+    "requests": {
+      "source": "https://pypi.org/pypi/requests/json",
+      "version": "2.34.2"
+    },
+    "rich": {
+      "source": "https://pypi.org/pypi/rich/json",
+      "version": "15.0.0"
+    },
+    "six": {
+      "source": "https://pypi.org/pypi/six/json",
+      "version": "1.17.0"
+    },
+    "sqlalchemy": {
+      "source": "https://pypi.org/pypi/sqlalchemy/json",
+      "version": "2.1.10"
+    },
+    "urllib3": {
+      "source": "https://pypi.org/pypi/urllib3/json",
+      "version": "2.8.0"
+    }
+  }
+}
