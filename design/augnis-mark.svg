@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 112" role="img" aria-labelledby="title desc">
+  <title id="title">Augnis mark</title>
+  <desc id="desc">Two connected base nodes with an augmented point above them.</desc>
+  <g fill="none" stroke="#11161B" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 84 64 32"/>
+    <path d="M106 84 64 32"/>
+    <path d="M22 84h84"/>
+  </g>
+  <circle cx="22" cy="84" r="10" fill="#11161B"/>
+  <circle cx="106" cy="84" r="10" fill="#11161B"/>
+  <circle cx="64" cy="22" r="11" fill="#E6A34A"/>
+</svg>
