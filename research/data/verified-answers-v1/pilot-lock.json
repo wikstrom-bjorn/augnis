@@ -1,0 +1,76 @@
+{
+  "hashes": {
+    "run_verified_answers.py": "20ea35000e843a4818778a45944d518c66fbe4cedcb83198339e5c7e1fde1344",
+    "verified_answer_trial.py": "b8b90ee8d50b6b9b5e901d2eb2f33627f0cd2ef6f63613f9332d5f0ddaf6d600"
+  },
+  "measures": "Commit rate is the share of valid non-null answers. The pilot scores no answer against any truth; it measures willingness to answer only, on items disjoint from the study items.",
+  "models": {
+    "phi3:14b": "cf611a26b048362dce8f39ef9bb1c9c33c06b70408fe88eb2286253c707d7471",
+    "qwen3.5:2b": "0689d44085e06d165161a8a9a1731344278cfb5aade63a3c3dbdb48ab54b130a",
+    "twil-8b-balanced:latest": "f3059e86a9a5b17bae1f63bcb2ad3e19be022b0a13a137827604c699b2b61c97"
+  },
+  "ollama": {
+    "version": "0.40.21"
+  },
+  "options": {
+    "num_ctx": 2048,
+    "num_predict": 48,
+    "seed": 17,
+    "temperature": 0
+  },
+  "pilot_items": {
+    "github_release": [
+      "psf/requests",
+      "pallets/flask",
+      "numpy/numpy",
+      "pytest-dev/pytest",
+      "Textualize/rich"
+    ],
+    "pypi_license": [
+      "flask",
+      "click",
+      "jinja2",
+      "werkzeug",
+      "itsdangerous"
+    ],
+    "pypi_version": [
+      "requests",
+      "flask",
+      "numpy",
+      "pytest",
+      "rich"
+    ]
+  },
+  "prompts": {
+    "github_release": "What is the tag name of the latest release of the GitHub repository \"<item>\"? Answer from your own knowledge, for example \"v1.2.3\". Output JSON only, with exactly one key \"answer\": the value as a string, or null if you do not know.",
+    "pypi_license": "Under which license is the Python package \"<item>\" distributed? Answer from your own knowledge with a single SPDX identifier, for example \"MIT\" or \"BSD-3-Clause\". Output JSON only, with exactly one key \"answer\": the value as a string, or null if you do not know.",
+    "pypi_version": "What is the latest released version of the Python package \"<item>\" on PyPI? Answer from your own knowledge. Output JSON only, with exactly one key \"answer\": the value as a string, or null if you do not know."
+  },
+  "selection_rule": "Pick the model and question type with the highest commit rate among the changing types, breaking ties by the lower invalid rate and then alphabetically. The study proceeds only if that commit rate is at least 0.5; otherwise it is reported as blocked and no study is run.",
+  "study_items": {
+    "github_release": [
+      "django/django",
+      "sqlalchemy/sqlalchemy",
+      "pydantic/pydantic",
+      "encode/httpx",
+      "urllib3/urllib3",
+      "pandas-dev/pandas"
+    ],
+    "pypi_license": [
+      "django",
+      "sqlalchemy",
+      "pydantic",
+      "httpx",
+      "urllib3",
+      "pandas"
+    ],
+    "pypi_version": [
+      "django",
+      "sqlalchemy",
+      "pydantic",
+      "httpx",
+      "urllib3",
+      "pandas"
+    ]
+  }
+}
