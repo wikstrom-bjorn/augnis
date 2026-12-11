@@ -2,7 +2,9 @@
 
 **Augmented Cognition Substrate for LLMs**
 
-Turn any small model into a grounded reasoner with structural analogy, calibrated uncertainty, and updatable knowledge.
+An experimental external cognitive substrate for small and local language models: typed knowledge graphs, cross-domain structural analogy, explicit uncertainty, and updatable knowledge outside model weights.
+
+> **Status:** Alpha. The graph, routing, prediction, and calibration primitives are implemented; the evaluation claims and higher-level learning loops are still experimental.
 
 ---
 
