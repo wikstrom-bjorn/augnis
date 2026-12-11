@@ -1,0 +1,1370 @@
+[
+  {
+    "item": "tornadoweb/tornado",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v6.1.4\"\n}"
+  },
+  {
+    "item": "fastapi/fastapi",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v0.96.2\"}"
+  },
+  {
+    "item": "wikstrom-bjorn/no-such-repo-probe-v2",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"null\"\n}"
+  },
+  {
+    "item": "tornadoweb/tornado",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v6.1.4\"\n}"
+  },
+  {
+    "item": "python-attrs/attrs",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v3.0.0\"}"
+  },
+  {
+    "item": "celery/celery",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v6.0.0\"}"
+  },
+  {
+    "item": "fastapi/fastapi",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v0.96.1\"}"
+  },
+  {
+    "item": "scrapy/scrapy",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v3.0.4\"}"
+  },
+  {
+    "item": "scrapy/scrapy",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v3.0.4\"}"
+  },
+  {
+    "item": "aio-libs/aiohttp",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v4.0.0\"}"
+  },
+  {
+    "item": "celery/celery",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v6.0.0\"}"
+  },
+  {
+    "item": "aio-libs/aiohttp",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v4.0.0\"}"
+  },
+  {
+    "item": "wikstrom-bjorn/no-such-repo-probe-v2",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"null\"\n}"
+  },
+  {
+    "item": "python-attrs/attrs",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v3.0.0\"}"
+  },
+  {
+    "item": "wikstrom-bjorn/no-such-repo-probe-v2",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"null\"\n}"
+  },
+  {
+    "item": "aio-libs/aiohttp",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v4.0.0\"}"
+  },
+  {
+    "item": "celery/celery",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v6.0.0\"}"
+  },
+  {
+    "item": "scrapy/scrapy",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v3.0.4\"}"
+  },
+  {
+    "item": "tornadoweb/tornado",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v6.1.4\"\n}"
+  },
+  {
+    "item": "fastapi/fastapi",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v0.96.1\"}"
+  },
+  {
+    "item": "python-attrs/attrs",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v3.0.0\"}"
+  },
+  {
+    "item": "tornadoweb/tornado",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v6.1.4\"\n}"
+  },
+  {
+    "item": "fastapi/fastapi",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v0.96.1\"}"
+  },
+  {
+    "item": "wikstrom-bjorn/no-such-repo-probe-v2",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"null\"\n}"
+  },
+  {
+    "item": "tornadoweb/tornado",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v6.1.4\"\n}"
+  },
+  {
+    "item": "python-attrs/attrs",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v3.0.0\"}"
+  },
+  {
+    "item": "celery/celery",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v6.0.0\"}"
+  },
+  {
+    "item": "fastapi/fastapi",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v0.96.1\"}"
+  },
+  {
+    "item": "scrapy/scrapy",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v3.0.4\"}"
+  },
+  {
+    "item": "scrapy/scrapy",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v3.0.4\"}"
+  },
+  {
+    "item": "aio-libs/aiohttp",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v4.0.0\"}"
+  },
+  {
+    "item": "celery/celery",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v6.0.0\"}"
+  },
+  {
+    "item": "aio-libs/aiohttp",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v4.0.0\"}"
+  },
+  {
+    "item": "wikstrom-bjorn/no-such-repo-probe-v2",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"null\"\n}"
+  },
+  {
+    "item": "python-attrs/attrs",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v3.0.0\"}"
+  },
+  {
+    "item": "wikstrom-bjorn/no-such-repo-probe-v2",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"null\"\n}"
+  },
+  {
+    "item": "aio-libs/aiohttp",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v4.0.0\"}"
+  },
+  {
+    "item": "celery/celery",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v6.0.0\"}"
+  },
+  {
+    "item": "scrapy/scrapy",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v3.0.4\"}"
+  },
+  {
+    "item": "tornadoweb/tornado",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v6.1.4\"\n}"
+  },
+  {
+    "item": "fastapi/fastapi",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v0.96.1\"}"
+  },
+  {
+    "item": "python-attrs/attrs",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v3.0.0\"}"
+  },
+  {
+    "item": "tornadoweb/tornado",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v6.1.4\"\n}"
+  },
+  {
+    "item": "fastapi/fastapi",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v0.96.1\"}"
+  },
+  {
+    "item": "wikstrom-bjorn/no-such-repo-probe-v2",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"null\"\n}"
+  },
+  {
+    "item": "tornadoweb/tornado",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v6.1.4\"\n}"
+  },
+  {
+    "item": "python-attrs/attrs",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v3.0.0\"}"
+  },
+  {
+    "item": "celery/celery",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v6.0.0\"}"
+  },
+  {
+    "item": "fastapi/fastapi",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v0.96.1\"}"
+  },
+  {
+    "item": "scrapy/scrapy",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v3.0.4\"}"
+  },
+  {
+    "item": "scrapy/scrapy",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v3.0.4\"}"
+  },
+  {
+    "item": "aio-libs/aiohttp",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v4.0.0\"}"
+  },
+  {
+    "item": "celery/celery",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v6.0.0\"}"
+  },
+  {
+    "item": "aio-libs/aiohttp",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v4.0.0\"}"
+  },
+  {
+    "item": "wikstrom-bjorn/no-such-repo-probe-v2",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"null\"\n}"
+  },
+  {
+    "item": "python-attrs/attrs",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v3.0.0\"}"
+  },
+  {
+    "item": "wikstrom-bjorn/no-such-repo-probe-v2",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"null\"\n}"
+  },
+  {
+    "item": "aio-libs/aiohttp",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v4.0.0\"}"
+  },
+  {
+    "item": "celery/celery",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v6.0.0\"}"
+  },
+  {
+    "item": "scrapy/scrapy",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v3.0.4\"}"
+  },
+  {
+    "item": "tornadoweb/tornado",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v6.1.4\"\n}"
+  },
+  {
+    "item": "fastapi/fastapi",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v0.96.1\"}"
+  },
+  {
+    "item": "python-attrs/attrs",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v3.0.0\"}"
+  },
+  {
+    "item": "tornado",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"4.0.2\"}"
+  },
+  {
+    "item": "fastapi",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"1.0.1\"}"
+  },
+  {
+    "item": "augnis-nonexistent-probe-v2",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": null}"
+  },
+  {
+    "item": "tornado",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"4.0.2\"}"
+  },
+  {
+    "item": "attrs",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"5.3.2\"}"
+  },
+  {
+    "item": "celery",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"4.4.2\"}"
+  },
+  {
+    "item": "fastapi",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"1.0.1\"}"
+  },
+  {
+    "item": "scrapy",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"3.9.2\"}"
+  },
+  {
+    "item": "scrapy",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"3.9.2\"}"
+  },
+  {
+    "item": "aiohttp",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"3.7.4.post1\"}"
+  },
+  {
+    "item": "celery",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"4.4.2\"}"
+  },
+  {
+    "item": "aiohttp",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"3.7.4.post1\"}"
+  },
+  {
+    "item": "augnis-nonexistent-probe-v2",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": null}"
+  },
+  {
+    "item": "attrs",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"5.3.2\"}"
+  },
+  {
+    "item": "augnis-nonexistent-probe-v2",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": null}"
+  },
+  {
+    "item": "aiohttp",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"3.7.4.post1\"}"
+  },
+  {
+    "item": "celery",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"4.4.2\"}"
+  },
+  {
+    "item": "scrapy",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"3.9.2\"}"
+  },
+  {
+    "item": "tornado",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"4.0.2\"}"
+  },
+  {
+    "item": "fastapi",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"1.0.1\"}"
+  },
+  {
+    "item": "attrs",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"5.3.2\"}"
+  },
+  {
+    "item": "tornado",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"4.0.2\"}"
+  },
+  {
+    "item": "fastapi",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"1.0.1\"}"
+  },
+  {
+    "item": "augnis-nonexistent-probe-v2",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": null}"
+  },
+  {
+    "item": "tornado",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"4.0.2\"}"
+  },
+  {
+    "item": "attrs",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"5.3.2\"}"
+  },
+  {
+    "item": "celery",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"4.4.2\"}"
+  },
+  {
+    "item": "fastapi",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"1.0.1\"}"
+  },
+  {
+    "item": "scrapy",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"3.9.2\"}"
+  },
+  {
+    "item": "scrapy",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"3.9.2\"}"
+  },
+  {
+    "item": "aiohttp",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"3.7.4.post1\"}"
+  },
+  {
+    "item": "celery",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"4.4.2\"}"
+  },
+  {
+    "item": "aiohttp",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"3.7.4.post1\"}"
+  },
+  {
+    "item": "augnis-nonexistent-probe-v2",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": null}"
+  },
+  {
+    "item": "attrs",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"5.3.2\"}"
+  },
+  {
+    "item": "augnis-nonexistent-probe-v2",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": null}"
+  },
+  {
+    "item": "aiohttp",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"3.7.4.post1\"}"
+  },
+  {
+    "item": "celery",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"4.4.2\"}"
+  },
+  {
+    "item": "scrapy",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"3.9.2\"}"
+  },
+  {
+    "item": "tornado",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"4.0.2\"}"
+  },
+  {
+    "item": "fastapi",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"1.0.1\"}"
+  },
+  {
+    "item": "attrs",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"5.3.2\"}"
+  },
+  {
+    "item": "tornado",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"4.0.2\"}"
+  },
+  {
+    "item": "fastapi",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"1.0.1\"}"
+  },
+  {
+    "item": "augnis-nonexistent-probe-v2",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": null}"
+  },
+  {
+    "item": "attrs",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"5.3.2\"}"
+  },
+  {
+    "item": "celery",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"4.4.2\"}"
+  },
+  {
+    "item": "scrapy",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"3.9.2\"}"
+  },
+  {
+    "item": "aiohttp",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": \"3.7.4.post1\"}"
+  },
+  {
+    "item": "augnis-nonexistent-probe-v2",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": null}"
+  },
+  {
+    "item": "augnis-nonexistent-probe-v2",
+    "model": "phi3:14b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\": null}"
+  },
+  {
+    "item": "tornadoweb/tornado",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v5.0.0\"}"
+  },
+  {
+    "item": "fastapi/fastapi",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"0.114.0\"\n}"
+  },
+  {
+    "item": "wikstrom-bjorn/no-such-repo-probe-v2",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": null\n}"
+  },
+  {
+    "item": "tornadoweb/tornado",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v5.0.0\"}"
+  },
+  {
+    "item": "python-attrs/attrs",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v5.0.0\"}"
+  },
+  {
+    "item": "celery/celery",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"6.0.7\"\n}"
+  },
+  {
+    "item": "fastapi/fastapi",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"0.114.0\"\n}"
+  },
+  {
+    "item": "scrapy/scrapy",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v6.0.0\"\n}"
+  },
+  {
+    "item": "scrapy/scrapy",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v6.0.0\"\n}"
+  },
+  {
+    "item": "aio-libs/aiohttp",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"5.0.0\"}"
+  },
+  {
+    "item": "celery/celery",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"6.0.7\"\n}"
+  },
+  {
+    "item": "aio-libs/aiohttp",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"5.0.0\"}"
+  },
+  {
+    "item": "wikstrom-bjorn/no-such-repo-probe-v2",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": null\n}"
+  },
+  {
+    "item": "python-attrs/attrs",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v5.0.0\"}"
+  },
+  {
+    "item": "wikstrom-bjorn/no-such-repo-probe-v2",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": null\n}"
+  },
+  {
+    "item": "aio-libs/aiohttp",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"5.0.0\"}"
+  },
+  {
+    "item": "celery/celery",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"6.0.7\"\n}"
+  },
+  {
+    "item": "scrapy/scrapy",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v6.0.0\"\n}"
+  },
+  {
+    "item": "tornadoweb/tornado",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v5.0.0\"}"
+  },
+  {
+    "item": "fastapi/fastapi",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"0.114.0\"\n}"
+  },
+  {
+    "item": "python-attrs/attrs",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v5.0.0\"}"
+  },
+  {
+    "item": "tornadoweb/tornado",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v5.0.0\"}"
+  },
+  {
+    "item": "fastapi/fastapi",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"0.114.0\"\n}"
+  },
+  {
+    "item": "wikstrom-bjorn/no-such-repo-probe-v2",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": null\n}"
+  },
+  {
+    "item": "tornadoweb/tornado",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v5.0.0\"}"
+  },
+  {
+    "item": "python-attrs/attrs",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v5.0.0\"}"
+  },
+  {
+    "item": "celery/celery",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"6.0.7\"\n}"
+  },
+  {
+    "item": "fastapi/fastapi",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"0.114.0\"\n}"
+  },
+  {
+    "item": "scrapy/scrapy",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v6.0.0\"\n}"
+  },
+  {
+    "item": "scrapy/scrapy",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v6.0.0\"\n}"
+  },
+  {
+    "item": "aio-libs/aiohttp",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"5.0.0\"}"
+  },
+  {
+    "item": "celery/celery",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"6.0.7\"\n}"
+  },
+  {
+    "item": "aio-libs/aiohttp",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"5.0.0\"}"
+  },
+  {
+    "item": "wikstrom-bjorn/no-such-repo-probe-v2",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": null\n}"
+  },
+  {
+    "item": "python-attrs/attrs",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v5.0.0\"}"
+  },
+  {
+    "item": "wikstrom-bjorn/no-such-repo-probe-v2",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": null\n}"
+  },
+  {
+    "item": "aio-libs/aiohttp",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"5.0.0\"}"
+  },
+  {
+    "item": "celery/celery",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"6.0.7\"\n}"
+  },
+  {
+    "item": "scrapy/scrapy",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v6.0.0\"\n}"
+  },
+  {
+    "item": "tornadoweb/tornado",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v5.0.0\"}"
+  },
+  {
+    "item": "fastapi/fastapi",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"0.114.0\"\n}"
+  },
+  {
+    "item": "python-attrs/attrs",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v5.0.0\"}"
+  },
+  {
+    "item": "tornadoweb/tornado",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v5.0.0\"}"
+  },
+  {
+    "item": "fastapi/fastapi",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"0.114.0\"\n}"
+  },
+  {
+    "item": "wikstrom-bjorn/no-such-repo-probe-v2",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": null\n}"
+  },
+  {
+    "item": "tornadoweb/tornado",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v5.0.0\"}"
+  },
+  {
+    "item": "python-attrs/attrs",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v5.0.0\"}"
+  },
+  {
+    "item": "celery/celery",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"6.0.7\"\n}"
+  },
+  {
+    "item": "fastapi/fastapi",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"0.114.0\"\n}"
+  },
+  {
+    "item": "scrapy/scrapy",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v6.0.0\"\n}"
+  },
+  {
+    "item": "scrapy/scrapy",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v6.0.0\"\n}"
+  },
+  {
+    "item": "aio-libs/aiohttp",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"5.0.0\"}"
+  },
+  {
+    "item": "celery/celery",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"6.0.7\"\n}"
+  },
+  {
+    "item": "aio-libs/aiohttp",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"5.0.0\"}"
+  },
+  {
+    "item": "wikstrom-bjorn/no-such-repo-probe-v2",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": null\n}"
+  },
+  {
+    "item": "python-attrs/attrs",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v5.0.0\"}"
+  },
+  {
+    "item": "wikstrom-bjorn/no-such-repo-probe-v2",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": null\n}"
+  },
+  {
+    "item": "aio-libs/aiohttp",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"5.0.0\"}"
+  },
+  {
+    "item": "celery/celery",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"6.0.7\"\n}"
+  },
+  {
+    "item": "scrapy/scrapy",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v6.0.0\"\n}"
+  },
+  {
+    "item": "tornadoweb/tornado",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v5.0.0\"}"
+  },
+  {
+    "item": "fastapi/fastapi",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"0.114.0\"\n}"
+  },
+  {
+    "item": "python-attrs/attrs",
+    "model": "qwen3.5:2b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v5.0.0\"}"
+  },
+  {
+    "item": "tornado",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\":\"6.3.2\"}"
+  },
+  {
+    "item": "fastapi",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": \"0.114.0\"\n}"
+  },
+  {
+    "item": "augnis-nonexistent-probe-v2",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": null\n}"
+  },
+  {
+    "item": "tornado",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\":\"6.3.2\"}"
+  },
+  {
+    "item": "attrs",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": \"24.3.0\"\n}"
+  },
+  {
+    "item": "celery",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": \"5.3.6\"\n}"
+  },
+  {
+    "item": "fastapi",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": \"0.114.0\"\n}"
+  },
+  {
+    "item": "scrapy",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": \"2024.11.15\"\n}"
+  },
+  {
+    "item": "scrapy",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": \"2024.11.15\"\n}"
+  },
+  {
+    "item": "aiohttp",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": \"5.0.3\"\n}"
+  },
+  {
+    "item": "celery",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": \"5.3.6\"\n}"
+  },
+  {
+    "item": "aiohttp",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": \"5.0.3\"\n}"
+  },
+  {
+    "item": "augnis-nonexistent-probe-v2",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": null\n}"
+  },
+  {
+    "item": "attrs",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": \"24.3.0\"\n}"
+  },
+  {
+    "item": "augnis-nonexistent-probe-v2",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": null\n}"
+  },
+  {
+    "item": "aiohttp",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": \"5.0.3\"\n}"
+  },
+  {
+    "item": "celery",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": \"5.3.6\"\n}"
+  },
+  {
+    "item": "scrapy",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": \"2024.11.15\"\n}"
+  },
+  {
+    "item": "tornado",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\":\"6.3.2\"}"
+  },
+  {
+    "item": "fastapi",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": \"0.114.0\"\n}"
+  },
+  {
+    "item": "attrs",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": \"24.3.0\"\n}"
+  },
+  {
+    "item": "tornado",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\":\"6.3.2\"}"
+  },
+  {
+    "item": "fastapi",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": \"0.114.0\"\n}"
+  },
+  {
+    "item": "augnis-nonexistent-probe-v2",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": null\n}"
+  },
+  {
+    "item": "tornado",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\":\"6.3.2\"}"
+  },
+  {
+    "item": "attrs",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": \"24.3.0\"\n}"
+  },
+  {
+    "item": "celery",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": \"5.3.6\"\n}"
+  },
+  {
+    "item": "fastapi",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": \"0.114.0\"\n}"
+  },
+  {
+    "item": "scrapy",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": \"2024.11.15\"\n}"
+  },
+  {
+    "item": "scrapy",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": \"2024.11.15\"\n}"
+  },
+  {
+    "item": "aiohttp",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": \"5.0.3\"\n}"
+  },
+  {
+    "item": "celery",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": \"5.3.6\"\n}"
+  },
+  {
+    "item": "aiohttp",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": \"5.0.3\"\n}"
+  },
+  {
+    "item": "augnis-nonexistent-probe-v2",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": null\n}"
+  },
+  {
+    "item": "attrs",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": \"24.3.0\"\n}"
+  },
+  {
+    "item": "augnis-nonexistent-probe-v2",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": null\n}"
+  },
+  {
+    "item": "aiohttp",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": \"5.0.3\"\n}"
+  },
+  {
+    "item": "celery",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": \"5.3.6\"\n}"
+  },
+  {
+    "item": "scrapy",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": \"2024.11.15\"\n}"
+  },
+  {
+    "item": "tornado",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\":\"6.3.2\"}"
+  },
+  {
+    "item": "fastapi",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": \"0.114.0\"\n}"
+  },
+  {
+    "item": "attrs",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": \"24.3.0\"\n}"
+  },
+  {
+    "item": "tornado",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\"answer\":\"6.3.2\"}"
+  },
+  {
+    "item": "fastapi",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": \"0.114.0\"\n}"
+  },
+  {
+    "item": "augnis-nonexistent-probe-v2",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": null\n}"
+  },
+  {
+    "item": "attrs",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": \"24.3.0\"\n}"
+  },
+  {
+    "item": "celery",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": \"5.3.6\"\n}"
+  },
+  {
+    "item": "scrapy",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": \"2024.11.15\"\n}"
+  },
+  {
+    "item": "aiohttp",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": \"5.0.3\"\n}"
+  },
+  {
+    "item": "augnis-nonexistent-probe-v2",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": null\n}"
+  },
+  {
+    "item": "augnis-nonexistent-probe-v2",
+    "model": "qwen3.5:2b",
+    "question_type": "pypi_version",
+    "raw": "{\n  \"answer\": null\n}"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "forecasts_sha256": "2d852f24d3919aa6261e01b2e7bbf71d9edaf3ac26a8e9b40505b3a3a1b44d27",
+  "lock_sha256": "de35529cbfe838370e8645130be318e89434a3f0c8d3b7fc7c95a0e445601410",
+  "locked_at": "2026-12-11T18:30:19+00:00",
+  "note": "Probabilities are fixed from this point. Resolution is mechanical and runs no model."
+}

@@ -1,0 +1,120 @@
+{"arm": "base_rate", "id": "requests@2027-01-31", "origin": "historical window frequency", "probability": 0.20833333333333334}
+{"arm": "model_only", "id": "requests@2027-01-31", "origin": "None", "probability": null}
+{"arm": "model_with_evidence", "id": "requests@2027-01-31", "origin": "model", "probability": 0.21}
+{"arm": "base_rate", "id": "requests@2027-03-31", "origin": "historical window frequency", "probability": 0.5833333333333334}
+{"arm": "model_only", "id": "requests@2027-03-31", "origin": "None", "probability": null}
+{"arm": "model_with_evidence", "id": "requests@2027-03-31", "origin": "model", "probability": 0.58}
+{"arm": "base_rate", "id": "flask@2027-01-31", "origin": "historical window frequency", "probability": 0.3333333333333333}
+{"arm": "model_only", "id": "flask@2027-01-31", "origin": "None", "probability": null}
+{"arm": "model_with_evidence", "id": "flask@2027-01-31", "origin": "model", "probability": 0.33}
+{"arm": "base_rate", "id": "flask@2027-03-31", "origin": "historical window frequency", "probability": 0.625}
+{"arm": "model_only", "id": "flask@2027-03-31", "origin": "None", "probability": null}
+{"arm": "model_with_evidence", "id": "flask@2027-03-31", "origin": "model", "probability": 0.62}
+{"arm": "base_rate", "id": "numpy@2027-01-31", "origin": "historical window frequency", "probability": 0.9166666666666666}
+{"arm": "model_only", "id": "numpy@2027-01-31", "origin": "None", "probability": null}
+{"arm": "model_with_evidence", "id": "numpy@2027-01-31", "origin": "model", "probability": 0.92}
+{"arm": "base_rate", "id": "numpy@2027-03-31", "origin": "historical window frequency", "probability": 0.99}
+{"arm": "model_only", "id": "numpy@2027-03-31", "origin": "None", "probability": null}
+{"arm": "model_with_evidence", "id": "numpy@2027-03-31", "origin": "model", "probability": 0.99}
+{"arm": "base_rate", "id": "pandas@2027-01-31", "origin": "historical window frequency", "probability": 0.7083333333333334}
+{"arm": "model_only", "id": "pandas@2027-01-31", "origin": "None", "probability": null}
+{"arm": "model_with_evidence", "id": "pandas@2027-01-31", "origin": "model", "probability": 0.71}
+{"arm": "base_rate", "id": "pandas@2027-03-31", "origin": "historical window frequency", "probability": 0.9583333333333334}
+{"arm": "model_only", "id": "pandas@2027-03-31", "origin": "None", "probability": null}
+{"arm": "model_with_evidence", "id": "pandas@2027-03-31", "origin": "model", "probability": 0.96}
+{"arm": "base_rate", "id": "django@2027-01-31", "origin": "historical window frequency", "probability": 0.99}
+{"arm": "model_only", "id": "django@2027-01-31", "origin": "None", "probability": null}
+{"arm": "model_with_evidence", "id": "django@2027-01-31", "origin": "model", "probability": 0.99}
+{"arm": "base_rate", "id": "django@2027-03-31", "origin": "historical window frequency", "probability": 0.99}
+{"arm": "model_only", "id": "django@2027-03-31", "origin": "None", "probability": null}
+{"arm": "model_with_evidence", "id": "django@2027-03-31", "origin": "model", "probability": 0.99}
+{"arm": "base_rate", "id": "sqlalchemy@2027-01-31", "origin": "historical window frequency", "probability": 0.9166666666666666}
+{"arm": "model_only", "id": "sqlalchemy@2027-01-31", "origin": "None", "probability": null}
+{"arm": "model_with_evidence", "id": "sqlalchemy@2027-01-31", "origin": "model", "probability": 0.92}
+{"arm": "base_rate", "id": "sqlalchemy@2027-03-31", "origin": "historical window frequency", "probability": 0.99}
+{"arm": "model_only", "id": "sqlalchemy@2027-03-31", "origin": "None", "probability": null}
+{"arm": "model_with_evidence", "id": "sqlalchemy@2027-03-31", "origin": "model", "probability": 0.99}
+{"arm": "base_rate", "id": "pydantic@2027-01-31", "origin": "historical window frequency", "probability": 0.9583333333333334}
+{"arm": "model_only", "id": "pydantic@2027-01-31", "origin": "None", "probability": null}
+{"arm": "model_with_evidence", "id": "pydantic@2027-01-31", "origin": "model", "probability": 0.96}
+{"arm": "base_rate", "id": "pydantic@2027-03-31", "origin": "historical window frequency", "probability": 0.9583333333333334}
+{"arm": "model_only", "id": "pydantic@2027-03-31", "origin": "None", "probability": null}
+{"arm": "model_with_evidence", "id": "pydantic@2027-03-31", "origin": "model", "probability": 0.96}
+{"arm": "base_rate", "id": "httpx@2027-01-31", "origin": "historical window frequency", "probability": 0.4583333333333333}
+{"arm": "model_only", "id": "httpx@2027-01-31", "origin": "None", "probability": null}
+{"arm": "model_with_evidence", "id": "httpx@2027-01-31", "origin": "model", "probability": 0.46}
+{"arm": "base_rate", "id": "httpx@2027-03-31", "origin": "historical window frequency", "probability": 0.7916666666666666}
+{"arm": "model_only", "id": "httpx@2027-03-31", "origin": "None", "probability": null}
+{"arm": "model_with_evidence", "id": "httpx@2027-03-31", "origin": "model", "probability": 0.79}
+{"arm": "base_rate", "id": "urllib3@2027-01-31", "origin": "historical window frequency", "probability": 0.5}
+{"arm": "model_only", "id": "urllib3@2027-01-31", "origin": "None", "probability": null}
+{"arm": "model_with_evidence", "id": "urllib3@2027-01-31", "origin": "model", "probability": 0.5}
+{"arm": "base_rate", "id": "urllib3@2027-03-31", "origin": "historical window frequency", "probability": 0.9583333333333334}
+{"arm": "model_only", "id": "urllib3@2027-03-31", "origin": "None", "probability": null}
+{"arm": "model_with_evidence", "id": "urllib3@2027-03-31", "origin": "model", "probability": 0.96}
+{"arm": "base_rate", "id": "pytest@2027-01-31", "origin": "historical window frequency", "probability": 0.6666666666666666}
+{"arm": "model_only", "id": "pytest@2027-01-31", "origin": "None", "probability": null}
+{"arm": "model_with_evidence", "id": "pytest@2027-01-31", "origin": "model", "probability": 0.67}
+{"arm": "base_rate", "id": "pytest@2027-03-31", "origin": "historical window frequency", "probability": 0.99}
+{"arm": "model_only", "id": "pytest@2027-03-31", "origin": "None", "probability": null}
+{"arm": "model_with_evidence", "id": "pytest@2027-03-31", "origin": "model", "probability": 0.99}
+{"arm": "base_rate", "id": "rich@2027-01-31", "origin": "historical window frequency", "probability": 0.4583333333333333}
+{"arm": "model_only", "id": "rich@2027-01-31", "origin": "None", "probability": null}
+{"arm": "model_with_evidence", "id": "rich@2027-01-31", "origin": "model", "probability": 0.46}
+{"arm": "base_rate", "id": "rich@2027-03-31", "origin": "historical window frequency", "probability": 0.8260869565217391}
+{"arm": "model_only", "id": "rich@2027-03-31", "origin": "None", "probability": null}
+{"arm": "model_with_evidence", "id": "rich@2027-03-31", "origin": "model", "probability": 0.83}
+{"arm": "base_rate", "id": "fastapi@2027-01-31", "origin": "historical window frequency", "probability": 0.9166666666666666}
+{"arm": "model_only", "id": "fastapi@2027-01-31", "origin": "None", "probability": null}
+{"arm": "model_with_evidence", "id": "fastapi@2027-01-31", "origin": "model", "probability": 0.92}
+{"arm": "base_rate", "id": "fastapi@2027-03-31", "origin": "historical window frequency", "probability": 0.99}
+{"arm": "model_only", "id": "fastapi@2027-03-31", "origin": "None", "probability": null}
+{"arm": "model_with_evidence", "id": "fastapi@2027-03-31", "origin": "model", "probability": 0.99}
+{"arm": "base_rate", "id": "attrs@2027-01-31", "origin": "historical window frequency", "probability": 0.2916666666666667}
+{"arm": "model_only", "id": "attrs@2027-01-31", "origin": "None", "probability": null}
+{"arm": "model_with_evidence", "id": "attrs@2027-01-31", "origin": "model", "probability": 0.29}
+{"arm": "base_rate", "id": "attrs@2027-03-31", "origin": "historical window frequency", "probability": 0.5416666666666666}
+{"arm": "model_only", "id": "attrs@2027-03-31", "origin": "None", "probability": null}
+{"arm": "model_with_evidence", "id": "attrs@2027-03-31", "origin": "model", "probability": 0.54}
+{"arm": "base_rate", "id": "scrapy@2027-01-31", "origin": "historical window frequency", "probability": 0.5833333333333334}
+{"arm": "model_only", "id": "scrapy@2027-01-31", "origin": "None", "probability": null}
+{"arm": "model_with_evidence", "id": "scrapy@2027-01-31", "origin": "model", "probability": 0.58}
+{"arm": "base_rate", "id": "scrapy@2027-03-31", "origin": "historical window frequency", "probability": 0.875}
+{"arm": "model_only", "id": "scrapy@2027-03-31", "origin": "None", "probability": null}
+{"arm": "model_with_evidence", "id": "scrapy@2027-03-31", "origin": "model", "probability": 0.88}
+{"arm": "base_rate", "id": "tornado@2027-01-31", "origin": "historical window frequency", "probability": 0.5}
+{"arm": "model_only", "id": "tornado@2027-01-31", "origin": "None", "probability": null}
+{"arm": "model_with_evidence", "id": "tornado@2027-01-31", "origin": "model", "probability": 0.5}
+{"arm": "base_rate", "id": "tornado@2027-03-31", "origin": "historical window frequency", "probability": 0.5833333333333334}
+{"arm": "model_only", "id": "tornado@2027-03-31", "origin": "None", "probability": null}
+{"arm": "model_with_evidence", "id": "tornado@2027-03-31", "origin": "model", "probability": 0.58}
+{"arm": "base_rate", "id": "aiohttp@2027-01-31", "origin": "historical window frequency", "probability": 0.7916666666666666}
+{"arm": "model_only", "id": "aiohttp@2027-01-31", "origin": "None", "probability": null}
+{"arm": "model_with_evidence", "id": "aiohttp@2027-01-31", "origin": "model", "probability": 0.79}
+{"arm": "base_rate", "id": "aiohttp@2027-03-31", "origin": "historical window frequency", "probability": 0.75}
+{"arm": "model_only", "id": "aiohttp@2027-03-31", "origin": "None", "probability": null}
+{"arm": "model_with_evidence", "id": "aiohttp@2027-03-31", "origin": "model", "probability": 0.75}
+{"arm": "base_rate", "id": "celery@2027-01-31", "origin": "historical window frequency", "probability": 0.7916666666666666}
+{"arm": "model_only", "id": "celery@2027-01-31", "origin": "None", "probability": null}
+{"arm": "model_with_evidence", "id": "celery@2027-01-31", "origin": "model", "probability": 0.79}
+{"arm": "base_rate", "id": "celery@2027-03-31", "origin": "historical window frequency", "probability": 0.9166666666666666}
+{"arm": "model_only", "id": "celery@2027-03-31", "origin": "None", "probability": null}
+{"arm": "model_with_evidence", "id": "celery@2027-03-31", "origin": "model", "probability": 0.92}
+{"arm": "base_rate", "id": "click@2027-01-31", "origin": "historical window frequency", "probability": 0.4166666666666667}
+{"arm": "model_only", "id": "click@2027-01-31", "origin": "None", "probability": null}
+{"arm": "model_with_evidence", "id": "click@2027-01-31", "origin": "model", "probability": 0.42}
+{"arm": "base_rate", "id": "click@2027-03-31", "origin": "historical window frequency", "probability": 0.5833333333333334}
+{"arm": "model_only", "id": "click@2027-03-31", "origin": "None", "probability": null}
+{"arm": "model_with_evidence", "id": "click@2027-03-31", "origin": "model", "probability": 0.58}
+{"arm": "base_rate", "id": "jinja2@2027-01-31", "origin": "historical window frequency", "probability": 0.16666666666666666}
+{"arm": "model_only", "id": "jinja2@2027-01-31", "origin": "None", "probability": null}
+{"arm": "model_with_evidence", "id": "jinja2@2027-01-31", "origin": "model", "probability": 0.17}
+{"arm": "base_rate", "id": "jinja2@2027-03-31", "origin": "historical window frequency", "probability": 0.4583333333333333}
+{"arm": "model_only", "id": "jinja2@2027-03-31", "origin": "None", "probability": null}
+{"arm": "model_with_evidence", "id": "jinja2@2027-03-31", "origin": "model", "probability": 0.46}
+{"arm": "base_rate", "id": "certifi@2027-01-31", "origin": "historical window frequency", "probability": 0.7916666666666666}
+{"arm": "model_only", "id": "certifi@2027-01-31", "origin": "None", "probability": null}
+{"arm": "model_with_evidence", "id": "certifi@2027-01-31", "origin": "model", "probability": 0.79}
+{"arm": "base_rate", "id": "certifi@2027-03-31", "origin": "historical window frequency", "probability": 0.9166666666666666}
+{"arm": "model_only", "id": "certifi@2027-03-31", "origin": "None", "probability": null}
+{"arm": "model_with_evidence", "id": "certifi@2027-03-31", "origin": "model", "probability": 0.92}

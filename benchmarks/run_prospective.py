@@ -146,8 +146,14 @@ def resolve(out):
         evidence[question['id']] = dict(releases_in_window=hits, source=fetched[question['item']]['url'],
                                         source_sha256=fetched[question['item']]['response_sha256'],
                                         resolved_at=datetime.now(timezone.utc).isoformat(timespec='seconds'))
-    dump(out / 'resolution.json', dict(outcomes=outcomes, evidence=evidence, pending=sorted(pending),
-                                       scores=pf.score_forecasts(forecasts, outcomes) if evidence else None))
+    # Resolution is derived and is rewritten at each horizon; integrity comes from the
+    # forecast and lock hashes checked above, not from this file being write-once.
+    report = dict(outcomes=outcomes, evidence=evidence, pending=sorted(pending),
+                  resolved_on=datetime.now(timezone.utc).isoformat(timespec='seconds'),
+                  scores=pf.score_forecasts(forecasts, outcomes) if evidence else None)
+    with (out / 'resolution.json').open('w') as handle:
+        json.dump(report, handle, indent=2, sort_keys=True)
+        handle.write('\n')
     print('resolved', len(evidence), 'pending', len(pending))
 
 

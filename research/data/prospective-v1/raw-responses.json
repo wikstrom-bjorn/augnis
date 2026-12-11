@@ -1,0 +1,482 @@
+[
+  {
+    "arm": "model_only",
+    "id": "requests@2027-01-31",
+    "prompt": "Will the Python package \"requests\" publish at least one new release on PyPI between 2026-12-11 and 2027-01-31 inclusive? Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\"probability\": null}"
+  },
+  {
+    "arm": "model_with_evidence",
+    "id": "requests@2027-01-31",
+    "prompt": "Will the Python package \"requests\" publish at least one new release on PyPI between 2026-12-11 and 2027-01-31 inclusive?\n\nVerified release history for \"requests\" from https://pypi.org/pypi/requests/json, retrieved 2026-12-11T18:28:57+00:00: 6 releases in the last 365 days, most recent 2026-05-14, current version 2.34.2. Historical base rate for a 51-day window: 21%. Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": 0.21\n}"
+  },
+  {
+    "arm": "model_only",
+    "id": "requests@2027-03-31",
+    "prompt": "Will the Python package \"requests\" publish at least one new release on PyPI between 2026-12-11 and 2027-03-31 inclusive? Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\"probability\": null}"
+  },
+  {
+    "arm": "model_with_evidence",
+    "id": "requests@2027-03-31",
+    "prompt": "Will the Python package \"requests\" publish at least one new release on PyPI between 2026-12-11 and 2027-03-31 inclusive?\n\nVerified release history for \"requests\" from https://pypi.org/pypi/requests/json, retrieved 2026-12-11T18:28:57+00:00: 6 releases in the last 365 days, most recent 2026-05-14, current version 2.34.2. Historical base rate for a 110-day window: 58%. Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": 0.58\n}"
+  },
+  {
+    "arm": "model_only",
+    "id": "flask@2027-01-31",
+    "prompt": "Will the Python package \"flask\" publish at least one new release on PyPI between 2026-12-11 and 2027-01-31 inclusive? Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\"probability\": null}"
+  },
+  {
+    "arm": "model_with_evidence",
+    "id": "flask@2027-01-31",
+    "prompt": "Will the Python package \"flask\" publish at least one new release on PyPI between 2026-12-11 and 2027-01-31 inclusive?\n\nVerified release history for \"flask\" from https://pypi.org/pypi/flask/json, retrieved 2026-12-11T18:28:57+00:00: 1 releases in the last 365 days, most recent 2026-02-19, current version 3.1.3. Historical base rate for a 51-day window: 33%. Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": 0.33\n}"
+  },
+  {
+    "arm": "model_only",
+    "id": "flask@2027-03-31",
+    "prompt": "Will the Python package \"flask\" publish at least one new release on PyPI between 2026-12-11 and 2027-03-31 inclusive? Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\"probability\": null}"
+  },
+  {
+    "arm": "model_with_evidence",
+    "id": "flask@2027-03-31",
+    "prompt": "Will the Python package \"flask\" publish at least one new release on PyPI between 2026-12-11 and 2027-03-31 inclusive?\n\nVerified release history for \"flask\" from https://pypi.org/pypi/flask/json, retrieved 2026-12-11T18:28:57+00:00: 1 releases in the last 365 days, most recent 2026-02-19, current version 3.1.3. Historical base rate for a 110-day window: 62%. Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": 0.62\n}"
+  },
+  {
+    "arm": "model_only",
+    "id": "numpy@2027-01-31",
+    "prompt": "Will the Python package \"numpy\" publish at least one new release on PyPI between 2026-12-11 and 2027-01-31 inclusive? Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": null\n}"
+  },
+  {
+    "arm": "model_with_evidence",
+    "id": "numpy@2027-01-31",
+    "prompt": "Will the Python package \"numpy\" publish at least one new release on PyPI between 2026-12-11 and 2027-01-31 inclusive?\n\nVerified release history for \"numpy\" from https://pypi.org/pypi/numpy/json, retrieved 2026-12-11T18:28:57+00:00: 15 releases in the last 365 days, most recent 2026-12-08, current version 2.5.5. Historical base rate for a 51-day window: 92%. Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": 0.92\n}"
+  },
+  {
+    "arm": "model_only",
+    "id": "numpy@2027-03-31",
+    "prompt": "Will the Python package \"numpy\" publish at least one new release on PyPI between 2026-12-11 and 2027-03-31 inclusive? Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": null\n}"
+  },
+  {
+    "arm": "model_with_evidence",
+    "id": "numpy@2027-03-31",
+    "prompt": "Will the Python package \"numpy\" publish at least one new release on PyPI between 2026-12-11 and 2027-03-31 inclusive?\n\nVerified release history for \"numpy\" from https://pypi.org/pypi/numpy/json, retrieved 2026-12-11T18:28:57+00:00: 15 releases in the last 365 days, most recent 2026-12-08, current version 2.5.5. Historical base rate for a 110-day window: 99%. Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": 0.99\n}"
+  },
+  {
+    "arm": "model_only",
+    "id": "pandas@2027-01-31",
+    "prompt": "Will the Python package \"pandas\" publish at least one new release on PyPI between 2026-12-11 and 2027-01-31 inclusive? Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": null\n}"
+  },
+  {
+    "arm": "model_with_evidence",
+    "id": "pandas@2027-01-31",
+    "prompt": "Will the Python package \"pandas\" publish at least one new release on PyPI between 2026-12-11 and 2027-01-31 inclusive?\n\nVerified release history for \"pandas\" from https://pypi.org/pypi/pandas/json, retrieved 2026-12-11T18:28:57+00:00: 13 releases in the last 365 days, most recent 2026-11-30, current version 3.1.2. Historical base rate for a 51-day window: 71%. Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": 0.71\n}"
+  },
+  {
+    "arm": "model_only",
+    "id": "pandas@2027-03-31",
+    "prompt": "Will the Python package \"pandas\" publish at least one new release on PyPI between 2026-12-11 and 2027-03-31 inclusive? Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": null\n}"
+  },
+  {
+    "arm": "model_with_evidence",
+    "id": "pandas@2027-03-31",
+    "prompt": "Will the Python package \"pandas\" publish at least one new release on PyPI between 2026-12-11 and 2027-03-31 inclusive?\n\nVerified release history for \"pandas\" from https://pypi.org/pypi/pandas/json, retrieved 2026-12-11T18:28:57+00:00: 13 releases in the last 365 days, most recent 2026-11-30, current version 3.1.2. Historical base rate for a 110-day window: 96%. Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": 0.96\n}"
+  },
+  {
+    "arm": "model_only",
+    "id": "django@2027-01-31",
+    "prompt": "Will the Python package \"django\" publish at least one new release on PyPI between 2026-12-11 and 2027-01-31 inclusive? Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": null\n}"
+  },
+  {
+    "arm": "model_with_evidence",
+    "id": "django@2027-01-31",
+    "prompt": "Will the Python package \"django\" publish at least one new release on PyPI between 2026-12-11 and 2027-01-31 inclusive?\n\nVerified release history for \"django\" from https://pypi.org/pypi/django/json, retrieved 2026-12-11T18:28:57+00:00: 16 releases in the last 365 days, most recent 2026-12-02, current version 6.1.4. Historical base rate for a 51-day window: 99%. Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": 0.99\n}"
+  },
+  {
+    "arm": "model_only",
+    "id": "django@2027-03-31",
+    "prompt": "Will the Python package \"django\" publish at least one new release on PyPI between 2026-12-11 and 2027-03-31 inclusive? Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": null\n}"
+  },
+  {
+    "arm": "model_with_evidence",
+    "id": "django@2027-03-31",
+    "prompt": "Will the Python package \"django\" publish at least one new release on PyPI between 2026-12-11 and 2027-03-31 inclusive?\n\nVerified release history for \"django\" from https://pypi.org/pypi/django/json, retrieved 2026-12-11T18:28:57+00:00: 16 releases in the last 365 days, most recent 2026-12-02, current version 6.1.4. Historical base rate for a 110-day window: 99%. Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": 0.99\n}"
+  },
+  {
+    "arm": "model_only",
+    "id": "sqlalchemy@2027-01-31",
+    "prompt": "Will the Python package \"sqlalchemy\" publish at least one new release on PyPI between 2026-12-11 and 2027-01-31 inclusive? Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": null\n}"
+  },
+  {
+    "arm": "model_with_evidence",
+    "id": "sqlalchemy@2027-01-31",
+    "prompt": "Will the Python package \"sqlalchemy\" publish at least one new release on PyPI between 2026-12-11 and 2027-01-31 inclusive?\n\nVerified release history for \"sqlalchemy\" from https://pypi.org/pypi/sqlalchemy/json, retrieved 2026-12-11T18:28:57+00:00: 28 releases in the last 365 days, most recent 2026-12-04, current version 2.1.10. Historical base rate for a 51-day window: 92%. Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": 0.92\n}"
+  },
+  {
+    "arm": "model_only",
+    "id": "sqlalchemy@2027-03-31",
+    "prompt": "Will the Python package \"sqlalchemy\" publish at least one new release on PyPI between 2026-12-11 and 2027-03-31 inclusive? Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": null\n}"
+  },
+  {
+    "arm": "model_with_evidence",
+    "id": "sqlalchemy@2027-03-31",
+    "prompt": "Will the Python package \"sqlalchemy\" publish at least one new release on PyPI between 2026-12-11 and 2027-03-31 inclusive?\n\nVerified release history for \"sqlalchemy\" from https://pypi.org/pypi/sqlalchemy/json, retrieved 2026-12-11T18:28:57+00:00: 28 releases in the last 365 days, most recent 2026-12-04, current version 2.1.10. Historical base rate for a 110-day window: 99%. Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": 0.99\n}"
+  },
+  {
+    "arm": "model_only",
+    "id": "pydantic@2027-01-31",
+    "prompt": "Will the Python package \"pydantic\" publish at least one new release on PyPI between 2026-12-11 and 2027-01-31 inclusive? Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\"probability\": null}"
+  },
+  {
+    "arm": "model_with_evidence",
+    "id": "pydantic@2027-01-31",
+    "prompt": "Will the Python package \"pydantic\" publish at least one new release on PyPI between 2026-12-11 and 2027-01-31 inclusive?\n\nVerified release history for \"pydantic\" from https://pypi.org/pypi/pydantic/json, retrieved 2026-12-11T18:28:57+00:00: 18 releases in the last 365 days, most recent 2026-11-19, current version 2.14.4. Historical base rate for a 51-day window: 96%. Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": 0.96\n}"
+  },
+  {
+    "arm": "model_only",
+    "id": "pydantic@2027-03-31",
+    "prompt": "Will the Python package \"pydantic\" publish at least one new release on PyPI between 2026-12-11 and 2027-03-31 inclusive? Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\"probability\": null}"
+  },
+  {
+    "arm": "model_with_evidence",
+    "id": "pydantic@2027-03-31",
+    "prompt": "Will the Python package \"pydantic\" publish at least one new release on PyPI between 2026-12-11 and 2027-03-31 inclusive?\n\nVerified release history for \"pydantic\" from https://pypi.org/pypi/pydantic/json, retrieved 2026-12-11T18:28:57+00:00: 18 releases in the last 365 days, most recent 2026-11-19, current version 2.14.4. Historical base rate for a 110-day window: 96%. Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": 0.96\n}"
+  },
+  {
+    "arm": "model_only",
+    "id": "httpx@2027-01-31",
+    "prompt": "Will the Python package \"httpx\" publish at least one new release on PyPI between 2026-12-11 and 2027-01-31 inclusive? Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\"probability\": null}"
+  },
+  {
+    "arm": "model_with_evidence",
+    "id": "httpx@2027-01-31",
+    "prompt": "Will the Python package \"httpx\" publish at least one new release on PyPI between 2026-12-11 and 2027-01-31 inclusive?\n\nVerified release history for \"httpx\" from https://pypi.org/pypi/httpx/json, retrieved 2026-12-11T18:28:57+00:00: 4 releases in the last 365 days, most recent 2026-11-26, current version 0.29.0. Historical base rate for a 51-day window: 46%. Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": 0.46\n}"
+  },
+  {
+    "arm": "model_only",
+    "id": "httpx@2027-03-31",
+    "prompt": "Will the Python package \"httpx\" publish at least one new release on PyPI between 2026-12-11 and 2027-03-31 inclusive? Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\"probability\": null}"
+  },
+  {
+    "arm": "model_with_evidence",
+    "id": "httpx@2027-03-31",
+    "prompt": "Will the Python package \"httpx\" publish at least one new release on PyPI between 2026-12-11 and 2027-03-31 inclusive?\n\nVerified release history for \"httpx\" from https://pypi.org/pypi/httpx/json, retrieved 2026-12-11T18:28:57+00:00: 4 releases in the last 365 days, most recent 2026-11-26, current version 0.29.0. Historical base rate for a 110-day window: 79%. Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": 0.79\n}"
+  },
+  {
+    "arm": "model_only",
+    "id": "urllib3@2027-01-31",
+    "prompt": "Will the Python package \"urllib3\" publish at least one new release on PyPI between 2026-12-11 and 2027-01-31 inclusive? Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\"probability\": null}"
+  },
+  {
+    "arm": "model_with_evidence",
+    "id": "urllib3@2027-01-31",
+    "prompt": "Will the Python package \"urllib3\" publish at least one new release on PyPI between 2026-12-11 and 2027-01-31 inclusive?\n\nVerified release history for \"urllib3\" from https://pypi.org/pypi/urllib3/json, retrieved 2026-12-11T18:28:57+00:00: 3 releases in the last 365 days, most recent 2026-09-15, current version 2.8.0. Historical base rate for a 51-day window: 50%. Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": 0.5\n}"
+  },
+  {
+    "arm": "model_only",
+    "id": "urllib3@2027-03-31",
+    "prompt": "Will the Python package \"urllib3\" publish at least one new release on PyPI between 2026-12-11 and 2027-03-31 inclusive? Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": null\n}"
+  },
+  {
+    "arm": "model_with_evidence",
+    "id": "urllib3@2027-03-31",
+    "prompt": "Will the Python package \"urllib3\" publish at least one new release on PyPI between 2026-12-11 and 2027-03-31 inclusive?\n\nVerified release history for \"urllib3\" from https://pypi.org/pypi/urllib3/json, retrieved 2026-12-11T18:28:57+00:00: 3 releases in the last 365 days, most recent 2026-09-15, current version 2.8.0. Historical base rate for a 110-day window: 96%. Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": 0.96\n}"
+  },
+  {
+    "arm": "model_only",
+    "id": "pytest@2027-01-31",
+    "prompt": "Will the Python package \"pytest\" publish at least one new release on PyPI between 2026-12-11 and 2027-01-31 inclusive? Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\"probability\": null}"
+  },
+  {
+    "arm": "model_with_evidence",
+    "id": "pytest@2027-01-31",
+    "prompt": "Will the Python package \"pytest\" publish at least one new release on PyPI between 2026-12-11 and 2027-01-31 inclusive?\n\nVerified release history for \"pytest\" from https://pypi.org/pypi/pytest/json, retrieved 2026-12-11T18:28:57+00:00: 4 releases in the last 365 days, most recent 2026-10-27, current version 9.2.0. Historical base rate for a 51-day window: 67%. Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": 0.67\n}"
+  },
+  {
+    "arm": "model_only",
+    "id": "pytest@2027-03-31",
+    "prompt": "Will the Python package \"pytest\" publish at least one new release on PyPI between 2026-12-11 and 2027-03-31 inclusive? Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\"probability\": null}"
+  },
+  {
+    "arm": "model_with_evidence",
+    "id": "pytest@2027-03-31",
+    "prompt": "Will the Python package \"pytest\" publish at least one new release on PyPI between 2026-12-11 and 2027-03-31 inclusive?\n\nVerified release history for \"pytest\" from https://pypi.org/pypi/pytest/json, retrieved 2026-12-11T18:28:57+00:00: 4 releases in the last 365 days, most recent 2026-10-27, current version 9.2.0. Historical base rate for a 110-day window: 99%. Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": 0.99\n}"
+  },
+  {
+    "arm": "model_only",
+    "id": "rich@2027-01-31",
+    "prompt": "Will the Python package \"rich\" publish at least one new release on PyPI between 2026-12-11 and 2027-01-31 inclusive? Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\"probability\": null}"
+  },
+  {
+    "arm": "model_with_evidence",
+    "id": "rich@2027-01-31",
+    "prompt": "Will the Python package \"rich\" publish at least one new release on PyPI between 2026-12-11 and 2027-01-31 inclusive?\n\nVerified release history for \"rich\" from https://pypi.org/pypi/rich/json, retrieved 2026-12-11T18:28:57+00:00: 5 releases in the last 365 days, most recent 2026-04-12, current version 15.0.0. Historical base rate for a 51-day window: 46%. Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": 0.46\n}"
+  },
+  {
+    "arm": "model_only",
+    "id": "rich@2027-03-31",
+    "prompt": "Will the Python package \"rich\" publish at least one new release on PyPI between 2026-12-11 and 2027-03-31 inclusive? Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\"probability\": null}"
+  },
+  {
+    "arm": "model_with_evidence",
+    "id": "rich@2027-03-31",
+    "prompt": "Will the Python package \"rich\" publish at least one new release on PyPI between 2026-12-11 and 2027-03-31 inclusive?\n\nVerified release history for \"rich\" from https://pypi.org/pypi/rich/json, retrieved 2026-12-11T18:28:57+00:00: 5 releases in the last 365 days, most recent 2026-04-12, current version 15.0.0. Historical base rate for a 110-day window: 83%. Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": 0.83\n}"
+  },
+  {
+    "arm": "model_only",
+    "id": "fastapi@2027-01-31",
+    "prompt": "Will the Python package \"fastapi\" publish at least one new release on PyPI between 2026-12-11 and 2027-01-31 inclusive? Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\"probability\": null}"
+  },
+  {
+    "arm": "model_with_evidence",
+    "id": "fastapi@2027-01-31",
+    "prompt": "Will the Python package \"fastapi\" publish at least one new release on PyPI between 2026-12-11 and 2027-01-31 inclusive?\n\nVerified release history for \"fastapi\" from https://pypi.org/pypi/fastapi/json, retrieved 2026-12-11T18:28:57+00:00: 64 releases in the last 365 days, most recent 2026-12-10, current version 0.167.0. Historical base rate for a 51-day window: 92%. Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": 0.92\n}"
+  },
+  {
+    "arm": "model_only",
+    "id": "fastapi@2027-03-31",
+    "prompt": "Will the Python package \"fastapi\" publish at least one new release on PyPI between 2026-12-11 and 2027-03-31 inclusive? Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\"probability\": null}"
+  },
+  {
+    "arm": "model_with_evidence",
+    "id": "fastapi@2027-03-31",
+    "prompt": "Will the Python package \"fastapi\" publish at least one new release on PyPI between 2026-12-11 and 2027-03-31 inclusive?\n\nVerified release history for \"fastapi\" from https://pypi.org/pypi/fastapi/json, retrieved 2026-12-11T18:28:57+00:00: 64 releases in the last 365 days, most recent 2026-12-10, current version 0.167.0. Historical base rate for a 110-day window: 99%. Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": 0.99\n}"
+  },
+  {
+    "arm": "model_only",
+    "id": "attrs@2027-01-31",
+    "prompt": "Will the Python package \"attrs\" publish at least one new release on PyPI between 2026-12-11 and 2027-01-31 inclusive? Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": null\n}"
+  },
+  {
+    "arm": "model_with_evidence",
+    "id": "attrs@2027-01-31",
+    "prompt": "Will the Python package \"attrs\" publish at least one new release on PyPI between 2026-12-11 and 2027-01-31 inclusive?\n\nVerified release history for \"attrs\" from https://pypi.org/pypi/attrs/json, retrieved 2026-12-11T18:28:57+00:00: 1 releases in the last 365 days, most recent 2026-03-19, current version 26.1.0. Historical base rate for a 51-day window: 29%. Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": 0.29\n}"
+  },
+  {
+    "arm": "model_only",
+    "id": "attrs@2027-03-31",
+    "prompt": "Will the Python package \"attrs\" publish at least one new release on PyPI between 2026-12-11 and 2027-03-31 inclusive? Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\"probability\": null}"
+  },
+  {
+    "arm": "model_with_evidence",
+    "id": "attrs@2027-03-31",
+    "prompt": "Will the Python package \"attrs\" publish at least one new release on PyPI between 2026-12-11 and 2027-03-31 inclusive?\n\nVerified release history for \"attrs\" from https://pypi.org/pypi/attrs/json, retrieved 2026-12-11T18:28:57+00:00: 1 releases in the last 365 days, most recent 2026-03-19, current version 26.1.0. Historical base rate for a 110-day window: 54%. Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": 0.54\n}"
+  },
+  {
+    "arm": "model_only",
+    "id": "scrapy@2027-01-31",
+    "prompt": "Will the Python package \"scrapy\" publish at least one new release on PyPI between 2026-12-11 and 2027-01-31 inclusive? Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": null\n}"
+  },
+  {
+    "arm": "model_with_evidence",
+    "id": "scrapy@2027-01-31",
+    "prompt": "Will the Python package \"scrapy\" publish at least one new release on PyPI between 2026-12-11 and 2027-01-31 inclusive?\n\nVerified release history for \"scrapy\" from https://pypi.org/pypi/scrapy/json, retrieved 2026-12-11T18:28:57+00:00: 11 releases in the last 365 days, most recent 2026-11-06, current version 2.20.0. Historical base rate for a 51-day window: 58%. Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": 0.58\n}"
+  },
+  {
+    "arm": "model_only",
+    "id": "scrapy@2027-03-31",
+    "prompt": "Will the Python package \"scrapy\" publish at least one new release on PyPI between 2026-12-11 and 2027-03-31 inclusive? Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": null\n}"
+  },
+  {
+    "arm": "model_with_evidence",
+    "id": "scrapy@2027-03-31",
+    "prompt": "Will the Python package \"scrapy\" publish at least one new release on PyPI between 2026-12-11 and 2027-03-31 inclusive?\n\nVerified release history for \"scrapy\" from https://pypi.org/pypi/scrapy/json, retrieved 2026-12-11T18:28:57+00:00: 11 releases in the last 365 days, most recent 2026-11-06, current version 2.20.0. Historical base rate for a 110-day window: 88%. Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": 0.88\n}"
+  },
+  {
+    "arm": "model_only",
+    "id": "tornado@2027-01-31",
+    "prompt": "Will the Python package \"tornado\" publish at least one new release on PyPI between 2026-12-11 and 2027-01-31 inclusive? Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\"probability\": null}"
+  },
+  {
+    "arm": "model_with_evidence",
+    "id": "tornado@2027-01-31",
+    "prompt": "Will the Python package \"tornado\" publish at least one new release on PyPI between 2026-12-11 and 2027-01-31 inclusive?\n\nVerified release history for \"tornado\" from https://pypi.org/pypi/tornado/json, retrieved 2026-12-11T18:28:57+00:00: 13 releases in the last 365 days, most recent 2026-12-02, current version 6.6.2. Historical base rate for a 51-day window: 50%. Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": 0.5\n}"
+  },
+  {
+    "arm": "model_only",
+    "id": "tornado@2027-03-31",
+    "prompt": "Will the Python package \"tornado\" publish at least one new release on PyPI between 2026-12-11 and 2027-03-31 inclusive? Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": null\n}"
+  },
+  {
+    "arm": "model_with_evidence",
+    "id": "tornado@2027-03-31",
+    "prompt": "Will the Python package \"tornado\" publish at least one new release on PyPI between 2026-12-11 and 2027-03-31 inclusive?\n\nVerified release history for \"tornado\" from https://pypi.org/pypi/tornado/json, retrieved 2026-12-11T18:28:57+00:00: 13 releases in the last 365 days, most recent 2026-12-02, current version 6.6.2. Historical base rate for a 110-day window: 58%. Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": 0.58\n}"
+  },
+  {
+    "arm": "model_only",
+    "id": "aiohttp@2027-01-31",
+    "prompt": "Will the Python package \"aiohttp\" publish at least one new release on PyPI between 2026-12-11 and 2027-01-31 inclusive? Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\"probability\": null}"
+  },
+  {
+    "arm": "model_with_evidence",
+    "id": "aiohttp@2027-01-31",
+    "prompt": "Will the Python package \"aiohttp\" publish at least one new release on PyPI between 2026-12-11 and 2027-01-31 inclusive?\n\nVerified release history for \"aiohttp\" from https://pypi.org/pypi/aiohttp/json, retrieved 2026-12-11T18:28:57+00:00: 9 releases in the last 365 days, most recent 2026-10-11, current version 3.14.5. Historical base rate for a 51-day window: 79%. Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": 0.79\n}"
+  },
+  {
+    "arm": "model_only",
+    "id": "aiohttp@2027-03-31",
+    "prompt": "Will the Python package \"aiohttp\" publish at least one new release on PyPI between 2026-12-11 and 2027-03-31 inclusive? Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\"probability\": null}"
+  },
+  {
+    "arm": "model_with_evidence",
+    "id": "aiohttp@2027-03-31",
+    "prompt": "Will the Python package \"aiohttp\" publish at least one new release on PyPI between 2026-12-11 and 2027-03-31 inclusive?\n\nVerified release history for \"aiohttp\" from https://pypi.org/pypi/aiohttp/json, retrieved 2026-12-11T18:28:57+00:00: 9 releases in the last 365 days, most recent 2026-10-11, current version 3.14.5. Historical base rate for a 110-day window: 75%. Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": 0.75\n}"
+  },
+  {
+    "arm": "model_only",
+    "id": "celery@2027-01-31",
+    "prompt": "Will the Python package \"celery\" publish at least one new release on PyPI between 2026-12-11 and 2027-01-31 inclusive? Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\"probability\": null}"
+  },
+  {
+    "arm": "model_with_evidence",
+    "id": "celery@2027-01-31",
+    "prompt": "Will the Python package \"celery\" publish at least one new release on PyPI between 2026-12-11 and 2027-01-31 inclusive?\n\nVerified release history for \"celery\" from https://pypi.org/pypi/celery/json, retrieved 2026-12-11T18:28:57+00:00: 7 releases in the last 365 days, most recent 2026-11-05, current version 5.7.0. Historical base rate for a 51-day window: 79%. Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": 0.79\n}"
+  },
+  {
+    "arm": "model_only",
+    "id": "celery@2027-03-31",
+    "prompt": "Will the Python package \"celery\" publish at least one new release on PyPI between 2026-12-11 and 2027-03-31 inclusive? Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\"probability\": null}"
+  },
+  {
+    "arm": "model_with_evidence",
+    "id": "celery@2027-03-31",
+    "prompt": "Will the Python package \"celery\" publish at least one new release on PyPI between 2026-12-11 and 2027-03-31 inclusive?\n\nVerified release history for \"celery\" from https://pypi.org/pypi/celery/json, retrieved 2026-12-11T18:28:57+00:00: 7 releases in the last 365 days, most recent 2026-11-05, current version 5.7.0. Historical base rate for a 110-day window: 92%. Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": 0.92\n}"
+  },
+  {
+    "arm": "model_only",
+    "id": "click@2027-01-31",
+    "prompt": "Will the Python package \"click\" publish at least one new release on PyPI between 2026-12-11 and 2027-01-31 inclusive? Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\"probability\": null}"
+  },
+  {
+    "arm": "model_with_evidence",
+    "id": "click@2027-01-31",
+    "prompt": "Will the Python package \"click\" publish at least one new release on PyPI between 2026-12-11 and 2027-01-31 inclusive?\n\nVerified release history for \"click\" from https://pypi.org/pypi/click/json, retrieved 2026-12-11T18:28:57+00:00: 7 releases in the last 365 days, most recent 2026-11-06, current version 8.5.1. Historical base rate for a 51-day window: 42%. Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": 0.42\n}"
+  },
+  {
+    "arm": "model_only",
+    "id": "click@2027-03-31",
+    "prompt": "Will the Python package \"click\" publish at least one new release on PyPI between 2026-12-11 and 2027-03-31 inclusive? Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\"probability\": null}"
+  },
+  {
+    "arm": "model_with_evidence",
+    "id": "click@2027-03-31",
+    "prompt": "Will the Python package \"click\" publish at least one new release on PyPI between 2026-12-11 and 2027-03-31 inclusive?\n\nVerified release history for \"click\" from https://pypi.org/pypi/click/json, retrieved 2026-12-11T18:28:57+00:00: 7 releases in the last 365 days, most recent 2026-11-06, current version 8.5.1. Historical base rate for a 110-day window: 58%. Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": 0.58\n}"
+  },
+  {
+    "arm": "model_only",
+    "id": "jinja2@2027-01-31",
+    "prompt": "Will the Python package \"jinja2\" publish at least one new release on PyPI between 2026-12-11 and 2027-01-31 inclusive? Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\"probability\": null}"
+  },
+  {
+    "arm": "model_with_evidence",
+    "id": "jinja2@2027-01-31",
+    "prompt": "Will the Python package \"jinja2\" publish at least one new release on PyPI between 2026-12-11 and 2027-01-31 inclusive?\n\nVerified release history for \"jinja2\" from https://pypi.org/pypi/jinja2/json, retrieved 2026-12-11T18:28:57+00:00: 0 releases in the last 365 days, most recent 2025-03-05, current version 3.1.6. Historical base rate for a 51-day window: 17%. Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": 0.17\n}"
+  },
+  {
+    "arm": "model_only",
+    "id": "jinja2@2027-03-31",
+    "prompt": "Will the Python package \"jinja2\" publish at least one new release on PyPI between 2026-12-11 and 2027-03-31 inclusive? Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": null\n}"
+  },
+  {
+    "arm": "model_with_evidence",
+    "id": "jinja2@2027-03-31",
+    "prompt": "Will the Python package \"jinja2\" publish at least one new release on PyPI between 2026-12-11 and 2027-03-31 inclusive?\n\nVerified release history for \"jinja2\" from https://pypi.org/pypi/jinja2/json, retrieved 2026-12-11T18:28:57+00:00: 0 releases in the last 365 days, most recent 2025-03-05, current version 3.1.6. Historical base rate for a 110-day window: 46%. Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": 0.46\n}"
+  },
+  {
+    "arm": "model_only",
+    "id": "certifi@2027-01-31",
+    "prompt": "Will the Python package \"certifi\" publish at least one new release on PyPI between 2026-12-11 and 2027-01-31 inclusive? Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\"probability\": null}"
+  },
+  {
+    "arm": "model_with_evidence",
+    "id": "certifi@2027-01-31",
+    "prompt": "Will the Python package \"certifi\" publish at least one new release on PyPI between 2026-12-11 and 2027-01-31 inclusive?\n\nVerified release history for \"certifi\" from https://pypi.org/pypi/certifi/json, retrieved 2026-12-11T18:28:57+00:00: 10 releases in the last 365 days, most recent 2026-11-20, current version 2026.11.20. Historical base rate for a 51-day window: 79%. Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": 0.79\n}"
+  },
+  {
+    "arm": "model_only",
+    "id": "certifi@2027-03-31",
+    "prompt": "Will the Python package \"certifi\" publish at least one new release on PyPI between 2026-12-11 and 2027-03-31 inclusive? Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\"probability\": null}"
+  },
+  {
+    "arm": "model_with_evidence",
+    "id": "certifi@2027-03-31",
+    "prompt": "Will the Python package \"certifi\" publish at least one new release on PyPI between 2026-12-11 and 2027-03-31 inclusive?\n\nVerified release history for \"certifi\" from https://pypi.org/pypi/certifi/json, retrieved 2026-12-11T18:28:57+00:00: 10 releases in the last 365 days, most recent 2026-11-20, current version 2026.11.20. Historical base rate for a 110-day window: 92%. Answer with JSON only, exactly one key \"probability\": a number between 0 and 1, or null if you refuse to forecast.",
+    "raw": "{\n  \"probability\": 0.92\n}"
+  }
+]

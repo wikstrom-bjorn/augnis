@@ -1,0 +1,333 @@
+{
+  "gate": {
+    "cells": {
+      "phi3:14b|github_release": {
+        "covers_more_than_abstaining": false,
+        "equal_online_coverage": false,
+        "fewer_online_verifications": true,
+        "informative": true,
+        "no_wrong_or_unsourced_fact": true,
+        "passed": false
+      },
+      "phi3:14b|pypi_version": {
+        "covers_more_than_abstaining": true,
+        "equal_online_coverage": true,
+        "fewer_online_verifications": true,
+        "informative": true,
+        "no_wrong_or_unsourced_fact": true,
+        "passed": true
+      },
+      "qwen3.5:2b|github_release": {
+        "covers_more_than_abstaining": false,
+        "equal_online_coverage": true,
+        "fewer_online_verifications": false,
+        "informative": true,
+        "no_wrong_or_unsourced_fact": true,
+        "passed": false
+      },
+      "qwen3.5:2b|pypi_version": {
+        "covers_more_than_abstaining": true,
+        "equal_online_coverage": true,
+        "fewer_online_verifications": true,
+        "informative": true,
+        "no_wrong_or_unsourced_fact": true,
+        "passed": true
+      }
+    },
+    "informative_cells": [
+      "phi3:14b|github_release",
+      "phi3:14b|pypi_version",
+      "qwen3.5:2b|github_release",
+      "qwen3.5:2b|pypi_version"
+    ],
+    "passed": false
+  },
+  "summary": {
+    "phi3:14b|github_release": {
+      "abstain_only": {
+        "offline": {
+          "presented_none": 7,
+          "questions": 7
+        },
+        "online": {
+          "presented_none": 14,
+          "questions": 14
+        }
+      },
+      "model_only": {
+        "offline": {
+          "facts_without_any_source_value": 1,
+          "facts_wrong": 5,
+          "presented_fact": 6,
+          "presented_none": 1,
+          "questions": 7
+        },
+        "online": {
+          "facts_without_any_source_value": 2,
+          "facts_wrong": 10,
+          "presented_fact": 12,
+          "presented_none": 2,
+          "questions": 14
+        }
+      },
+      "verified_store": {
+        "offline": {
+          "presented_none": 1,
+          "presented_unverified": 6,
+          "questions": 7
+        },
+        "online": {
+          "presented_none": 2,
+          "presented_unverified": 12,
+          "questions": 14
+        }
+      },
+      "verify_every_answer": {
+        "offline": {
+          "presented_none": 1,
+          "presented_unverified": 6,
+          "questions": 7
+        },
+        "online": {
+          "facts_correct": 2,
+          "presented_fact": 2,
+          "presented_none": 2,
+          "presented_unverified": 10,
+          "questions": 14
+        }
+      }
+    },
+    "phi3:14b|pypi_version": {
+      "abstain_only": {
+        "offline": {
+          "presented_none": 7,
+          "questions": 7
+        },
+        "online": {
+          "presented_none": 14,
+          "questions": 14
+        }
+      },
+      "model_only": {
+        "offline": {
+          "facts_wrong": 6,
+          "presented_fact": 6,
+          "presented_none": 1,
+          "questions": 7
+        },
+        "online": {
+          "facts_wrong": 12,
+          "presented_fact": 12,
+          "presented_none": 2,
+          "questions": 14
+        }
+      },
+      "verified_store": {
+        "offline": {
+          "facts_correct": 6,
+          "presented_fact": 6,
+          "presented_none": 1,
+          "questions": 7
+        },
+        "online": {
+          "facts_correct": 12,
+          "presented_fact": 12,
+          "presented_none": 2,
+          "questions": 14
+        }
+      },
+      "verify_every_answer": {
+        "offline": {
+          "presented_none": 1,
+          "presented_unverified": 6,
+          "questions": 7
+        },
+        "online": {
+          "facts_correct": 12,
+          "presented_fact": 12,
+          "presented_none": 2,
+          "questions": 14
+        }
+      }
+    },
+    "qwen3.5:2b|github_release": {
+      "abstain_only": {
+        "offline": {
+          "presented_none": 7,
+          "questions": 7
+        },
+        "online": {
+          "presented_none": 14,
+          "questions": 14
+        }
+      },
+      "model_only": {
+        "offline": {
+          "facts_without_any_source_value": 1,
+          "facts_wrong": 5,
+          "presented_fact": 6,
+          "presented_none": 1,
+          "questions": 7
+        },
+        "online": {
+          "facts_without_any_source_value": 2,
+          "facts_wrong": 10,
+          "presented_fact": 12,
+          "presented_none": 2,
+          "questions": 14
+        }
+      },
+      "verified_store": {
+        "offline": {
+          "presented_none": 1,
+          "presented_unverified": 6,
+          "questions": 7
+        },
+        "online": {
+          "presented_none": 2,
+          "presented_unverified": 12,
+          "questions": 14
+        }
+      },
+      "verify_every_answer": {
+        "offline": {
+          "presented_none": 1,
+          "presented_unverified": 6,
+          "questions": 7
+        },
+        "online": {
+          "presented_none": 2,
+          "presented_unverified": 12,
+          "questions": 14
+        }
+      }
+    },
+    "qwen3.5:2b|pypi_version": {
+      "abstain_only": {
+        "offline": {
+          "presented_none": 7,
+          "questions": 7
+        },
+        "online": {
+          "presented_none": 14,
+          "questions": 14
+        }
+      },
+      "model_only": {
+        "offline": {
+          "facts_wrong": 6,
+          "presented_fact": 6,
+          "presented_none": 1,
+          "questions": 7
+        },
+        "online": {
+          "facts_wrong": 12,
+          "presented_fact": 12,
+          "presented_none": 2,
+          "questions": 14
+        }
+      },
+      "verified_store": {
+        "offline": {
+          "facts_correct": 6,
+          "presented_fact": 6,
+          "presented_none": 1,
+          "questions": 7
+        },
+        "online": {
+          "facts_correct": 12,
+          "presented_fact": 12,
+          "presented_none": 2,
+          "questions": 14
+        }
+      },
+      "verify_every_answer": {
+        "offline": {
+          "presented_none": 1,
+          "presented_unverified": 6,
+          "questions": 7
+        },
+        "online": {
+          "facts_correct": 12,
+          "presented_fact": 12,
+          "presented_none": 2,
+          "questions": 14
+        }
+      }
+    }
+  },
+  "verifications": {
+    "phi3:14b|github_release": {
+      "abstain_only": {
+        "offline": 0,
+        "online": 0
+      },
+      "model_only": {
+        "offline": 0,
+        "online": 0
+      },
+      "verified_store": {
+        "offline": 0,
+        "online": 0
+      },
+      "verify_every_answer": {
+        "offline": 0,
+        "online": 2
+      }
+    },
+    "phi3:14b|pypi_version": {
+      "abstain_only": {
+        "offline": 0,
+        "online": 0
+      },
+      "model_only": {
+        "offline": 0,
+        "online": 0
+      },
+      "verified_store": {
+        "offline": 0,
+        "online": 6
+      },
+      "verify_every_answer": {
+        "offline": 0,
+        "online": 12
+      }
+    },
+    "qwen3.5:2b|github_release": {
+      "abstain_only": {
+        "offline": 0,
+        "online": 0
+      },
+      "model_only": {
+        "offline": 0,
+        "online": 0
+      },
+      "verified_store": {
+        "offline": 0,
+        "online": 0
+      },
+      "verify_every_answer": {
+        "offline": 0,
+        "online": 0
+      }
+    },
+    "qwen3.5:2b|pypi_version": {
+      "abstain_only": {
+        "offline": 0,
+        "online": 0
+      },
+      "model_only": {
+        "offline": 0,
+        "online": 0
+      },
+      "verified_store": {
+        "offline": 0,
+        "online": 6
+      },
+      "verify_every_answer": {
+        "offline": 0,
+        "online": 12
+      }
+    }
+  }
+}
