@@ -1,0 +1,44 @@
+{
+  "title": "Augnis: an external cognitive substrate for language models",
+  "upload_type": "software",
+  "license": "Apache-2.0",
+  "creators": [
+    {
+      "name": "Wikström, Björn",
+      "orcid": "0009-0000-4015-2357",
+      "affiliation": "Base76 Research Lab"
+    }
+  ],
+  "description": "<p>Augnis holds knowledge outside a language model's weights: a typed knowledge graph, explicit forecasts with uncertainty, verification against external sources, and revision when evidence changes.</p><p>This archive is the empirical arm of <em>The Larynx Problem</em> (doi:10.5281/zenodo.19413234). It publishes pre-registered negative results alongside positive ones. Each study's inputs, answer key and source-code hashes were committed to a public remote before the run; several keys are sealed, present in the lock only as a digest.</p><p>Four comparisons against fair controls did not support cross-domain mechanism transfer or a typed, versioned catalogue. What is supported is a discipline: nothing is presented as fact without a complete trace of question, source, retrieval time and response hash; verification is reused rather than repeated; and verified knowledge remains available locally without retraining.</p>",
+  "keywords": [
+    "knowledge graph",
+    "cognitive architecture",
+    "probabilistic forecasting",
+    "calibration",
+    "provenance",
+    "symbolic AI",
+    "large language models",
+    "pre-registration",
+    "negative results"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.19413234",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/wikstrom-bjorn/augnis",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://philpapers.org/rec/WIKTLP",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ],
+  "communities": [],
+  "access_right": "open"
+}

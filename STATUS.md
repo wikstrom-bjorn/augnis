@@ -251,7 +251,8 @@ analogs = g.analogous_structures("concept_a")
 Augnis implementerar idéer från:
 
 - **Larynx-problemet** — LLM = output-kanal, inte intelligens
-  - Se: `~/Work/forskning/bibliotek/papers/preprints/larynx-problem/paper_larynx_problem.md`
+  - Publicerad: [doi:10.5281/zenodo.19413234](https://doi.org/10.5281/zenodo.19413234) · [PhilArchive](https://philpapers.org/rec/WIKTLP)
+  - Lokalt manus: `~/Work/forskning/bibliotek/papers/preprints/larynx-problem/paper_larynx_problem.md`
 - **Koestlers bisociation** — kreativitet genom kollision av oberoende matriser
 - **Tetlocks superforecasting** — kalibrerad probabilistisk reasoning
 - **Extern kognition** — kognitiva processer distribuerade utanför hjärnan
@@ -263,3 +264,4 @@ Augnis implementerar idéer från:
 Björn Wikström
 - GitHub: @wikstrom-bjorn
 - Projekt: Base76 Research Lab, Sjöbo
+- ORCID: [0009-0000-4015-2357](https://orcid.org/0009-0000-4015-2357) · [PhilPapers](https://philpeople.org/profiles/bjorn-wikstrom) · [base76.se](http://www.base76.se/)

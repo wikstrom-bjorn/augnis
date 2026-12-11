@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+title: "Augnis: an external cognitive substrate for language models"
+message: >-
+  If you use this software or its published experiment data, please cite both
+  this repository and the theoretical paper it tests.
+type: software
+authors:
+  - family-names: Wikström
+    given-names: Björn
+    orcid: "https://orcid.org/0009-0000-4015-2357"
+    affiliation: Base76 Research Lab
+    city: Sjöbo
+    country: SE
+abstract: >-
+  Augnis holds knowledge outside a language model's weights: a typed knowledge
+  graph, explicit forecasts with uncertainty, verification against external
+  sources, and revision when evidence changes. The repository is the empirical
+  arm of The Larynx Problem, and publishes pre-registered negative results
+  alongside positive ones. Four comparisons with fair controls did not support
+  cross-domain mechanism transfer. What is supported is a discipline: nothing is
+  presented as fact without a complete trace, verification is reused rather than
+  repeated, and the verified knowledge stays available locally.
+keywords:
+  - knowledge-graph
+  - cognitive-architecture
+  - probabilistic-forecasting
+  - calibration
+  - provenance
+  - symbolic-ai
+  - large-language-models
+  - pre-registration
+repository-code: "https://github.com/wikstrom-bjorn/augnis"
+url: "http://www.base76.se/"
+license: Apache-2.0
+references:
+  - type: article
+    title: >-
+      The Larynx Problem: Why Large Language Models Are Not Artificial
+      Intelligence
+    authors:
+      - family-names: Wikström
+        given-names: Björn
+        orcid: "https://orcid.org/0009-0000-4015-2357"
+    year: 2026
+    publisher:
+      name: Zenodo
+    doi: 10.5281/zenodo.19413234
+    notes: Source argument that this repository tests empirically.

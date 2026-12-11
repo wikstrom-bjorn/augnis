@@ -8,6 +8,7 @@ Every model's knowledge is permanently stale relative to what has been published
 
 ## Sources of record
 
+- [The Larynx Problem](https://doi.org/10.5281/zenodo.19413234) (doi:10.5281/zenodo.19413234): the published argument this project tests. Its constructive proposal — bisociation and cross-domain mechanism transfer — is the part that has **not** survived a fair control here. Its core premise, that a language model is an expression channel rather than an epistemic authority, is the part that has.
 - [Original protocol](PROTOCOL.md): historical post-pilot draft, not a preregistration.
 - [Mechanism transfer research design](AGI-GAP.md): current hypothesis, controls, pilot audit and interpretation limits.
 - [Historical pilot output](../forecasting_results.json): historical parser output, not raw responses. Do not mix it with new runs.

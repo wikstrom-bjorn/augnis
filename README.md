@@ -192,15 +192,17 @@ graph.add_relation(Relation(
 analogs = graph.analogous_structures("concept_a")
 ```
 
-## Theoretical Background
+## Research lineage
 
-Augnis implements ideas from:
+Augnis is the empirical arm of a published theoretical argument. The theory came first; this repository exists to test it, including the parts that did not survive.
 
-- **Koestler's bisociation** — creativity through collision of independent matrices
-- **Tetlock's superforecasting** — calibrated probabilistic reasoning
-- **External cognition** — cognitive processes distributed beyond the brain
+- **The Larynx Problem: Why Large Language Models Are Not Artificial Intelligence** — Björn Wikström, Base76 Research Lab, 2026. [doi:10.5281/zenodo.19413234](https://doi.org/10.5281/zenodo.19413234) · [PhilArchive](https://philpapers.org/rec/WIKTLP). The source argument: a language model is trained on the output channel of human intelligence, so it is an expression system rather than an epistemic authority. Augnis tests the consequence — that knowledge must be held, verified and revised outside the weights.
+- **Verified-answer discipline** — the clearest empirical support so far for that argument: a willing local model presented 18 facts and got none right, while a trace requirement produced 15 correct facts and no wrong ones. See the [result](research/VERIFIED-ANSWERS-RESULT.md).
+- **Falsified in this repository** — bisociation and cross-domain mechanism transfer, the paper's constructive proposal, have **not** been supported by any experiment here with a fair control. Four pre-registered comparisons tied or lost against far simpler baselines; see the [research index](research/README.md). The negative results are published alongside the positive one.
 
-For the full theoretical framework, see: [The Larynx Problem](link-to-paper)
+Also drawn on: Koestler's bisociation, Tetlock's work on calibrated forecasting, and theories of external and distributed cognition.
+
+**Author.** Björn Wikström, independent researcher, Base76 Research Lab, Sjöbo, Sweden. [ORCID 0009-0000-4015-2357](https://orcid.org/0009-0000-4015-2357) · [PhilPapers](https://philpeople.org/profiles/bjorn-wikstrom) · [base76.se](http://www.base76.se/)
 
 ## License
 
@@ -210,11 +212,26 @@ Third-party material, including externally sourced datasets, benchmark questions
 
 ## Citation
 
+Please cite the repository with its archived version DOI where one exists, and the Larynx Problem paper for the underlying argument. `CITATION.cff` carries the machine-readable form.
+
 ```bibtex
-@software{augnis2024,
+@software{augnis2026,
   author = {Wikström, Björn},
   title = {Augnis: Augmented Cognition Substrate for LLMs},
-  year = {2024},
-  url = {https://github.com/wikstrom-bjorn/augnis}
+  year = {2026},
+  url = {https://github.com/wikstrom-bjorn/augnis},
+  note = {Empirical companion to \emph{The Larynx Problem}, doi:10.5281/zenodo.19413234},
+  orcid = {0009-0000-4015-2357}
+}
+```
+
+```bibtex
+@misc{wikstrom2026larynx,
+  author = {Wikström, Björn},
+  title = {The Larynx Problem: Why Large Language Models Are Not Artificial Intelligence},
+  year = {2026},
+  publisher = {Zenodo},
+  doi = {10.5281/zenodo.19413234},
+  url = {https://doi.org/10.5281/zenodo.19413234}
 }
 ```
