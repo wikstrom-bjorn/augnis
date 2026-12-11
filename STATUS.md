@@ -18,7 +18,9 @@
 | Associerar (liknande) | Bisocierar (strukturellt lika, olika domäner) |
 | Extrem överkonfidens | Strukturell analogi → kalibrerade svar |
 
-**Kärnidé:** En liten modell (2-7B) + Augnis kan överträffa en stor modell (14B+) på prediktionsuppgifter.
+**Ursprunglig kärnidé:** en liten modell (2–7B) med Augnis skulle kunna överträffa en stor modell (14B+) på prediktionsuppgifter.
+
+**Nuvarande forskningsläge:** den idén har inte fått stöd. Inget experiment med en rättvis kontroll har visat en fördel som kräver en typad, versionerad kunskapsgraf. Det som är belagt är smalare: Augnis skyddar kanoniska värden och källhänvisningar från att skrivas om av modellen, och symbolisk exekvering slår lokala modeller utan verktyg på de prövade uppgifterna. Se [research/README.md](research/README.md) och [research/PARTIAL-REVISION-RESULT.md](research/PARTIAL-REVISION-RESULT.md).
 
 ---
 
@@ -54,7 +56,7 @@
 
 För att ta vid i forskningsprojektet, börja med [research/README.md](research/README.md).
 
-> **Forskningsrevision:** Resultaten nedan är explorativa. Parsern kan tolka `0–100%` som en prognos på 99 %, och råsvaren sparades inte. Piloten fastställer inte kalibrering eller bisociationens effekt. Se [granskningen och nästa experiment](research/AGI-GAP.md).
+> **Forskningsrevision:** Resultaten nedan är explorativa och delvis ogiltiga. Parsern kan tolka `0–100%` som en prognos på 99 %, och råsvaren sparades inte. Piloten fastställer inte kalibrering eller bisociationens effekt. Siffrorna står kvar som historik, inte som underlag. Senare studier med rättvisa kontroller finns i [research/data/](research/data/). Se [granskningen och nästa experiment](research/AGI-GAP.md).
 
 ### Forecasting Benchmark (Metaculus-stil)
 

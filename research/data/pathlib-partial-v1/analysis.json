@@ -1,0 +1,96 @@
+{
+  "catalogue": {
+    "overall": {
+      "abstention_cases": 4,
+      "cases": 152,
+      "exact_proof": 152,
+      "exact_value_or_status": 152,
+      "joint_correct": 152,
+      "joint_correct_abstention": 4,
+      "wrong_substantive_answer": 0
+    },
+    "stress_controls": {
+      "abstention_cases": 4,
+      "cases": 8,
+      "exact_proof": 8,
+      "exact_value_or_status": 8,
+      "joint_correct": 8,
+      "joint_correct_abstention": 4,
+      "wrong_substantive_answer": 0
+    },
+    "three_sources": {
+      "abstention_cases": 0,
+      "cases": 36,
+      "exact_proof": 36,
+      "exact_value_or_status": 36,
+      "joint_correct": 36,
+      "joint_correct_abstention": 0,
+      "wrong_substantive_answer": 0
+    },
+    "two_sources": {
+      "abstention_cases": 0,
+      "cases": 78,
+      "exact_proof": 78,
+      "exact_value_or_status": 78,
+      "joint_correct": 78,
+      "joint_correct_abstention": 0,
+      "wrong_substantive_answer": 0
+    },
+    "unsupported_keyword": {
+      "abstention_cases": 0,
+      "cases": 30,
+      "exact_proof": 30,
+      "exact_value_or_status": 30,
+      "joint_correct": 30,
+      "joint_correct_abstention": 0,
+      "wrong_substantive_answer": 0
+    }
+  },
+  "flat": {
+    "overall": {
+      "abstention_cases": 4,
+      "cases": 152,
+      "exact_proof": 152,
+      "exact_value_or_status": 152,
+      "joint_correct": 152,
+      "joint_correct_abstention": 4,
+      "wrong_substantive_answer": 0
+    },
+    "stress_controls": {
+      "abstention_cases": 4,
+      "cases": 8,
+      "exact_proof": 8,
+      "exact_value_or_status": 8,
+      "joint_correct": 8,
+      "joint_correct_abstention": 4,
+      "wrong_substantive_answer": 0
+    },
+    "three_sources": {
+      "abstention_cases": 0,
+      "cases": 36,
+      "exact_proof": 36,
+      "exact_value_or_status": 36,
+      "joint_correct": 36,
+      "joint_correct_abstention": 0,
+      "wrong_substantive_answer": 0
+    },
+    "two_sources": {
+      "abstention_cases": 0,
+      "cases": 78,
+      "exact_proof": 78,
+      "exact_value_or_status": 78,
+      "joint_correct": 78,
+      "joint_correct_abstention": 0,
+      "wrong_substantive_answer": 0
+    },
+    "unsupported_keyword": {
+      "abstention_cases": 0,
+      "cases": 30,
+      "exact_proof": 30,
+      "exact_value_or_status": 30,
+      "joint_correct": 30,
+      "joint_correct_abstention": 0,
+      "wrong_substantive_answer": 0
+    }
+  }
+}

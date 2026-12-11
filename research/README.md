@@ -11,11 +11,15 @@ Can an explicit, revisable world model help a fixed language model transfer a me
 - [Original protocol](PROTOCOL.md): historical post-pilot draft, not a preregistration.
 - [Mechanism transfer research design](AGI-GAP.md): current hypothesis, controls, pilot audit and interpretation limits.
 - [Historical pilot output](../forecasting_results.json): historical parser output, not raw responses. Do not mix it with new runs.
-- [Published synthetic test data](data/README.md): locked inputs, raw answers, summaries and reproduction commands for the five completed runs.
+- [Published test data](data/README.md): synthetic run archives, external benchmark certificates and reproduction instructions.
+
+## External benchmark pilot
+
+The [PrOntoQA-OOD pilot](PRONTOQA-RESULT.md) used 24 official examples. Augnis and a standalone rule engine both certified all 24, versus 2 for each unaided local model. The tie isolates the gain to symbolic execution on this fragment, not a component unique to Augnis. This pilot is separate from the published synthetic experiment artifacts.
 
 ## Current milestone
 
-**The synthetic revision test is complete.** The next milestone is a locked study of new deductions from independent premises, followed by a second local model using the same persisted catalog without the original chat. Independent verification against real sources remains a separate validation step. The completed experiments are engineering evidence, not a demonstration of general reasoning or AGI.
+**No experiment with a fair control has yet supported a specific advantage for the structured catalogue.** The [Federal Reserve pilot](FED-EVIDENCE-RESULT.md) tied a standalone date/scope rule, the [PrOntoQA-OOD pilot](PRONTOQA-RESULT.md) tied a standalone rule engine, and the pre-registered [partial revision comparison](PARTIAL-REVISION-RESULT.md) tied flat per-field temporal rules at 152/152 with both outputs equally guarded. Under the condition published before that run, the supported claim is narrowed: Augnis protects canonical values and provenance from model rewriting, and symbolic execution beats unaided local models on these tasks, but neither result requires a typed, versioned knowledge graph. The next milestone is therefore a decision about scope rather than another variant of the same comparison. These are engineering results, not a demonstration of general reasoning or AGI.
 
 ## Gates before a confirmatory run
 
@@ -26,6 +30,10 @@ Can an explicit, revisable world model help a fixed language model transfer a me
 - [x] Compare exact execution of explicitly mapped rules with prompt-only computation on a fresh reserve. See the [execution result](TRANSFER-EXECUTION-RESULT.md): the gate was met, with hand-authored rules and mappings.
 - [x] Hide role assignments and test exact graph matching against text-only and shuffled controls with the same executor. See the [hidden mapping result](TRANSFER-MAPPING-RESULT.md): the gate was met on constructed typed graphs.
 - [x] Run a synthetic comparison of [evidence-gated revision](EVIDENCE-REVISION.md) against frozen, uncritical-update and text-only arms. The [revision result](REVISION-TEST-RESULT.md) met the local engineering gate; real source validation has not been tested.
-- [ ] Test novel deductions from independently verified premises and portability between models using the same catalog.
+- [x] Test new deductions from independent synthetic premises and cross-model catalog consumption. See the [composition result](COMPOSITION-RESULT.md): composition passed; handoff fidelity depended on the model.
+- [x] Return the authoritative result and provenance programmatically, then test cross-model explanation fidelity on a new reserve. See the [handoff result](HANDOFF-RESULT.md): field protection held for both models, with no numerical gain over direct regeneration.
+- [x] Test real, time-stamped sources where the answer depends on the date. See the [Federal Reserve result](FED-EVIDENCE-RESULT.md).
+- [x] Pre-register and run a partial-revision comparison with both arms equally guarded. See the [partial revision result](PARTIAL-REVISION-RESULT.md).
+- [ ] Open items for a confirmatory study: independent adjudication of answer keys, prospective forecasts with future resolution dates, effect sizes with uncertainty that respect clustering, and replication by someone outside this project.
 
 Run the local tests from the repo root: `python -m unittest discover -s tests -v`.

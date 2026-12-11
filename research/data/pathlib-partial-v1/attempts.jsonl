@@ -1,0 +1,304 @@
+{"answer": {"sources": ["P12.exists", "X.exists.keyword"], "value": "conflict"}, "arm": "flat", "id": "conflicting_delta/12/linkfile/exists/never"}
+{"answer": {"sources": ["F.entry.linkfile", "F.target.linkfile", "P11.exists"], "value": true}, "arm": "flat", "id": "conflicting_delta/12/linkfile/exists/default"}
+{"answer": {"sources": ["P11.is_file"], "value": "TypeError"}, "arm": "flat", "id": "conflicting_delta/12/linkfile/is_file/never"}
+{"answer": {"sources": ["F.entry.linkfile", "P11.is_file", "X.entry.linkfile"], "value": "conflict"}, "arm": "flat", "id": "conflicting_entry/13/linkfile/is_file/default"}
+{"answer": {"sources": ["F.entry.file", "P11.is_file"], "value": true}, "arm": "flat", "id": "conflicting_entry/13/file/is_file/default"}
+{"answer": {"sources": ["F.entry.file", "P11.exists"], "value": true}, "arm": "flat", "id": "11/file/exists/default"}
+{"answer": {"sources": ["P11.exists"], "value": "TypeError"}, "arm": "flat", "id": "11/file/exists/never"}
+{"answer": {"sources": ["F.entry.file", "P11.is_file"], "value": true}, "arm": "flat", "id": "11/file/is_file/default"}
+{"answer": {"sources": ["P11.is_file"], "value": "TypeError"}, "arm": "flat", "id": "11/file/is_file/never"}
+{"answer": {"sources": ["F.entry.file", "P11.is_dir"], "value": false}, "arm": "flat", "id": "11/file/is_dir/default"}
+{"answer": {"sources": ["P11.is_dir"], "value": "TypeError"}, "arm": "flat", "id": "11/file/is_dir/never"}
+{"answer": {"sources": ["F.entry.dir", "P11.exists"], "value": true}, "arm": "flat", "id": "11/dir/exists/default"}
+{"answer": {"sources": ["P11.exists"], "value": "TypeError"}, "arm": "flat", "id": "11/dir/exists/never"}
+{"answer": {"sources": ["F.entry.dir", "P11.is_file"], "value": false}, "arm": "flat", "id": "11/dir/is_file/default"}
+{"answer": {"sources": ["P11.is_file"], "value": "TypeError"}, "arm": "flat", "id": "11/dir/is_file/never"}
+{"answer": {"sources": ["F.entry.dir", "P11.is_dir"], "value": true}, "arm": "flat", "id": "11/dir/is_dir/default"}
+{"answer": {"sources": ["P11.is_dir"], "value": "TypeError"}, "arm": "flat", "id": "11/dir/is_dir/never"}
+{"answer": {"sources": ["F.entry.missing", "P11.exists"], "value": false}, "arm": "flat", "id": "11/missing/exists/default"}
+{"answer": {"sources": ["P11.exists"], "value": "TypeError"}, "arm": "flat", "id": "11/missing/exists/never"}
+{"answer": {"sources": ["F.entry.missing", "P11.is_file"], "value": false}, "arm": "flat", "id": "11/missing/is_file/default"}
+{"answer": {"sources": ["P11.is_file"], "value": "TypeError"}, "arm": "flat", "id": "11/missing/is_file/never"}
+{"answer": {"sources": ["F.entry.missing", "P11.is_dir"], "value": false}, "arm": "flat", "id": "11/missing/is_dir/default"}
+{"answer": {"sources": ["P11.is_dir"], "value": "TypeError"}, "arm": "flat", "id": "11/missing/is_dir/never"}
+{"answer": {"sources": ["F.entry.linkfile", "F.target.linkfile", "P11.exists"], "value": true}, "arm": "flat", "id": "11/linkfile/exists/default"}
+{"answer": {"sources": ["P11.exists"], "value": "TypeError"}, "arm": "flat", "id": "11/linkfile/exists/never"}
+{"answer": {"sources": ["F.entry.linkfile", "F.target.linkfile", "P11.is_file"], "value": true}, "arm": "flat", "id": "11/linkfile/is_file/default"}
+{"answer": {"sources": ["P11.is_file"], "value": "TypeError"}, "arm": "flat", "id": "11/linkfile/is_file/never"}
+{"answer": {"sources": ["F.entry.linkfile", "F.target.linkfile", "P11.is_dir"], "value": false}, "arm": "flat", "id": "11/linkfile/is_dir/default"}
+{"answer": {"sources": ["P11.is_dir"], "value": "TypeError"}, "arm": "flat", "id": "11/linkfile/is_dir/never"}
+{"answer": {"sources": ["F.entry.linkdir", "F.target.linkdir", "P11.exists"], "value": true}, "arm": "flat", "id": "11/linkdir/exists/default"}
+{"answer": {"sources": ["P11.exists"], "value": "TypeError"}, "arm": "flat", "id": "11/linkdir/exists/never"}
+{"answer": {"sources": ["F.entry.linkdir", "F.target.linkdir", "P11.is_file"], "value": false}, "arm": "flat", "id": "11/linkdir/is_file/default"}
+{"answer": {"sources": ["P11.is_file"], "value": "TypeError"}, "arm": "flat", "id": "11/linkdir/is_file/never"}
+{"answer": {"sources": ["F.entry.linkdir", "F.target.linkdir", "P11.is_dir"], "value": true}, "arm": "flat", "id": "11/linkdir/is_dir/default"}
+{"answer": {"sources": ["P11.is_dir"], "value": "TypeError"}, "arm": "flat", "id": "11/linkdir/is_dir/never"}
+{"answer": {"sources": ["F.entry.broken", "F.target.broken", "P11.exists"], "value": false}, "arm": "flat", "id": "11/broken/exists/default"}
+{"answer": {"sources": ["P11.exists"], "value": "TypeError"}, "arm": "flat", "id": "11/broken/exists/never"}
+{"answer": {"sources": ["F.entry.broken", "F.target.broken", "P11.is_file"], "value": false}, "arm": "flat", "id": "11/broken/is_file/default"}
+{"answer": {"sources": ["P11.is_file"], "value": "TypeError"}, "arm": "flat", "id": "11/broken/is_file/never"}
+{"answer": {"sources": ["F.entry.broken", "F.target.broken", "P11.is_dir"], "value": false}, "arm": "flat", "id": "11/broken/is_dir/default"}
+{"answer": {"sources": ["P11.is_dir"], "value": "TypeError"}, "arm": "flat", "id": "11/broken/is_dir/never"}
+{"answer": {"sources": ["F.entry.file", "P11.exists"], "value": true}, "arm": "flat", "id": "12/file/exists/default"}
+{"answer": {"sources": ["F.entry.file", "P12.exists"], "value": true}, "arm": "flat", "id": "12/file/exists/never"}
+{"answer": {"sources": ["F.entry.file", "P11.is_file"], "value": true}, "arm": "flat", "id": "12/file/is_file/default"}
+{"answer": {"sources": ["P11.is_file"], "value": "TypeError"}, "arm": "flat", "id": "12/file/is_file/never"}
+{"answer": {"sources": ["F.entry.file", "P11.is_dir"], "value": false}, "arm": "flat", "id": "12/file/is_dir/default"}
+{"answer": {"sources": ["P11.is_dir"], "value": "TypeError"}, "arm": "flat", "id": "12/file/is_dir/never"}
+{"answer": {"sources": ["F.entry.dir", "P11.exists"], "value": true}, "arm": "flat", "id": "12/dir/exists/default"}
+{"answer": {"sources": ["F.entry.dir", "P12.exists"], "value": true}, "arm": "flat", "id": "12/dir/exists/never"}
+{"answer": {"sources": ["F.entry.dir", "P11.is_file"], "value": false}, "arm": "flat", "id": "12/dir/is_file/default"}
+{"answer": {"sources": ["P11.is_file"], "value": "TypeError"}, "arm": "flat", "id": "12/dir/is_file/never"}
+{"answer": {"sources": ["F.entry.dir", "P11.is_dir"], "value": true}, "arm": "flat", "id": "12/dir/is_dir/default"}
+{"answer": {"sources": ["P11.is_dir"], "value": "TypeError"}, "arm": "flat", "id": "12/dir/is_dir/never"}
+{"answer": {"sources": ["F.entry.missing", "P11.exists"], "value": false}, "arm": "flat", "id": "12/missing/exists/default"}
+{"answer": {"sources": ["F.entry.missing", "P12.exists"], "value": false}, "arm": "flat", "id": "12/missing/exists/never"}
+{"answer": {"sources": ["F.entry.missing", "P11.is_file"], "value": false}, "arm": "flat", "id": "12/missing/is_file/default"}
+{"answer": {"sources": ["P11.is_file"], "value": "TypeError"}, "arm": "flat", "id": "12/missing/is_file/never"}
+{"answer": {"sources": ["F.entry.missing", "P11.is_dir"], "value": false}, "arm": "flat", "id": "12/missing/is_dir/default"}
+{"answer": {"sources": ["P11.is_dir"], "value": "TypeError"}, "arm": "flat", "id": "12/missing/is_dir/never"}
+{"answer": {"sources": ["F.entry.linkfile", "F.target.linkfile", "P11.exists"], "value": true}, "arm": "flat", "id": "12/linkfile/exists/default"}
+{"answer": {"sources": ["F.entry.linkfile", "P12.exists"], "value": true}, "arm": "flat", "id": "12/linkfile/exists/never"}
+{"answer": {"sources": ["F.entry.linkfile", "F.target.linkfile", "P11.is_file"], "value": true}, "arm": "flat", "id": "12/linkfile/is_file/default"}
+{"answer": {"sources": ["P11.is_file"], "value": "TypeError"}, "arm": "flat", "id": "12/linkfile/is_file/never"}
+{"answer": {"sources": ["F.entry.linkfile", "F.target.linkfile", "P11.is_dir"], "value": false}, "arm": "flat", "id": "12/linkfile/is_dir/default"}
+{"answer": {"sources": ["P11.is_dir"], "value": "TypeError"}, "arm": "flat", "id": "12/linkfile/is_dir/never"}
+{"answer": {"sources": ["F.entry.linkdir", "F.target.linkdir", "P11.exists"], "value": true}, "arm": "flat", "id": "12/linkdir/exists/default"}
+{"answer": {"sources": ["F.entry.linkdir", "P12.exists"], "value": true}, "arm": "flat", "id": "12/linkdir/exists/never"}
+{"answer": {"sources": ["F.entry.linkdir", "F.target.linkdir", "P11.is_file"], "value": false}, "arm": "flat", "id": "12/linkdir/is_file/default"}
+{"answer": {"sources": ["P11.is_file"], "value": "TypeError"}, "arm": "flat", "id": "12/linkdir/is_file/never"}
+{"answer": {"sources": ["F.entry.linkdir", "F.target.linkdir", "P11.is_dir"], "value": true}, "arm": "flat", "id": "12/linkdir/is_dir/default"}
+{"answer": {"sources": ["P11.is_dir"], "value": "TypeError"}, "arm": "flat", "id": "12/linkdir/is_dir/never"}
+{"answer": {"sources": ["F.entry.broken", "F.target.broken", "P11.exists"], "value": false}, "arm": "flat", "id": "12/broken/exists/default"}
+{"answer": {"sources": ["F.entry.broken", "P12.exists"], "value": true}, "arm": "flat", "id": "12/broken/exists/never"}
+{"answer": {"sources": ["F.entry.broken", "F.target.broken", "P11.is_file"], "value": false}, "arm": "flat", "id": "12/broken/is_file/default"}
+{"answer": {"sources": ["P11.is_file"], "value": "TypeError"}, "arm": "flat", "id": "12/broken/is_file/never"}
+{"answer": {"sources": ["F.entry.broken", "F.target.broken", "P11.is_dir"], "value": false}, "arm": "flat", "id": "12/broken/is_dir/default"}
+{"answer": {"sources": ["P11.is_dir"], "value": "TypeError"}, "arm": "flat", "id": "12/broken/is_dir/never"}
+{"answer": {"sources": ["F.entry.file", "P11.exists"], "value": true}, "arm": "flat", "id": "13/file/exists/default"}
+{"answer": {"sources": ["F.entry.file", "P12.exists"], "value": true}, "arm": "flat", "id": "13/file/exists/never"}
+{"answer": {"sources": ["F.entry.file", "P11.is_file"], "value": true}, "arm": "flat", "id": "13/file/is_file/default"}
+{"answer": {"sources": ["F.entry.file", "P13.is_file"], "value": true}, "arm": "flat", "id": "13/file/is_file/never"}
+{"answer": {"sources": ["F.entry.file", "P11.is_dir"], "value": false}, "arm": "flat", "id": "13/file/is_dir/default"}
+{"answer": {"sources": ["F.entry.file", "P13.is_dir"], "value": false}, "arm": "flat", "id": "13/file/is_dir/never"}
+{"answer": {"sources": ["F.entry.dir", "P11.exists"], "value": true}, "arm": "flat", "id": "13/dir/exists/default"}
+{"answer": {"sources": ["F.entry.dir", "P12.exists"], "value": true}, "arm": "flat", "id": "13/dir/exists/never"}
+{"answer": {"sources": ["F.entry.dir", "P11.is_file"], "value": false}, "arm": "flat", "id": "13/dir/is_file/default"}
+{"answer": {"sources": ["F.entry.dir", "P13.is_file"], "value": false}, "arm": "flat", "id": "13/dir/is_file/never"}
+{"answer": {"sources": ["F.entry.dir", "P11.is_dir"], "value": true}, "arm": "flat", "id": "13/dir/is_dir/default"}
+{"answer": {"sources": ["F.entry.dir", "P13.is_dir"], "value": true}, "arm": "flat", "id": "13/dir/is_dir/never"}
+{"answer": {"sources": ["F.entry.missing", "P11.exists"], "value": false}, "arm": "flat", "id": "13/missing/exists/default"}
+{"answer": {"sources": ["F.entry.missing", "P12.exists"], "value": false}, "arm": "flat", "id": "13/missing/exists/never"}
+{"answer": {"sources": ["F.entry.missing", "P11.is_file"], "value": false}, "arm": "flat", "id": "13/missing/is_file/default"}
+{"answer": {"sources": ["F.entry.missing", "P13.is_file"], "value": false}, "arm": "flat", "id": "13/missing/is_file/never"}
+{"answer": {"sources": ["F.entry.missing", "P11.is_dir"], "value": false}, "arm": "flat", "id": "13/missing/is_dir/default"}
+{"answer": {"sources": ["F.entry.missing", "P13.is_dir"], "value": false}, "arm": "flat", "id": "13/missing/is_dir/never"}
+{"answer": {"sources": ["F.entry.linkfile", "F.target.linkfile", "P11.exists"], "value": true}, "arm": "flat", "id": "13/linkfile/exists/default"}
+{"answer": {"sources": ["F.entry.linkfile", "P12.exists"], "value": true}, "arm": "flat", "id": "13/linkfile/exists/never"}
+{"answer": {"sources": ["F.entry.linkfile", "F.target.linkfile", "P11.is_file"], "value": true}, "arm": "flat", "id": "13/linkfile/is_file/default"}
+{"answer": {"sources": ["F.entry.linkfile", "P13.is_file"], "value": false}, "arm": "flat", "id": "13/linkfile/is_file/never"}
+{"answer": {"sources": ["F.entry.linkfile", "F.target.linkfile", "P11.is_dir"], "value": false}, "arm": "flat", "id": "13/linkfile/is_dir/default"}
+{"answer": {"sources": ["F.entry.linkfile", "P13.is_dir"], "value": false}, "arm": "flat", "id": "13/linkfile/is_dir/never"}
+{"answer": {"sources": ["F.entry.linkdir", "F.target.linkdir", "P11.exists"], "value": true}, "arm": "flat", "id": "13/linkdir/exists/default"}
+{"answer": {"sources": ["F.entry.linkdir", "P12.exists"], "value": true}, "arm": "flat", "id": "13/linkdir/exists/never"}
+{"answer": {"sources": ["F.entry.linkdir", "F.target.linkdir", "P11.is_file"], "value": false}, "arm": "flat", "id": "13/linkdir/is_file/default"}
+{"answer": {"sources": ["F.entry.linkdir", "P13.is_file"], "value": false}, "arm": "flat", "id": "13/linkdir/is_file/never"}
+{"answer": {"sources": ["F.entry.linkdir", "F.target.linkdir", "P11.is_dir"], "value": true}, "arm": "flat", "id": "13/linkdir/is_dir/default"}
+{"answer": {"sources": ["F.entry.linkdir", "P13.is_dir"], "value": false}, "arm": "flat", "id": "13/linkdir/is_dir/never"}
+{"answer": {"sources": ["F.entry.broken", "F.target.broken", "P11.exists"], "value": false}, "arm": "flat", "id": "13/broken/exists/default"}
+{"answer": {"sources": ["F.entry.broken", "P12.exists"], "value": true}, "arm": "flat", "id": "13/broken/exists/never"}
+{"answer": {"sources": ["F.entry.broken", "F.target.broken", "P11.is_file"], "value": false}, "arm": "flat", "id": "13/broken/is_file/default"}
+{"answer": {"sources": ["F.entry.broken", "P13.is_file"], "value": false}, "arm": "flat", "id": "13/broken/is_file/never"}
+{"answer": {"sources": ["F.entry.broken", "F.target.broken", "P11.is_dir"], "value": false}, "arm": "flat", "id": "13/broken/is_dir/default"}
+{"answer": {"sources": ["F.entry.broken", "P13.is_dir"], "value": false}, "arm": "flat", "id": "13/broken/is_dir/never"}
+{"answer": {"sources": ["F.entry.file", "P11.exists"], "value": true}, "arm": "flat", "id": "14/file/exists/default"}
+{"answer": {"sources": ["F.entry.file", "P12.exists"], "value": true}, "arm": "flat", "id": "14/file/exists/never"}
+{"answer": {"sources": ["F.entry.file", "P11.is_file"], "value": true}, "arm": "flat", "id": "14/file/is_file/default"}
+{"answer": {"sources": ["F.entry.file", "P13.is_file"], "value": true}, "arm": "flat", "id": "14/file/is_file/never"}
+{"answer": {"sources": ["F.entry.file", "P11.is_dir"], "value": false}, "arm": "flat", "id": "14/file/is_dir/default"}
+{"answer": {"sources": ["F.entry.file", "P13.is_dir"], "value": false}, "arm": "flat", "id": "14/file/is_dir/never"}
+{"answer": {"sources": ["F.entry.dir", "P11.exists"], "value": true}, "arm": "flat", "id": "14/dir/exists/default"}
+{"answer": {"sources": ["F.entry.dir", "P12.exists"], "value": true}, "arm": "flat", "id": "14/dir/exists/never"}
+{"answer": {"sources": ["F.entry.dir", "P11.is_file"], "value": false}, "arm": "flat", "id": "14/dir/is_file/default"}
+{"answer": {"sources": ["F.entry.dir", "P13.is_file"], "value": false}, "arm": "flat", "id": "14/dir/is_file/never"}
+{"answer": {"sources": ["F.entry.dir", "P11.is_dir"], "value": true}, "arm": "flat", "id": "14/dir/is_dir/default"}
+{"answer": {"sources": ["F.entry.dir", "P13.is_dir"], "value": true}, "arm": "flat", "id": "14/dir/is_dir/never"}
+{"answer": {"sources": ["F.entry.missing", "P11.exists"], "value": false}, "arm": "flat", "id": "14/missing/exists/default"}
+{"answer": {"sources": ["F.entry.missing", "P12.exists"], "value": false}, "arm": "flat", "id": "14/missing/exists/never"}
+{"answer": {"sources": ["F.entry.missing", "P11.is_file"], "value": false}, "arm": "flat", "id": "14/missing/is_file/default"}
+{"answer": {"sources": ["F.entry.missing", "P13.is_file"], "value": false}, "arm": "flat", "id": "14/missing/is_file/never"}
+{"answer": {"sources": ["F.entry.missing", "P11.is_dir"], "value": false}, "arm": "flat", "id": "14/missing/is_dir/default"}
+{"answer": {"sources": ["F.entry.missing", "P13.is_dir"], "value": false}, "arm": "flat", "id": "14/missing/is_dir/never"}
+{"answer": {"sources": ["F.entry.linkfile", "F.target.linkfile", "P11.exists"], "value": true}, "arm": "flat", "id": "14/linkfile/exists/default"}
+{"answer": {"sources": ["F.entry.linkfile", "P12.exists"], "value": true}, "arm": "flat", "id": "14/linkfile/exists/never"}
+{"answer": {"sources": ["F.entry.linkfile", "F.target.linkfile", "P11.is_file"], "value": true}, "arm": "flat", "id": "14/linkfile/is_file/default"}
+{"answer": {"sources": ["F.entry.linkfile", "P13.is_file"], "value": false}, "arm": "flat", "id": "14/linkfile/is_file/never"}
+{"answer": {"sources": ["F.entry.linkfile", "F.target.linkfile", "P11.is_dir"], "value": false}, "arm": "flat", "id": "14/linkfile/is_dir/default"}
+{"answer": {"sources": ["F.entry.linkfile", "P13.is_dir"], "value": false}, "arm": "flat", "id": "14/linkfile/is_dir/never"}
+{"answer": {"sources": ["F.entry.linkdir", "F.target.linkdir", "P11.exists"], "value": true}, "arm": "flat", "id": "14/linkdir/exists/default"}
+{"answer": {"sources": ["F.entry.linkdir", "P12.exists"], "value": true}, "arm": "flat", "id": "14/linkdir/exists/never"}
+{"answer": {"sources": ["F.entry.linkdir", "F.target.linkdir", "P11.is_file"], "value": false}, "arm": "flat", "id": "14/linkdir/is_file/default"}
+{"answer": {"sources": ["F.entry.linkdir", "P13.is_file"], "value": false}, "arm": "flat", "id": "14/linkdir/is_file/never"}
+{"answer": {"sources": ["F.entry.linkdir", "F.target.linkdir", "P11.is_dir"], "value": true}, "arm": "flat", "id": "14/linkdir/is_dir/default"}
+{"answer": {"sources": ["F.entry.linkdir", "P13.is_dir"], "value": false}, "arm": "flat", "id": "14/linkdir/is_dir/never"}
+{"answer": {"sources": ["F.entry.broken", "F.target.broken", "P11.exists"], "value": false}, "arm": "flat", "id": "14/broken/exists/default"}
+{"answer": {"sources": ["F.entry.broken", "P12.exists"], "value": true}, "arm": "flat", "id": "14/broken/exists/never"}
+{"answer": {"sources": ["F.entry.broken", "F.target.broken", "P11.is_file"], "value": false}, "arm": "flat", "id": "14/broken/is_file/default"}
+{"answer": {"sources": ["F.entry.broken", "P13.is_file"], "value": false}, "arm": "flat", "id": "14/broken/is_file/never"}
+{"answer": {"sources": ["F.entry.broken", "F.target.broken", "P11.is_dir"], "value": false}, "arm": "flat", "id": "14/broken/is_dir/default"}
+{"answer": {"sources": ["F.entry.broken", "P13.is_dir"], "value": false}, "arm": "flat", "id": "14/broken/is_dir/never"}
+{"answer": {"sources": ["F.entry.linkfile", "P11.is_file"], "value": "insufficient"}, "arm": "flat", "id": "withheld_target/13/linkfile/is_file/default"}
+{"answer": {"sources": ["F.entry.linkfile", "P11.exists"], "value": "insufficient"}, "arm": "flat", "id": "withheld_target/13/linkfile/exists/default"}
+{"answer": {"sources": ["F.entry.linkfile", "P13.is_file"], "value": false}, "arm": "flat", "id": "withheld_target/13/linkfile/is_file/never"}
+{"answer": {"sources": ["P12.exists", "X.exists.keyword"], "value": "conflict"}, "arm": "catalogue", "id": "conflicting_delta/12/linkfile/exists/never"}
+{"answer": {"sources": ["F.entry.linkfile", "F.target.linkfile", "P11.exists"], "value": true}, "arm": "catalogue", "id": "conflicting_delta/12/linkfile/exists/default"}
+{"answer": {"sources": ["P11.is_file"], "value": "TypeError"}, "arm": "catalogue", "id": "conflicting_delta/12/linkfile/is_file/never"}
+{"answer": {"sources": ["F.entry.linkfile", "P11.is_file", "X.entry.linkfile"], "value": "conflict"}, "arm": "catalogue", "id": "conflicting_entry/13/linkfile/is_file/default"}
+{"answer": {"sources": ["F.entry.file", "P11.is_file"], "value": true}, "arm": "catalogue", "id": "conflicting_entry/13/file/is_file/default"}
+{"answer": {"sources": ["F.entry.file", "P11.exists"], "value": true}, "arm": "catalogue", "id": "11/file/exists/default"}
+{"answer": {"sources": ["P11.exists"], "value": "TypeError"}, "arm": "catalogue", "id": "11/file/exists/never"}
+{"answer": {"sources": ["F.entry.file", "P11.is_file"], "value": true}, "arm": "catalogue", "id": "11/file/is_file/default"}
+{"answer": {"sources": ["P11.is_file"], "value": "TypeError"}, "arm": "catalogue", "id": "11/file/is_file/never"}
+{"answer": {"sources": ["F.entry.file", "P11.is_dir"], "value": false}, "arm": "catalogue", "id": "11/file/is_dir/default"}
+{"answer": {"sources": ["P11.is_dir"], "value": "TypeError"}, "arm": "catalogue", "id": "11/file/is_dir/never"}
+{"answer": {"sources": ["F.entry.dir", "P11.exists"], "value": true}, "arm": "catalogue", "id": "11/dir/exists/default"}
+{"answer": {"sources": ["P11.exists"], "value": "TypeError"}, "arm": "catalogue", "id": "11/dir/exists/never"}
+{"answer": {"sources": ["F.entry.dir", "P11.is_file"], "value": false}, "arm": "catalogue", "id": "11/dir/is_file/default"}
+{"answer": {"sources": ["P11.is_file"], "value": "TypeError"}, "arm": "catalogue", "id": "11/dir/is_file/never"}
+{"answer": {"sources": ["F.entry.dir", "P11.is_dir"], "value": true}, "arm": "catalogue", "id": "11/dir/is_dir/default"}
+{"answer": {"sources": ["P11.is_dir"], "value": "TypeError"}, "arm": "catalogue", "id": "11/dir/is_dir/never"}
+{"answer": {"sources": ["F.entry.missing", "P11.exists"], "value": false}, "arm": "catalogue", "id": "11/missing/exists/default"}
+{"answer": {"sources": ["P11.exists"], "value": "TypeError"}, "arm": "catalogue", "id": "11/missing/exists/never"}
+{"answer": {"sources": ["F.entry.missing", "P11.is_file"], "value": false}, "arm": "catalogue", "id": "11/missing/is_file/default"}
+{"answer": {"sources": ["P11.is_file"], "value": "TypeError"}, "arm": "catalogue", "id": "11/missing/is_file/never"}
+{"answer": {"sources": ["F.entry.missing", "P11.is_dir"], "value": false}, "arm": "catalogue", "id": "11/missing/is_dir/default"}
+{"answer": {"sources": ["P11.is_dir"], "value": "TypeError"}, "arm": "catalogue", "id": "11/missing/is_dir/never"}
+{"answer": {"sources": ["F.entry.linkfile", "F.target.linkfile", "P11.exists"], "value": true}, "arm": "catalogue", "id": "11/linkfile/exists/default"}
+{"answer": {"sources": ["P11.exists"], "value": "TypeError"}, "arm": "catalogue", "id": "11/linkfile/exists/never"}
+{"answer": {"sources": ["F.entry.linkfile", "F.target.linkfile", "P11.is_file"], "value": true}, "arm": "catalogue", "id": "11/linkfile/is_file/default"}
+{"answer": {"sources": ["P11.is_file"], "value": "TypeError"}, "arm": "catalogue", "id": "11/linkfile/is_file/never"}
+{"answer": {"sources": ["F.entry.linkfile", "F.target.linkfile", "P11.is_dir"], "value": false}, "arm": "catalogue", "id": "11/linkfile/is_dir/default"}
+{"answer": {"sources": ["P11.is_dir"], "value": "TypeError"}, "arm": "catalogue", "id": "11/linkfile/is_dir/never"}
+{"answer": {"sources": ["F.entry.linkdir", "F.target.linkdir", "P11.exists"], "value": true}, "arm": "catalogue", "id": "11/linkdir/exists/default"}
+{"answer": {"sources": ["P11.exists"], "value": "TypeError"}, "arm": "catalogue", "id": "11/linkdir/exists/never"}
+{"answer": {"sources": ["F.entry.linkdir", "F.target.linkdir", "P11.is_file"], "value": false}, "arm": "catalogue", "id": "11/linkdir/is_file/default"}
+{"answer": {"sources": ["P11.is_file"], "value": "TypeError"}, "arm": "catalogue", "id": "11/linkdir/is_file/never"}
+{"answer": {"sources": ["F.entry.linkdir", "F.target.linkdir", "P11.is_dir"], "value": true}, "arm": "catalogue", "id": "11/linkdir/is_dir/default"}
+{"answer": {"sources": ["P11.is_dir"], "value": "TypeError"}, "arm": "catalogue", "id": "11/linkdir/is_dir/never"}
+{"answer": {"sources": ["F.entry.broken", "F.target.broken", "P11.exists"], "value": false}, "arm": "catalogue", "id": "11/broken/exists/default"}
+{"answer": {"sources": ["P11.exists"], "value": "TypeError"}, "arm": "catalogue", "id": "11/broken/exists/never"}
+{"answer": {"sources": ["F.entry.broken", "F.target.broken", "P11.is_file"], "value": false}, "arm": "catalogue", "id": "11/broken/is_file/default"}
+{"answer": {"sources": ["P11.is_file"], "value": "TypeError"}, "arm": "catalogue", "id": "11/broken/is_file/never"}
+{"answer": {"sources": ["F.entry.broken", "F.target.broken", "P11.is_dir"], "value": false}, "arm": "catalogue", "id": "11/broken/is_dir/default"}
+{"answer": {"sources": ["P11.is_dir"], "value": "TypeError"}, "arm": "catalogue", "id": "11/broken/is_dir/never"}
+{"answer": {"sources": ["F.entry.file", "P11.exists"], "value": true}, "arm": "catalogue", "id": "12/file/exists/default"}
+{"answer": {"sources": ["F.entry.file", "P12.exists"], "value": true}, "arm": "catalogue", "id": "12/file/exists/never"}
+{"answer": {"sources": ["F.entry.file", "P11.is_file"], "value": true}, "arm": "catalogue", "id": "12/file/is_file/default"}
+{"answer": {"sources": ["P11.is_file"], "value": "TypeError"}, "arm": "catalogue", "id": "12/file/is_file/never"}
+{"answer": {"sources": ["F.entry.file", "P11.is_dir"], "value": false}, "arm": "catalogue", "id": "12/file/is_dir/default"}
+{"answer": {"sources": ["P11.is_dir"], "value": "TypeError"}, "arm": "catalogue", "id": "12/file/is_dir/never"}
+{"answer": {"sources": ["F.entry.dir", "P11.exists"], "value": true}, "arm": "catalogue", "id": "12/dir/exists/default"}
+{"answer": {"sources": ["F.entry.dir", "P12.exists"], "value": true}, "arm": "catalogue", "id": "12/dir/exists/never"}
+{"answer": {"sources": ["F.entry.dir", "P11.is_file"], "value": false}, "arm": "catalogue", "id": "12/dir/is_file/default"}
+{"answer": {"sources": ["P11.is_file"], "value": "TypeError"}, "arm": "catalogue", "id": "12/dir/is_file/never"}
+{"answer": {"sources": ["F.entry.dir", "P11.is_dir"], "value": true}, "arm": "catalogue", "id": "12/dir/is_dir/default"}
+{"answer": {"sources": ["P11.is_dir"], "value": "TypeError"}, "arm": "catalogue", "id": "12/dir/is_dir/never"}
+{"answer": {"sources": ["F.entry.missing", "P11.exists"], "value": false}, "arm": "catalogue", "id": "12/missing/exists/default"}
+{"answer": {"sources": ["F.entry.missing", "P12.exists"], "value": false}, "arm": "catalogue", "id": "12/missing/exists/never"}
+{"answer": {"sources": ["F.entry.missing", "P11.is_file"], "value": false}, "arm": "catalogue", "id": "12/missing/is_file/default"}
+{"answer": {"sources": ["P11.is_file"], "value": "TypeError"}, "arm": "catalogue", "id": "12/missing/is_file/never"}
+{"answer": {"sources": ["F.entry.missing", "P11.is_dir"], "value": false}, "arm": "catalogue", "id": "12/missing/is_dir/default"}
+{"answer": {"sources": ["P11.is_dir"], "value": "TypeError"}, "arm": "catalogue", "id": "12/missing/is_dir/never"}
+{"answer": {"sources": ["F.entry.linkfile", "F.target.linkfile", "P11.exists"], "value": true}, "arm": "catalogue", "id": "12/linkfile/exists/default"}
+{"answer": {"sources": ["F.entry.linkfile", "P12.exists"], "value": true}, "arm": "catalogue", "id": "12/linkfile/exists/never"}
+{"answer": {"sources": ["F.entry.linkfile", "F.target.linkfile", "P11.is_file"], "value": true}, "arm": "catalogue", "id": "12/linkfile/is_file/default"}
+{"answer": {"sources": ["P11.is_file"], "value": "TypeError"}, "arm": "catalogue", "id": "12/linkfile/is_file/never"}
+{"answer": {"sources": ["F.entry.linkfile", "F.target.linkfile", "P11.is_dir"], "value": false}, "arm": "catalogue", "id": "12/linkfile/is_dir/default"}
+{"answer": {"sources": ["P11.is_dir"], "value": "TypeError"}, "arm": "catalogue", "id": "12/linkfile/is_dir/never"}
+{"answer": {"sources": ["F.entry.linkdir", "F.target.linkdir", "P11.exists"], "value": true}, "arm": "catalogue", "id": "12/linkdir/exists/default"}
+{"answer": {"sources": ["F.entry.linkdir", "P12.exists"], "value": true}, "arm": "catalogue", "id": "12/linkdir/exists/never"}
+{"answer": {"sources": ["F.entry.linkdir", "F.target.linkdir", "P11.is_file"], "value": false}, "arm": "catalogue", "id": "12/linkdir/is_file/default"}
+{"answer": {"sources": ["P11.is_file"], "value": "TypeError"}, "arm": "catalogue", "id": "12/linkdir/is_file/never"}
+{"answer": {"sources": ["F.entry.linkdir", "F.target.linkdir", "P11.is_dir"], "value": true}, "arm": "catalogue", "id": "12/linkdir/is_dir/default"}
+{"answer": {"sources": ["P11.is_dir"], "value": "TypeError"}, "arm": "catalogue", "id": "12/linkdir/is_dir/never"}
+{"answer": {"sources": ["F.entry.broken", "F.target.broken", "P11.exists"], "value": false}, "arm": "catalogue", "id": "12/broken/exists/default"}
+{"answer": {"sources": ["F.entry.broken", "P12.exists"], "value": true}, "arm": "catalogue", "id": "12/broken/exists/never"}
+{"answer": {"sources": ["F.entry.broken", "F.target.broken", "P11.is_file"], "value": false}, "arm": "catalogue", "id": "12/broken/is_file/default"}
+{"answer": {"sources": ["P11.is_file"], "value": "TypeError"}, "arm": "catalogue", "id": "12/broken/is_file/never"}
+{"answer": {"sources": ["F.entry.broken", "F.target.broken", "P11.is_dir"], "value": false}, "arm": "catalogue", "id": "12/broken/is_dir/default"}
+{"answer": {"sources": ["P11.is_dir"], "value": "TypeError"}, "arm": "catalogue", "id": "12/broken/is_dir/never"}
+{"answer": {"sources": ["F.entry.file", "P11.exists"], "value": true}, "arm": "catalogue", "id": "13/file/exists/default"}
+{"answer": {"sources": ["F.entry.file", "P12.exists"], "value": true}, "arm": "catalogue", "id": "13/file/exists/never"}
+{"answer": {"sources": ["F.entry.file", "P11.is_file"], "value": true}, "arm": "catalogue", "id": "13/file/is_file/default"}
+{"answer": {"sources": ["F.entry.file", "P13.is_file"], "value": true}, "arm": "catalogue", "id": "13/file/is_file/never"}
+{"answer": {"sources": ["F.entry.file", "P11.is_dir"], "value": false}, "arm": "catalogue", "id": "13/file/is_dir/default"}
+{"answer": {"sources": ["F.entry.file", "P13.is_dir"], "value": false}, "arm": "catalogue", "id": "13/file/is_dir/never"}
+{"answer": {"sources": ["F.entry.dir", "P11.exists"], "value": true}, "arm": "catalogue", "id": "13/dir/exists/default"}
+{"answer": {"sources": ["F.entry.dir", "P12.exists"], "value": true}, "arm": "catalogue", "id": "13/dir/exists/never"}
+{"answer": {"sources": ["F.entry.dir", "P11.is_file"], "value": false}, "arm": "catalogue", "id": "13/dir/is_file/default"}
+{"answer": {"sources": ["F.entry.dir", "P13.is_file"], "value": false}, "arm": "catalogue", "id": "13/dir/is_file/never"}
+{"answer": {"sources": ["F.entry.dir", "P11.is_dir"], "value": true}, "arm": "catalogue", "id": "13/dir/is_dir/default"}
+{"answer": {"sources": ["F.entry.dir", "P13.is_dir"], "value": true}, "arm": "catalogue", "id": "13/dir/is_dir/never"}
+{"answer": {"sources": ["F.entry.missing", "P11.exists"], "value": false}, "arm": "catalogue", "id": "13/missing/exists/default"}
+{"answer": {"sources": ["F.entry.missing", "P12.exists"], "value": false}, "arm": "catalogue", "id": "13/missing/exists/never"}
+{"answer": {"sources": ["F.entry.missing", "P11.is_file"], "value": false}, "arm": "catalogue", "id": "13/missing/is_file/default"}
+{"answer": {"sources": ["F.entry.missing", "P13.is_file"], "value": false}, "arm": "catalogue", "id": "13/missing/is_file/never"}
+{"answer": {"sources": ["F.entry.missing", "P11.is_dir"], "value": false}, "arm": "catalogue", "id": "13/missing/is_dir/default"}
+{"answer": {"sources": ["F.entry.missing", "P13.is_dir"], "value": false}, "arm": "catalogue", "id": "13/missing/is_dir/never"}
+{"answer": {"sources": ["F.entry.linkfile", "F.target.linkfile", "P11.exists"], "value": true}, "arm": "catalogue", "id": "13/linkfile/exists/default"}
+{"answer": {"sources": ["F.entry.linkfile", "P12.exists"], "value": true}, "arm": "catalogue", "id": "13/linkfile/exists/never"}
+{"answer": {"sources": ["F.entry.linkfile", "F.target.linkfile", "P11.is_file"], "value": true}, "arm": "catalogue", "id": "13/linkfile/is_file/default"}
+{"answer": {"sources": ["F.entry.linkfile", "P13.is_file"], "value": false}, "arm": "catalogue", "id": "13/linkfile/is_file/never"}
+{"answer": {"sources": ["F.entry.linkfile", "F.target.linkfile", "P11.is_dir"], "value": false}, "arm": "catalogue", "id": "13/linkfile/is_dir/default"}
+{"answer": {"sources": ["F.entry.linkfile", "P13.is_dir"], "value": false}, "arm": "catalogue", "id": "13/linkfile/is_dir/never"}
+{"answer": {"sources": ["F.entry.linkdir", "F.target.linkdir", "P11.exists"], "value": true}, "arm": "catalogue", "id": "13/linkdir/exists/default"}
+{"answer": {"sources": ["F.entry.linkdir", "P12.exists"], "value": true}, "arm": "catalogue", "id": "13/linkdir/exists/never"}
+{"answer": {"sources": ["F.entry.linkdir", "F.target.linkdir", "P11.is_file"], "value": false}, "arm": "catalogue", "id": "13/linkdir/is_file/default"}
+{"answer": {"sources": ["F.entry.linkdir", "P13.is_file"], "value": false}, "arm": "catalogue", "id": "13/linkdir/is_file/never"}
+{"answer": {"sources": ["F.entry.linkdir", "F.target.linkdir", "P11.is_dir"], "value": true}, "arm": "catalogue", "id": "13/linkdir/is_dir/default"}
+{"answer": {"sources": ["F.entry.linkdir", "P13.is_dir"], "value": false}, "arm": "catalogue", "id": "13/linkdir/is_dir/never"}
+{"answer": {"sources": ["F.entry.broken", "F.target.broken", "P11.exists"], "value": false}, "arm": "catalogue", "id": "13/broken/exists/default"}
+{"answer": {"sources": ["F.entry.broken", "P12.exists"], "value": true}, "arm": "catalogue", "id": "13/broken/exists/never"}
+{"answer": {"sources": ["F.entry.broken", "F.target.broken", "P11.is_file"], "value": false}, "arm": "catalogue", "id": "13/broken/is_file/default"}
+{"answer": {"sources": ["F.entry.broken", "P13.is_file"], "value": false}, "arm": "catalogue", "id": "13/broken/is_file/never"}
+{"answer": {"sources": ["F.entry.broken", "F.target.broken", "P11.is_dir"], "value": false}, "arm": "catalogue", "id": "13/broken/is_dir/default"}
+{"answer": {"sources": ["F.entry.broken", "P13.is_dir"], "value": false}, "arm": "catalogue", "id": "13/broken/is_dir/never"}
+{"answer": {"sources": ["F.entry.file", "P11.exists"], "value": true}, "arm": "catalogue", "id": "14/file/exists/default"}
+{"answer": {"sources": ["F.entry.file", "P12.exists"], "value": true}, "arm": "catalogue", "id": "14/file/exists/never"}
+{"answer": {"sources": ["F.entry.file", "P11.is_file"], "value": true}, "arm": "catalogue", "id": "14/file/is_file/default"}
+{"answer": {"sources": ["F.entry.file", "P13.is_file"], "value": true}, "arm": "catalogue", "id": "14/file/is_file/never"}
+{"answer": {"sources": ["F.entry.file", "P11.is_dir"], "value": false}, "arm": "catalogue", "id": "14/file/is_dir/default"}
+{"answer": {"sources": ["F.entry.file", "P13.is_dir"], "value": false}, "arm": "catalogue", "id": "14/file/is_dir/never"}
+{"answer": {"sources": ["F.entry.dir", "P11.exists"], "value": true}, "arm": "catalogue", "id": "14/dir/exists/default"}
+{"answer": {"sources": ["F.entry.dir", "P12.exists"], "value": true}, "arm": "catalogue", "id": "14/dir/exists/never"}
+{"answer": {"sources": ["F.entry.dir", "P11.is_file"], "value": false}, "arm": "catalogue", "id": "14/dir/is_file/default"}
+{"answer": {"sources": ["F.entry.dir", "P13.is_file"], "value": false}, "arm": "catalogue", "id": "14/dir/is_file/never"}
+{"answer": {"sources": ["F.entry.dir", "P11.is_dir"], "value": true}, "arm": "catalogue", "id": "14/dir/is_dir/default"}
+{"answer": {"sources": ["F.entry.dir", "P13.is_dir"], "value": true}, "arm": "catalogue", "id": "14/dir/is_dir/never"}
+{"answer": {"sources": ["F.entry.missing", "P11.exists"], "value": false}, "arm": "catalogue", "id": "14/missing/exists/default"}
+{"answer": {"sources": ["F.entry.missing", "P12.exists"], "value": false}, "arm": "catalogue", "id": "14/missing/exists/never"}
+{"answer": {"sources": ["F.entry.missing", "P11.is_file"], "value": false}, "arm": "catalogue", "id": "14/missing/is_file/default"}
+{"answer": {"sources": ["F.entry.missing", "P13.is_file"], "value": false}, "arm": "catalogue", "id": "14/missing/is_file/never"}
+{"answer": {"sources": ["F.entry.missing", "P11.is_dir"], "value": false}, "arm": "catalogue", "id": "14/missing/is_dir/default"}
+{"answer": {"sources": ["F.entry.missing", "P13.is_dir"], "value": false}, "arm": "catalogue", "id": "14/missing/is_dir/never"}
+{"answer": {"sources": ["F.entry.linkfile", "F.target.linkfile", "P11.exists"], "value": true}, "arm": "catalogue", "id": "14/linkfile/exists/default"}
+{"answer": {"sources": ["F.entry.linkfile", "P12.exists"], "value": true}, "arm": "catalogue", "id": "14/linkfile/exists/never"}
+{"answer": {"sources": ["F.entry.linkfile", "F.target.linkfile", "P11.is_file"], "value": true}, "arm": "catalogue", "id": "14/linkfile/is_file/default"}
+{"answer": {"sources": ["F.entry.linkfile", "P13.is_file"], "value": false}, "arm": "catalogue", "id": "14/linkfile/is_file/never"}
+{"answer": {"sources": ["F.entry.linkfile", "F.target.linkfile", "P11.is_dir"], "value": false}, "arm": "catalogue", "id": "14/linkfile/is_dir/default"}
+{"answer": {"sources": ["F.entry.linkfile", "P13.is_dir"], "value": false}, "arm": "catalogue", "id": "14/linkfile/is_dir/never"}
+{"answer": {"sources": ["F.entry.linkdir", "F.target.linkdir", "P11.exists"], "value": true}, "arm": "catalogue", "id": "14/linkdir/exists/default"}
+{"answer": {"sources": ["F.entry.linkdir", "P12.exists"], "value": true}, "arm": "catalogue", "id": "14/linkdir/exists/never"}
+{"answer": {"sources": ["F.entry.linkdir", "F.target.linkdir", "P11.is_file"], "value": false}, "arm": "catalogue", "id": "14/linkdir/is_file/default"}
+{"answer": {"sources": ["F.entry.linkdir", "P13.is_file"], "value": false}, "arm": "catalogue", "id": "14/linkdir/is_file/never"}
+{"answer": {"sources": ["F.entry.linkdir", "F.target.linkdir", "P11.is_dir"], "value": true}, "arm": "catalogue", "id": "14/linkdir/is_dir/default"}
+{"answer": {"sources": ["F.entry.linkdir", "P13.is_dir"], "value": false}, "arm": "catalogue", "id": "14/linkdir/is_dir/never"}
+{"answer": {"sources": ["F.entry.broken", "F.target.broken", "P11.exists"], "value": false}, "arm": "catalogue", "id": "14/broken/exists/default"}
+{"answer": {"sources": ["F.entry.broken", "P12.exists"], "value": true}, "arm": "catalogue", "id": "14/broken/exists/never"}
+{"answer": {"sources": ["F.entry.broken", "F.target.broken", "P11.is_file"], "value": false}, "arm": "catalogue", "id": "14/broken/is_file/default"}
+{"answer": {"sources": ["F.entry.broken", "P13.is_file"], "value": false}, "arm": "catalogue", "id": "14/broken/is_file/never"}
+{"answer": {"sources": ["F.entry.broken", "F.target.broken", "P11.is_dir"], "value": false}, "arm": "catalogue", "id": "14/broken/is_dir/default"}
+{"answer": {"sources": ["F.entry.broken", "P13.is_dir"], "value": false}, "arm": "catalogue", "id": "14/broken/is_dir/never"}
+{"answer": {"sources": ["F.entry.linkfile", "P11.is_file"], "value": "insufficient"}, "arm": "catalogue", "id": "withheld_target/13/linkfile/is_file/default"}
+{"answer": {"sources": ["F.entry.linkfile", "P11.exists"], "value": "insufficient"}, "arm": "catalogue", "id": "withheld_target/13/linkfile/exists/default"}
+{"answer": {"sources": ["F.entry.linkfile", "P13.is_file"], "value": false}, "arm": "catalogue", "id": "withheld_target/13/linkfile/is_file/never"}

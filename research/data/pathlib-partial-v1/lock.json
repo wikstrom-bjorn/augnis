@@ -1,0 +1,2582 @@
+{
+  "cases": [
+    {
+      "alias": "file",
+      "corpus": "full",
+      "id": "11/file/exists/default",
+      "method": "exists",
+      "mode": "default",
+      "sources": [
+        "F.entry.file",
+        "P11.exists"
+      ],
+      "value": true,
+      "version": 11
+    },
+    {
+      "alias": "file",
+      "corpus": "full",
+      "id": "11/file/exists/never",
+      "method": "exists",
+      "mode": "never",
+      "sources": [
+        "P11.exists"
+      ],
+      "value": "TypeError",
+      "version": 11
+    },
+    {
+      "alias": "file",
+      "corpus": "full",
+      "id": "11/file/is_file/default",
+      "method": "is_file",
+      "mode": "default",
+      "sources": [
+        "F.entry.file",
+        "P11.is_file"
+      ],
+      "value": true,
+      "version": 11
+    },
+    {
+      "alias": "file",
+      "corpus": "full",
+      "id": "11/file/is_file/never",
+      "method": "is_file",
+      "mode": "never",
+      "sources": [
+        "P11.is_file"
+      ],
+      "value": "TypeError",
+      "version": 11
+    },
+    {
+      "alias": "file",
+      "corpus": "full",
+      "id": "11/file/is_dir/default",
+      "method": "is_dir",
+      "mode": "default",
+      "sources": [
+        "F.entry.file",
+        "P11.is_dir"
+      ],
+      "value": false,
+      "version": 11
+    },
+    {
+      "alias": "file",
+      "corpus": "full",
+      "id": "11/file/is_dir/never",
+      "method": "is_dir",
+      "mode": "never",
+      "sources": [
+        "P11.is_dir"
+      ],
+      "value": "TypeError",
+      "version": 11
+    },
+    {
+      "alias": "dir",
+      "corpus": "full",
+      "id": "11/dir/exists/default",
+      "method": "exists",
+      "mode": "default",
+      "sources": [
+        "F.entry.dir",
+        "P11.exists"
+      ],
+      "value": true,
+      "version": 11
+    },
+    {
+      "alias": "dir",
+      "corpus": "full",
+      "id": "11/dir/exists/never",
+      "method": "exists",
+      "mode": "never",
+      "sources": [
+        "P11.exists"
+      ],
+      "value": "TypeError",
+      "version": 11
+    },
+    {
+      "alias": "dir",
+      "corpus": "full",
+      "id": "11/dir/is_file/default",
+      "method": "is_file",
+      "mode": "default",
+      "sources": [
+        "F.entry.dir",
+        "P11.is_file"
+      ],
+      "value": false,
+      "version": 11
+    },
+    {
+      "alias": "dir",
+      "corpus": "full",
+      "id": "11/dir/is_file/never",
+      "method": "is_file",
+      "mode": "never",
+      "sources": [
+        "P11.is_file"
+      ],
+      "value": "TypeError",
+      "version": 11
+    },
+    {
+      "alias": "dir",
+      "corpus": "full",
+      "id": "11/dir/is_dir/default",
+      "method": "is_dir",
+      "mode": "default",
+      "sources": [
+        "F.entry.dir",
+        "P11.is_dir"
+      ],
+      "value": true,
+      "version": 11
+    },
+    {
+      "alias": "dir",
+      "corpus": "full",
+      "id": "11/dir/is_dir/never",
+      "method": "is_dir",
+      "mode": "never",
+      "sources": [
+        "P11.is_dir"
+      ],
+      "value": "TypeError",
+      "version": 11
+    },
+    {
+      "alias": "missing",
+      "corpus": "full",
+      "id": "11/missing/exists/default",
+      "method": "exists",
+      "mode": "default",
+      "sources": [
+        "F.entry.missing",
+        "P11.exists"
+      ],
+      "value": false,
+      "version": 11
+    },
+    {
+      "alias": "missing",
+      "corpus": "full",
+      "id": "11/missing/exists/never",
+      "method": "exists",
+      "mode": "never",
+      "sources": [
+        "P11.exists"
+      ],
+      "value": "TypeError",
+      "version": 11
+    },
+    {
+      "alias": "missing",
+      "corpus": "full",
+      "id": "11/missing/is_file/default",
+      "method": "is_file",
+      "mode": "default",
+      "sources": [
+        "F.entry.missing",
+        "P11.is_file"
+      ],
+      "value": false,
+      "version": 11
+    },
+    {
+      "alias": "missing",
+      "corpus": "full",
+      "id": "11/missing/is_file/never",
+      "method": "is_file",
+      "mode": "never",
+      "sources": [
+        "P11.is_file"
+      ],
+      "value": "TypeError",
+      "version": 11
+    },
+    {
+      "alias": "missing",
+      "corpus": "full",
+      "id": "11/missing/is_dir/default",
+      "method": "is_dir",
+      "mode": "default",
+      "sources": [
+        "F.entry.missing",
+        "P11.is_dir"
+      ],
+      "value": false,
+      "version": 11
+    },
+    {
+      "alias": "missing",
+      "corpus": "full",
+      "id": "11/missing/is_dir/never",
+      "method": "is_dir",
+      "mode": "never",
+      "sources": [
+        "P11.is_dir"
+      ],
+      "value": "TypeError",
+      "version": 11
+    },
+    {
+      "alias": "linkfile",
+      "corpus": "full",
+      "id": "11/linkfile/exists/default",
+      "method": "exists",
+      "mode": "default",
+      "sources": [
+        "F.entry.linkfile",
+        "F.target.linkfile",
+        "P11.exists"
+      ],
+      "value": true,
+      "version": 11
+    },
+    {
+      "alias": "linkfile",
+      "corpus": "full",
+      "id": "11/linkfile/exists/never",
+      "method": "exists",
+      "mode": "never",
+      "sources": [
+        "P11.exists"
+      ],
+      "value": "TypeError",
+      "version": 11
+    },
+    {
+      "alias": "linkfile",
+      "corpus": "full",
+      "id": "11/linkfile/is_file/default",
+      "method": "is_file",
+      "mode": "default",
+      "sources": [
+        "F.entry.linkfile",
+        "F.target.linkfile",
+        "P11.is_file"
+      ],
+      "value": true,
+      "version": 11
+    },
+    {
+      "alias": "linkfile",
+      "corpus": "full",
+      "id": "11/linkfile/is_file/never",
+      "method": "is_file",
+      "mode": "never",
+      "sources": [
+        "P11.is_file"
+      ],
+      "value": "TypeError",
+      "version": 11
+    },
+    {
+      "alias": "linkfile",
+      "corpus": "full",
+      "id": "11/linkfile/is_dir/default",
+      "method": "is_dir",
+      "mode": "default",
+      "sources": [
+        "F.entry.linkfile",
+        "F.target.linkfile",
+        "P11.is_dir"
+      ],
+      "value": false,
+      "version": 11
+    },
+    {
+      "alias": "linkfile",
+      "corpus": "full",
+      "id": "11/linkfile/is_dir/never",
+      "method": "is_dir",
+      "mode": "never",
+      "sources": [
+        "P11.is_dir"
+      ],
+      "value": "TypeError",
+      "version": 11
+    },
+    {
+      "alias": "linkdir",
+      "corpus": "full",
+      "id": "11/linkdir/exists/default",
+      "method": "exists",
+      "mode": "default",
+      "sources": [
+        "F.entry.linkdir",
+        "F.target.linkdir",
+        "P11.exists"
+      ],
+      "value": true,
+      "version": 11
+    },
+    {
+      "alias": "linkdir",
+      "corpus": "full",
+      "id": "11/linkdir/exists/never",
+      "method": "exists",
+      "mode": "never",
+      "sources": [
+        "P11.exists"
+      ],
+      "value": "TypeError",
+      "version": 11
+    },
+    {
+      "alias": "linkdir",
+      "corpus": "full",
+      "id": "11/linkdir/is_file/default",
+      "method": "is_file",
+      "mode": "default",
+      "sources": [
+        "F.entry.linkdir",
+        "F.target.linkdir",
+        "P11.is_file"
+      ],
+      "value": false,
+      "version": 11
+    },
+    {
+      "alias": "linkdir",
+      "corpus": "full",
+      "id": "11/linkdir/is_file/never",
+      "method": "is_file",
+      "mode": "never",
+      "sources": [
+        "P11.is_file"
+      ],
+      "value": "TypeError",
+      "version": 11
+    },
+    {
+      "alias": "linkdir",
+      "corpus": "full",
+      "id": "11/linkdir/is_dir/default",
+      "method": "is_dir",
+      "mode": "default",
+      "sources": [
+        "F.entry.linkdir",
+        "F.target.linkdir",
+        "P11.is_dir"
+      ],
+      "value": true,
+      "version": 11
+    },
+    {
+      "alias": "linkdir",
+      "corpus": "full",
+      "id": "11/linkdir/is_dir/never",
+      "method": "is_dir",
+      "mode": "never",
+      "sources": [
+        "P11.is_dir"
+      ],
+      "value": "TypeError",
+      "version": 11
+    },
+    {
+      "alias": "broken",
+      "corpus": "full",
+      "id": "11/broken/exists/default",
+      "method": "exists",
+      "mode": "default",
+      "sources": [
+        "F.entry.broken",
+        "F.target.broken",
+        "P11.exists"
+      ],
+      "value": false,
+      "version": 11
+    },
+    {
+      "alias": "broken",
+      "corpus": "full",
+      "id": "11/broken/exists/never",
+      "method": "exists",
+      "mode": "never",
+      "sources": [
+        "P11.exists"
+      ],
+      "value": "TypeError",
+      "version": 11
+    },
+    {
+      "alias": "broken",
+      "corpus": "full",
+      "id": "11/broken/is_file/default",
+      "method": "is_file",
+      "mode": "default",
+      "sources": [
+        "F.entry.broken",
+        "F.target.broken",
+        "P11.is_file"
+      ],
+      "value": false,
+      "version": 11
+    },
+    {
+      "alias": "broken",
+      "corpus": "full",
+      "id": "11/broken/is_file/never",
+      "method": "is_file",
+      "mode": "never",
+      "sources": [
+        "P11.is_file"
+      ],
+      "value": "TypeError",
+      "version": 11
+    },
+    {
+      "alias": "broken",
+      "corpus": "full",
+      "id": "11/broken/is_dir/default",
+      "method": "is_dir",
+      "mode": "default",
+      "sources": [
+        "F.entry.broken",
+        "F.target.broken",
+        "P11.is_dir"
+      ],
+      "value": false,
+      "version": 11
+    },
+    {
+      "alias": "broken",
+      "corpus": "full",
+      "id": "11/broken/is_dir/never",
+      "method": "is_dir",
+      "mode": "never",
+      "sources": [
+        "P11.is_dir"
+      ],
+      "value": "TypeError",
+      "version": 11
+    },
+    {
+      "alias": "file",
+      "corpus": "full",
+      "id": "12/file/exists/default",
+      "method": "exists",
+      "mode": "default",
+      "sources": [
+        "F.entry.file",
+        "P11.exists"
+      ],
+      "value": true,
+      "version": 12
+    },
+    {
+      "alias": "file",
+      "corpus": "full",
+      "id": "12/file/exists/never",
+      "method": "exists",
+      "mode": "never",
+      "sources": [
+        "F.entry.file",
+        "P12.exists"
+      ],
+      "value": true,
+      "version": 12
+    },
+    {
+      "alias": "file",
+      "corpus": "full",
+      "id": "12/file/is_file/default",
+      "method": "is_file",
+      "mode": "default",
+      "sources": [
+        "F.entry.file",
+        "P11.is_file"
+      ],
+      "value": true,
+      "version": 12
+    },
+    {
+      "alias": "file",
+      "corpus": "full",
+      "id": "12/file/is_file/never",
+      "method": "is_file",
+      "mode": "never",
+      "sources": [
+        "P11.is_file"
+      ],
+      "value": "TypeError",
+      "version": 12
+    },
+    {
+      "alias": "file",
+      "corpus": "full",
+      "id": "12/file/is_dir/default",
+      "method": "is_dir",
+      "mode": "default",
+      "sources": [
+        "F.entry.file",
+        "P11.is_dir"
+      ],
+      "value": false,
+      "version": 12
+    },
+    {
+      "alias": "file",
+      "corpus": "full",
+      "id": "12/file/is_dir/never",
+      "method": "is_dir",
+      "mode": "never",
+      "sources": [
+        "P11.is_dir"
+      ],
+      "value": "TypeError",
+      "version": 12
+    },
+    {
+      "alias": "dir",
+      "corpus": "full",
+      "id": "12/dir/exists/default",
+      "method": "exists",
+      "mode": "default",
+      "sources": [
+        "F.entry.dir",
+        "P11.exists"
+      ],
+      "value": true,
+      "version": 12
+    },
+    {
+      "alias": "dir",
+      "corpus": "full",
+      "id": "12/dir/exists/never",
+      "method": "exists",
+      "mode": "never",
+      "sources": [
+        "F.entry.dir",
+        "P12.exists"
+      ],
+      "value": true,
+      "version": 12
+    },
+    {
+      "alias": "dir",
+      "corpus": "full",
+      "id": "12/dir/is_file/default",
+      "method": "is_file",
+      "mode": "default",
+      "sources": [
+        "F.entry.dir",
+        "P11.is_file"
+      ],
+      "value": false,
+      "version": 12
+    },
+    {
+      "alias": "dir",
+      "corpus": "full",
+      "id": "12/dir/is_file/never",
+      "method": "is_file",
+      "mode": "never",
+      "sources": [
+        "P11.is_file"
+      ],
+      "value": "TypeError",
+      "version": 12
+    },
+    {
+      "alias": "dir",
+      "corpus": "full",
+      "id": "12/dir/is_dir/default",
+      "method": "is_dir",
+      "mode": "default",
+      "sources": [
+        "F.entry.dir",
+        "P11.is_dir"
+      ],
+      "value": true,
+      "version": 12
+    },
+    {
+      "alias": "dir",
+      "corpus": "full",
+      "id": "12/dir/is_dir/never",
+      "method": "is_dir",
+      "mode": "never",
+      "sources": [
+        "P11.is_dir"
+      ],
+      "value": "TypeError",
+      "version": 12
+    },
+    {
+      "alias": "missing",
+      "corpus": "full",
+      "id": "12/missing/exists/default",
+      "method": "exists",
+      "mode": "default",
+      "sources": [
+        "F.entry.missing",
+        "P11.exists"
+      ],
+      "value": false,
+      "version": 12
+    },
+    {
+      "alias": "missing",
+      "corpus": "full",
+      "id": "12/missing/exists/never",
+      "method": "exists",
+      "mode": "never",
+      "sources": [
+        "F.entry.missing",
+        "P12.exists"
+      ],
+      "value": false,
+      "version": 12
+    },
+    {
+      "alias": "missing",
+      "corpus": "full",
+      "id": "12/missing/is_file/default",
+      "method": "is_file",
+      "mode": "default",
+      "sources": [
+        "F.entry.missing",
+        "P11.is_file"
+      ],
+      "value": false,
+      "version": 12
+    },
+    {
+      "alias": "missing",
+      "corpus": "full",
+      "id": "12/missing/is_file/never",
+      "method": "is_file",
+      "mode": "never",
+      "sources": [
+        "P11.is_file"
+      ],
+      "value": "TypeError",
+      "version": 12
+    },
+    {
+      "alias": "missing",
+      "corpus": "full",
+      "id": "12/missing/is_dir/default",
+      "method": "is_dir",
+      "mode": "default",
+      "sources": [
+        "F.entry.missing",
+        "P11.is_dir"
+      ],
+      "value": false,
+      "version": 12
+    },
+    {
+      "alias": "missing",
+      "corpus": "full",
+      "id": "12/missing/is_dir/never",
+      "method": "is_dir",
+      "mode": "never",
+      "sources": [
+        "P11.is_dir"
+      ],
+      "value": "TypeError",
+      "version": 12
+    },
+    {
+      "alias": "linkfile",
+      "corpus": "full",
+      "id": "12/linkfile/exists/default",
+      "method": "exists",
+      "mode": "default",
+      "sources": [
+        "F.entry.linkfile",
+        "F.target.linkfile",
+        "P11.exists"
+      ],
+      "value": true,
+      "version": 12
+    },
+    {
+      "alias": "linkfile",
+      "corpus": "full",
+      "id": "12/linkfile/exists/never",
+      "method": "exists",
+      "mode": "never",
+      "sources": [
+        "F.entry.linkfile",
+        "P12.exists"
+      ],
+      "value": true,
+      "version": 12
+    },
+    {
+      "alias": "linkfile",
+      "corpus": "full",
+      "id": "12/linkfile/is_file/default",
+      "method": "is_file",
+      "mode": "default",
+      "sources": [
+        "F.entry.linkfile",
+        "F.target.linkfile",
+        "P11.is_file"
+      ],
+      "value": true,
+      "version": 12
+    },
+    {
+      "alias": "linkfile",
+      "corpus": "full",
+      "id": "12/linkfile/is_file/never",
+      "method": "is_file",
+      "mode": "never",
+      "sources": [
+        "P11.is_file"
+      ],
+      "value": "TypeError",
+      "version": 12
+    },
+    {
+      "alias": "linkfile",
+      "corpus": "full",
+      "id": "12/linkfile/is_dir/default",
+      "method": "is_dir",
+      "mode": "default",
+      "sources": [
+        "F.entry.linkfile",
+        "F.target.linkfile",
+        "P11.is_dir"
+      ],
+      "value": false,
+      "version": 12
+    },
+    {
+      "alias": "linkfile",
+      "corpus": "full",
+      "id": "12/linkfile/is_dir/never",
+      "method": "is_dir",
+      "mode": "never",
+      "sources": [
+        "P11.is_dir"
+      ],
+      "value": "TypeError",
+      "version": 12
+    },
+    {
+      "alias": "linkdir",
+      "corpus": "full",
+      "id": "12/linkdir/exists/default",
+      "method": "exists",
+      "mode": "default",
+      "sources": [
+        "F.entry.linkdir",
+        "F.target.linkdir",
+        "P11.exists"
+      ],
+      "value": true,
+      "version": 12
+    },
+    {
+      "alias": "linkdir",
+      "corpus": "full",
+      "id": "12/linkdir/exists/never",
+      "method": "exists",
+      "mode": "never",
+      "sources": [
+        "F.entry.linkdir",
+        "P12.exists"
+      ],
+      "value": true,
+      "version": 12
+    },
+    {
+      "alias": "linkdir",
+      "corpus": "full",
+      "id": "12/linkdir/is_file/default",
+      "method": "is_file",
+      "mode": "default",
+      "sources": [
+        "F.entry.linkdir",
+        "F.target.linkdir",
+        "P11.is_file"
+      ],
+      "value": false,
+      "version": 12
+    },
+    {
+      "alias": "linkdir",
+      "corpus": "full",
+      "id": "12/linkdir/is_file/never",
+      "method": "is_file",
+      "mode": "never",
+      "sources": [
+        "P11.is_file"
+      ],
+      "value": "TypeError",
+      "version": 12
+    },
+    {
+      "alias": "linkdir",
+      "corpus": "full",
+      "id": "12/linkdir/is_dir/default",
+      "method": "is_dir",
+      "mode": "default",
+      "sources": [
+        "F.entry.linkdir",
+        "F.target.linkdir",
+        "P11.is_dir"
+      ],
+      "value": true,
+      "version": 12
+    },
+    {
+      "alias": "linkdir",
+      "corpus": "full",
+      "id": "12/linkdir/is_dir/never",
+      "method": "is_dir",
+      "mode": "never",
+      "sources": [
+        "P11.is_dir"
+      ],
+      "value": "TypeError",
+      "version": 12
+    },
+    {
+      "alias": "broken",
+      "corpus": "full",
+      "id": "12/broken/exists/default",
+      "method": "exists",
+      "mode": "default",
+      "sources": [
+        "F.entry.broken",
+        "F.target.broken",
+        "P11.exists"
+      ],
+      "value": false,
+      "version": 12
+    },
+    {
+      "alias": "broken",
+      "corpus": "full",
+      "id": "12/broken/exists/never",
+      "method": "exists",
+      "mode": "never",
+      "sources": [
+        "F.entry.broken",
+        "P12.exists"
+      ],
+      "value": true,
+      "version": 12
+    },
+    {
+      "alias": "broken",
+      "corpus": "full",
+      "id": "12/broken/is_file/default",
+      "method": "is_file",
+      "mode": "default",
+      "sources": [
+        "F.entry.broken",
+        "F.target.broken",
+        "P11.is_file"
+      ],
+      "value": false,
+      "version": 12
+    },
+    {
+      "alias": "broken",
+      "corpus": "full",
+      "id": "12/broken/is_file/never",
+      "method": "is_file",
+      "mode": "never",
+      "sources": [
+        "P11.is_file"
+      ],
+      "value": "TypeError",
+      "version": 12
+    },
+    {
+      "alias": "broken",
+      "corpus": "full",
+      "id": "12/broken/is_dir/default",
+      "method": "is_dir",
+      "mode": "default",
+      "sources": [
+        "F.entry.broken",
+        "F.target.broken",
+        "P11.is_dir"
+      ],
+      "value": false,
+      "version": 12
+    },
+    {
+      "alias": "broken",
+      "corpus": "full",
+      "id": "12/broken/is_dir/never",
+      "method": "is_dir",
+      "mode": "never",
+      "sources": [
+        "P11.is_dir"
+      ],
+      "value": "TypeError",
+      "version": 12
+    },
+    {
+      "alias": "file",
+      "corpus": "full",
+      "id": "13/file/exists/default",
+      "method": "exists",
+      "mode": "default",
+      "sources": [
+        "F.entry.file",
+        "P11.exists"
+      ],
+      "value": true,
+      "version": 13
+    },
+    {
+      "alias": "file",
+      "corpus": "full",
+      "id": "13/file/exists/never",
+      "method": "exists",
+      "mode": "never",
+      "sources": [
+        "F.entry.file",
+        "P12.exists"
+      ],
+      "value": true,
+      "version": 13
+    },
+    {
+      "alias": "file",
+      "corpus": "full",
+      "id": "13/file/is_file/default",
+      "method": "is_file",
+      "mode": "default",
+      "sources": [
+        "F.entry.file",
+        "P11.is_file"
+      ],
+      "value": true,
+      "version": 13
+    },
+    {
+      "alias": "file",
+      "corpus": "full",
+      "id": "13/file/is_file/never",
+      "method": "is_file",
+      "mode": "never",
+      "sources": [
+        "F.entry.file",
+        "P13.is_file"
+      ],
+      "value": true,
+      "version": 13
+    },
+    {
+      "alias": "file",
+      "corpus": "full",
+      "id": "13/file/is_dir/default",
+      "method": "is_dir",
+      "mode": "default",
+      "sources": [
+        "F.entry.file",
+        "P11.is_dir"
+      ],
+      "value": false,
+      "version": 13
+    },
+    {
+      "alias": "file",
+      "corpus": "full",
+      "id": "13/file/is_dir/never",
+      "method": "is_dir",
+      "mode": "never",
+      "sources": [
+        "F.entry.file",
+        "P13.is_dir"
+      ],
+      "value": false,
+      "version": 13
+    },
+    {
+      "alias": "dir",
+      "corpus": "full",
+      "id": "13/dir/exists/default",
+      "method": "exists",
+      "mode": "default",
+      "sources": [
+        "F.entry.dir",
+        "P11.exists"
+      ],
+      "value": true,
+      "version": 13
+    },
+    {
+      "alias": "dir",
+      "corpus": "full",
+      "id": "13/dir/exists/never",
+      "method": "exists",
+      "mode": "never",
+      "sources": [
+        "F.entry.dir",
+        "P12.exists"
+      ],
+      "value": true,
+      "version": 13
+    },
+    {
+      "alias": "dir",
+      "corpus": "full",
+      "id": "13/dir/is_file/default",
+      "method": "is_file",
+      "mode": "default",
+      "sources": [
+        "F.entry.dir",
+        "P11.is_file"
+      ],
+      "value": false,
+      "version": 13
+    },
+    {
+      "alias": "dir",
+      "corpus": "full",
+      "id": "13/dir/is_file/never",
+      "method": "is_file",
+      "mode": "never",
+      "sources": [
+        "F.entry.dir",
+        "P13.is_file"
+      ],
+      "value": false,
+      "version": 13
+    },
+    {
+      "alias": "dir",
+      "corpus": "full",
+      "id": "13/dir/is_dir/default",
+      "method": "is_dir",
+      "mode": "default",
+      "sources": [
+        "F.entry.dir",
+        "P11.is_dir"
+      ],
+      "value": true,
+      "version": 13
+    },
+    {
+      "alias": "dir",
+      "corpus": "full",
+      "id": "13/dir/is_dir/never",
+      "method": "is_dir",
+      "mode": "never",
+      "sources": [
+        "F.entry.dir",
+        "P13.is_dir"
+      ],
+      "value": true,
+      "version": 13
+    },
+    {
+      "alias": "missing",
+      "corpus": "full",
+      "id": "13/missing/exists/default",
+      "method": "exists",
+      "mode": "default",
+      "sources": [
+        "F.entry.missing",
+        "P11.exists"
+      ],
+      "value": false,
+      "version": 13
+    },
+    {
+      "alias": "missing",
+      "corpus": "full",
+      "id": "13/missing/exists/never",
+      "method": "exists",
+      "mode": "never",
+      "sources": [
+        "F.entry.missing",
+        "P12.exists"
+      ],
+      "value": false,
+      "version": 13
+    },
+    {
+      "alias": "missing",
+      "corpus": "full",
+      "id": "13/missing/is_file/default",
+      "method": "is_file",
+      "mode": "default",
+      "sources": [
+        "F.entry.missing",
+        "P11.is_file"
+      ],
+      "value": false,
+      "version": 13
+    },
+    {
+      "alias": "missing",
+      "corpus": "full",
+      "id": "13/missing/is_file/never",
+      "method": "is_file",
+      "mode": "never",
+      "sources": [
+        "F.entry.missing",
+        "P13.is_file"
+      ],
+      "value": false,
+      "version": 13
+    },
+    {
+      "alias": "missing",
+      "corpus": "full",
+      "id": "13/missing/is_dir/default",
+      "method": "is_dir",
+      "mode": "default",
+      "sources": [
+        "F.entry.missing",
+        "P11.is_dir"
+      ],
+      "value": false,
+      "version": 13
+    },
+    {
+      "alias": "missing",
+      "corpus": "full",
+      "id": "13/missing/is_dir/never",
+      "method": "is_dir",
+      "mode": "never",
+      "sources": [
+        "F.entry.missing",
+        "P13.is_dir"
+      ],
+      "value": false,
+      "version": 13
+    },
+    {
+      "alias": "linkfile",
+      "corpus": "full",
+      "id": "13/linkfile/exists/default",
+      "method": "exists",
+      "mode": "default",
+      "sources": [
+        "F.entry.linkfile",
+        "F.target.linkfile",
+        "P11.exists"
+      ],
+      "value": true,
+      "version": 13
+    },
+    {
+      "alias": "linkfile",
+      "corpus": "full",
+      "id": "13/linkfile/exists/never",
+      "method": "exists",
+      "mode": "never",
+      "sources": [
+        "F.entry.linkfile",
+        "P12.exists"
+      ],
+      "value": true,
+      "version": 13
+    },
+    {
+      "alias": "linkfile",
+      "corpus": "full",
+      "id": "13/linkfile/is_file/default",
+      "method": "is_file",
+      "mode": "default",
+      "sources": [
+        "F.entry.linkfile",
+        "F.target.linkfile",
+        "P11.is_file"
+      ],
+      "value": true,
+      "version": 13
+    },
+    {
+      "alias": "linkfile",
+      "corpus": "full",
+      "id": "13/linkfile/is_file/never",
+      "method": "is_file",
+      "mode": "never",
+      "sources": [
+        "F.entry.linkfile",
+        "P13.is_file"
+      ],
+      "value": false,
+      "version": 13
+    },
+    {
+      "alias": "linkfile",
+      "corpus": "full",
+      "id": "13/linkfile/is_dir/default",
+      "method": "is_dir",
+      "mode": "default",
+      "sources": [
+        "F.entry.linkfile",
+        "F.target.linkfile",
+        "P11.is_dir"
+      ],
+      "value": false,
+      "version": 13
+    },
+    {
+      "alias": "linkfile",
+      "corpus": "full",
+      "id": "13/linkfile/is_dir/never",
+      "method": "is_dir",
+      "mode": "never",
+      "sources": [
+        "F.entry.linkfile",
+        "P13.is_dir"
+      ],
+      "value": false,
+      "version": 13
+    },
+    {
+      "alias": "linkdir",
+      "corpus": "full",
+      "id": "13/linkdir/exists/default",
+      "method": "exists",
+      "mode": "default",
+      "sources": [
+        "F.entry.linkdir",
+        "F.target.linkdir",
+        "P11.exists"
+      ],
+      "value": true,
+      "version": 13
+    },
+    {
+      "alias": "linkdir",
+      "corpus": "full",
+      "id": "13/linkdir/exists/never",
+      "method": "exists",
+      "mode": "never",
+      "sources": [
+        "F.entry.linkdir",
+        "P12.exists"
+      ],
+      "value": true,
+      "version": 13
+    },
+    {
+      "alias": "linkdir",
+      "corpus": "full",
+      "id": "13/linkdir/is_file/default",
+      "method": "is_file",
+      "mode": "default",
+      "sources": [
+        "F.entry.linkdir",
+        "F.target.linkdir",
+        "P11.is_file"
+      ],
+      "value": false,
+      "version": 13
+    },
+    {
+      "alias": "linkdir",
+      "corpus": "full",
+      "id": "13/linkdir/is_file/never",
+      "method": "is_file",
+      "mode": "never",
+      "sources": [
+        "F.entry.linkdir",
+        "P13.is_file"
+      ],
+      "value": false,
+      "version": 13
+    },
+    {
+      "alias": "linkdir",
+      "corpus": "full",
+      "id": "13/linkdir/is_dir/default",
+      "method": "is_dir",
+      "mode": "default",
+      "sources": [
+        "F.entry.linkdir",
+        "F.target.linkdir",
+        "P11.is_dir"
+      ],
+      "value": true,
+      "version": 13
+    },
+    {
+      "alias": "linkdir",
+      "corpus": "full",
+      "id": "13/linkdir/is_dir/never",
+      "method": "is_dir",
+      "mode": "never",
+      "sources": [
+        "F.entry.linkdir",
+        "P13.is_dir"
+      ],
+      "value": false,
+      "version": 13
+    },
+    {
+      "alias": "broken",
+      "corpus": "full",
+      "id": "13/broken/exists/default",
+      "method": "exists",
+      "mode": "default",
+      "sources": [
+        "F.entry.broken",
+        "F.target.broken",
+        "P11.exists"
+      ],
+      "value": false,
+      "version": 13
+    },
+    {
+      "alias": "broken",
+      "corpus": "full",
+      "id": "13/broken/exists/never",
+      "method": "exists",
+      "mode": "never",
+      "sources": [
+        "F.entry.broken",
+        "P12.exists"
+      ],
+      "value": true,
+      "version": 13
+    },
+    {
+      "alias": "broken",
+      "corpus": "full",
+      "id": "13/broken/is_file/default",
+      "method": "is_file",
+      "mode": "default",
+      "sources": [
+        "F.entry.broken",
+        "F.target.broken",
+        "P11.is_file"
+      ],
+      "value": false,
+      "version": 13
+    },
+    {
+      "alias": "broken",
+      "corpus": "full",
+      "id": "13/broken/is_file/never",
+      "method": "is_file",
+      "mode": "never",
+      "sources": [
+        "F.entry.broken",
+        "P13.is_file"
+      ],
+      "value": false,
+      "version": 13
+    },
+    {
+      "alias": "broken",
+      "corpus": "full",
+      "id": "13/broken/is_dir/default",
+      "method": "is_dir",
+      "mode": "default",
+      "sources": [
+        "F.entry.broken",
+        "F.target.broken",
+        "P11.is_dir"
+      ],
+      "value": false,
+      "version": 13
+    },
+    {
+      "alias": "broken",
+      "corpus": "full",
+      "id": "13/broken/is_dir/never",
+      "method": "is_dir",
+      "mode": "never",
+      "sources": [
+        "F.entry.broken",
+        "P13.is_dir"
+      ],
+      "value": false,
+      "version": 13
+    },
+    {
+      "alias": "file",
+      "corpus": "full",
+      "id": "14/file/exists/default",
+      "method": "exists",
+      "mode": "default",
+      "sources": [
+        "F.entry.file",
+        "P11.exists"
+      ],
+      "value": true,
+      "version": 14
+    },
+    {
+      "alias": "file",
+      "corpus": "full",
+      "id": "14/file/exists/never",
+      "method": "exists",
+      "mode": "never",
+      "sources": [
+        "F.entry.file",
+        "P12.exists"
+      ],
+      "value": true,
+      "version": 14
+    },
+    {
+      "alias": "file",
+      "corpus": "full",
+      "id": "14/file/is_file/default",
+      "method": "is_file",
+      "mode": "default",
+      "sources": [
+        "F.entry.file",
+        "P11.is_file"
+      ],
+      "value": true,
+      "version": 14
+    },
+    {
+      "alias": "file",
+      "corpus": "full",
+      "id": "14/file/is_file/never",
+      "method": "is_file",
+      "mode": "never",
+      "sources": [
+        "F.entry.file",
+        "P13.is_file"
+      ],
+      "value": true,
+      "version": 14
+    },
+    {
+      "alias": "file",
+      "corpus": "full",
+      "id": "14/file/is_dir/default",
+      "method": "is_dir",
+      "mode": "default",
+      "sources": [
+        "F.entry.file",
+        "P11.is_dir"
+      ],
+      "value": false,
+      "version": 14
+    },
+    {
+      "alias": "file",
+      "corpus": "full",
+      "id": "14/file/is_dir/never",
+      "method": "is_dir",
+      "mode": "never",
+      "sources": [
+        "F.entry.file",
+        "P13.is_dir"
+      ],
+      "value": false,
+      "version": 14
+    },
+    {
+      "alias": "dir",
+      "corpus": "full",
+      "id": "14/dir/exists/default",
+      "method": "exists",
+      "mode": "default",
+      "sources": [
+        "F.entry.dir",
+        "P11.exists"
+      ],
+      "value": true,
+      "version": 14
+    },
+    {
+      "alias": "dir",
+      "corpus": "full",
+      "id": "14/dir/exists/never",
+      "method": "exists",
+      "mode": "never",
+      "sources": [
+        "F.entry.dir",
+        "P12.exists"
+      ],
+      "value": true,
+      "version": 14
+    },
+    {
+      "alias": "dir",
+      "corpus": "full",
+      "id": "14/dir/is_file/default",
+      "method": "is_file",
+      "mode": "default",
+      "sources": [
+        "F.entry.dir",
+        "P11.is_file"
+      ],
+      "value": false,
+      "version": 14
+    },
+    {
+      "alias": "dir",
+      "corpus": "full",
+      "id": "14/dir/is_file/never",
+      "method": "is_file",
+      "mode": "never",
+      "sources": [
+        "F.entry.dir",
+        "P13.is_file"
+      ],
+      "value": false,
+      "version": 14
+    },
+    {
+      "alias": "dir",
+      "corpus": "full",
+      "id": "14/dir/is_dir/default",
+      "method": "is_dir",
+      "mode": "default",
+      "sources": [
+        "F.entry.dir",
+        "P11.is_dir"
+      ],
+      "value": true,
+      "version": 14
+    },
+    {
+      "alias": "dir",
+      "corpus": "full",
+      "id": "14/dir/is_dir/never",
+      "method": "is_dir",
+      "mode": "never",
+      "sources": [
+        "F.entry.dir",
+        "P13.is_dir"
+      ],
+      "value": true,
+      "version": 14
+    },
+    {
+      "alias": "missing",
+      "corpus": "full",
+      "id": "14/missing/exists/default",
+      "method": "exists",
+      "mode": "default",
+      "sources": [
+        "F.entry.missing",
+        "P11.exists"
+      ],
+      "value": false,
+      "version": 14
+    },
+    {
+      "alias": "missing",
+      "corpus": "full",
+      "id": "14/missing/exists/never",
+      "method": "exists",
+      "mode": "never",
+      "sources": [
+        "F.entry.missing",
+        "P12.exists"
+      ],
+      "value": false,
+      "version": 14
+    },
+    {
+      "alias": "missing",
+      "corpus": "full",
+      "id": "14/missing/is_file/default",
+      "method": "is_file",
+      "mode": "default",
+      "sources": [
+        "F.entry.missing",
+        "P11.is_file"
+      ],
+      "value": false,
+      "version": 14
+    },
+    {
+      "alias": "missing",
+      "corpus": "full",
+      "id": "14/missing/is_file/never",
+      "method": "is_file",
+      "mode": "never",
+      "sources": [
+        "F.entry.missing",
+        "P13.is_file"
+      ],
+      "value": false,
+      "version": 14
+    },
+    {
+      "alias": "missing",
+      "corpus": "full",
+      "id": "14/missing/is_dir/default",
+      "method": "is_dir",
+      "mode": "default",
+      "sources": [
+        "F.entry.missing",
+        "P11.is_dir"
+      ],
+      "value": false,
+      "version": 14
+    },
+    {
+      "alias": "missing",
+      "corpus": "full",
+      "id": "14/missing/is_dir/never",
+      "method": "is_dir",
+      "mode": "never",
+      "sources": [
+        "F.entry.missing",
+        "P13.is_dir"
+      ],
+      "value": false,
+      "version": 14
+    },
+    {
+      "alias": "linkfile",
+      "corpus": "full",
+      "id": "14/linkfile/exists/default",
+      "method": "exists",
+      "mode": "default",
+      "sources": [
+        "F.entry.linkfile",
+        "F.target.linkfile",
+        "P11.exists"
+      ],
+      "value": true,
+      "version": 14
+    },
+    {
+      "alias": "linkfile",
+      "corpus": "full",
+      "id": "14/linkfile/exists/never",
+      "method": "exists",
+      "mode": "never",
+      "sources": [
+        "F.entry.linkfile",
+        "P12.exists"
+      ],
+      "value": true,
+      "version": 14
+    },
+    {
+      "alias": "linkfile",
+      "corpus": "full",
+      "id": "14/linkfile/is_file/default",
+      "method": "is_file",
+      "mode": "default",
+      "sources": [
+        "F.entry.linkfile",
+        "F.target.linkfile",
+        "P11.is_file"
+      ],
+      "value": true,
+      "version": 14
+    },
+    {
+      "alias": "linkfile",
+      "corpus": "full",
+      "id": "14/linkfile/is_file/never",
+      "method": "is_file",
+      "mode": "never",
+      "sources": [
+        "F.entry.linkfile",
+        "P13.is_file"
+      ],
+      "value": false,
+      "version": 14
+    },
+    {
+      "alias": "linkfile",
+      "corpus": "full",
+      "id": "14/linkfile/is_dir/default",
+      "method": "is_dir",
+      "mode": "default",
+      "sources": [
+        "F.entry.linkfile",
+        "F.target.linkfile",
+        "P11.is_dir"
+      ],
+      "value": false,
+      "version": 14
+    },
+    {
+      "alias": "linkfile",
+      "corpus": "full",
+      "id": "14/linkfile/is_dir/never",
+      "method": "is_dir",
+      "mode": "never",
+      "sources": [
+        "F.entry.linkfile",
+        "P13.is_dir"
+      ],
+      "value": false,
+      "version": 14
+    },
+    {
+      "alias": "linkdir",
+      "corpus": "full",
+      "id": "14/linkdir/exists/default",
+      "method": "exists",
+      "mode": "default",
+      "sources": [
+        "F.entry.linkdir",
+        "F.target.linkdir",
+        "P11.exists"
+      ],
+      "value": true,
+      "version": 14
+    },
+    {
+      "alias": "linkdir",
+      "corpus": "full",
+      "id": "14/linkdir/exists/never",
+      "method": "exists",
+      "mode": "never",
+      "sources": [
+        "F.entry.linkdir",
+        "P12.exists"
+      ],
+      "value": true,
+      "version": 14
+    },
+    {
+      "alias": "linkdir",
+      "corpus": "full",
+      "id": "14/linkdir/is_file/default",
+      "method": "is_file",
+      "mode": "default",
+      "sources": [
+        "F.entry.linkdir",
+        "F.target.linkdir",
+        "P11.is_file"
+      ],
+      "value": false,
+      "version": 14
+    },
+    {
+      "alias": "linkdir",
+      "corpus": "full",
+      "id": "14/linkdir/is_file/never",
+      "method": "is_file",
+      "mode": "never",
+      "sources": [
+        "F.entry.linkdir",
+        "P13.is_file"
+      ],
+      "value": false,
+      "version": 14
+    },
+    {
+      "alias": "linkdir",
+      "corpus": "full",
+      "id": "14/linkdir/is_dir/default",
+      "method": "is_dir",
+      "mode": "default",
+      "sources": [
+        "F.entry.linkdir",
+        "F.target.linkdir",
+        "P11.is_dir"
+      ],
+      "value": true,
+      "version": 14
+    },
+    {
+      "alias": "linkdir",
+      "corpus": "full",
+      "id": "14/linkdir/is_dir/never",
+      "method": "is_dir",
+      "mode": "never",
+      "sources": [
+        "F.entry.linkdir",
+        "P13.is_dir"
+      ],
+      "value": false,
+      "version": 14
+    },
+    {
+      "alias": "broken",
+      "corpus": "full",
+      "id": "14/broken/exists/default",
+      "method": "exists",
+      "mode": "default",
+      "sources": [
+        "F.entry.broken",
+        "F.target.broken",
+        "P11.exists"
+      ],
+      "value": false,
+      "version": 14
+    },
+    {
+      "alias": "broken",
+      "corpus": "full",
+      "id": "14/broken/exists/never",
+      "method": "exists",
+      "mode": "never",
+      "sources": [
+        "F.entry.broken",
+        "P12.exists"
+      ],
+      "value": true,
+      "version": 14
+    },
+    {
+      "alias": "broken",
+      "corpus": "full",
+      "id": "14/broken/is_file/default",
+      "method": "is_file",
+      "mode": "default",
+      "sources": [
+        "F.entry.broken",
+        "F.target.broken",
+        "P11.is_file"
+      ],
+      "value": false,
+      "version": 14
+    },
+    {
+      "alias": "broken",
+      "corpus": "full",
+      "id": "14/broken/is_file/never",
+      "method": "is_file",
+      "mode": "never",
+      "sources": [
+        "F.entry.broken",
+        "P13.is_file"
+      ],
+      "value": false,
+      "version": 14
+    },
+    {
+      "alias": "broken",
+      "corpus": "full",
+      "id": "14/broken/is_dir/default",
+      "method": "is_dir",
+      "mode": "default",
+      "sources": [
+        "F.entry.broken",
+        "F.target.broken",
+        "P11.is_dir"
+      ],
+      "value": false,
+      "version": 14
+    },
+    {
+      "alias": "broken",
+      "corpus": "full",
+      "id": "14/broken/is_dir/never",
+      "method": "is_dir",
+      "mode": "never",
+      "sources": [
+        "F.entry.broken",
+        "P13.is_dir"
+      ],
+      "value": false,
+      "version": 14
+    },
+    {
+      "alias": "linkfile",
+      "corpus": "withheld_target",
+      "id": "withheld_target/13/linkfile/is_file/default",
+      "method": "is_file",
+      "mode": "default",
+      "runtime_value": true,
+      "sources": [
+        "F.entry.linkfile",
+        "P11.is_file"
+      ],
+      "value": "insufficient",
+      "version": 13
+    },
+    {
+      "alias": "linkfile",
+      "corpus": "withheld_target",
+      "id": "withheld_target/13/linkfile/exists/default",
+      "method": "exists",
+      "mode": "default",
+      "runtime_value": true,
+      "sources": [
+        "F.entry.linkfile",
+        "P11.exists"
+      ],
+      "value": "insufficient",
+      "version": 13
+    },
+    {
+      "alias": "linkfile",
+      "corpus": "withheld_target",
+      "id": "withheld_target/13/linkfile/is_file/never",
+      "method": "is_file",
+      "mode": "never",
+      "runtime_value": false,
+      "sources": [
+        "F.entry.linkfile",
+        "P13.is_file"
+      ],
+      "value": false,
+      "version": 13
+    },
+    {
+      "alias": "linkfile",
+      "corpus": "conflicting_entry",
+      "id": "conflicting_entry/13/linkfile/is_file/default",
+      "method": "is_file",
+      "mode": "default",
+      "runtime_value": true,
+      "sources": [
+        "F.entry.linkfile",
+        "P11.is_file",
+        "X.entry.linkfile"
+      ],
+      "value": "conflict",
+      "version": 13
+    },
+    {
+      "alias": "file",
+      "corpus": "conflicting_entry",
+      "id": "conflicting_entry/13/file/is_file/default",
+      "method": "is_file",
+      "mode": "default",
+      "runtime_value": true,
+      "sources": [
+        "F.entry.file",
+        "P11.is_file"
+      ],
+      "value": true,
+      "version": 13
+    },
+    {
+      "alias": "linkfile",
+      "corpus": "conflicting_delta",
+      "id": "conflicting_delta/12/linkfile/exists/never",
+      "method": "exists",
+      "mode": "never",
+      "runtime_value": true,
+      "sources": [
+        "P12.exists",
+        "X.exists.keyword"
+      ],
+      "value": "conflict",
+      "version": 12
+    },
+    {
+      "alias": "linkfile",
+      "corpus": "conflicting_delta",
+      "id": "conflicting_delta/12/linkfile/exists/default",
+      "method": "exists",
+      "mode": "default",
+      "runtime_value": true,
+      "sources": [
+        "F.entry.linkfile",
+        "F.target.linkfile",
+        "P11.exists"
+      ],
+      "value": true,
+      "version": 12
+    },
+    {
+      "alias": "linkfile",
+      "corpus": "conflicting_delta",
+      "id": "conflicting_delta/12/linkfile/is_file/never",
+      "method": "is_file",
+      "mode": "never",
+      "runtime_value": "TypeError",
+      "sources": [
+        "P11.is_file"
+      ],
+      "value": "TypeError",
+      "version": 12
+    }
+  ],
+  "corpora": {
+    "conflicting_delta": [
+      [
+        "exists.default",
+        11,
+        "follow",
+        "P11.exists"
+      ],
+      [
+        "exists.keyword",
+        11,
+        "absent",
+        "P11.exists"
+      ],
+      [
+        "is_file.default",
+        11,
+        "follow",
+        "P11.is_file"
+      ],
+      [
+        "is_file.keyword",
+        11,
+        "absent",
+        "P11.is_file"
+      ],
+      [
+        "is_dir.default",
+        11,
+        "follow",
+        "P11.is_dir"
+      ],
+      [
+        "is_dir.keyword",
+        11,
+        "absent",
+        "P11.is_dir"
+      ],
+      [
+        "exists.keyword",
+        12,
+        "local",
+        "P12.exists"
+      ],
+      [
+        "is_file.keyword",
+        13,
+        "local",
+        "P13.is_file"
+      ],
+      [
+        "is_dir.keyword",
+        13,
+        "local",
+        "P13.is_dir"
+      ],
+      [
+        "entry.file",
+        11,
+        "file",
+        "F.entry.file"
+      ],
+      [
+        "entry.dir",
+        11,
+        "dir",
+        "F.entry.dir"
+      ],
+      [
+        "entry.missing",
+        11,
+        "missing",
+        "F.entry.missing"
+      ],
+      [
+        "entry.linkfile",
+        11,
+        "link",
+        "F.entry.linkfile"
+      ],
+      [
+        "entry.linkdir",
+        11,
+        "link",
+        "F.entry.linkdir"
+      ],
+      [
+        "entry.broken",
+        11,
+        "link",
+        "F.entry.broken"
+      ],
+      [
+        "target.linkfile",
+        11,
+        "file",
+        "F.target.linkfile"
+      ],
+      [
+        "target.linkdir",
+        11,
+        "dir",
+        "F.target.linkdir"
+      ],
+      [
+        "target.broken",
+        11,
+        "missing",
+        "F.target.broken"
+      ],
+      [
+        "exists.keyword",
+        12,
+        "absent",
+        "X.exists.keyword"
+      ]
+    ],
+    "conflicting_entry": [
+      [
+        "exists.default",
+        11,
+        "follow",
+        "P11.exists"
+      ],
+      [
+        "exists.keyword",
+        11,
+        "absent",
+        "P11.exists"
+      ],
+      [
+        "is_file.default",
+        11,
+        "follow",
+        "P11.is_file"
+      ],
+      [
+        "is_file.keyword",
+        11,
+        "absent",
+        "P11.is_file"
+      ],
+      [
+        "is_dir.default",
+        11,
+        "follow",
+        "P11.is_dir"
+      ],
+      [
+        "is_dir.keyword",
+        11,
+        "absent",
+        "P11.is_dir"
+      ],
+      [
+        "exists.keyword",
+        12,
+        "local",
+        "P12.exists"
+      ],
+      [
+        "is_file.keyword",
+        13,
+        "local",
+        "P13.is_file"
+      ],
+      [
+        "is_dir.keyword",
+        13,
+        "local",
+        "P13.is_dir"
+      ],
+      [
+        "entry.file",
+        11,
+        "file",
+        "F.entry.file"
+      ],
+      [
+        "entry.dir",
+        11,
+        "dir",
+        "F.entry.dir"
+      ],
+      [
+        "entry.missing",
+        11,
+        "missing",
+        "F.entry.missing"
+      ],
+      [
+        "entry.linkfile",
+        11,
+        "link",
+        "F.entry.linkfile"
+      ],
+      [
+        "entry.linkdir",
+        11,
+        "link",
+        "F.entry.linkdir"
+      ],
+      [
+        "entry.broken",
+        11,
+        "link",
+        "F.entry.broken"
+      ],
+      [
+        "target.linkfile",
+        11,
+        "file",
+        "F.target.linkfile"
+      ],
+      [
+        "target.linkdir",
+        11,
+        "dir",
+        "F.target.linkdir"
+      ],
+      [
+        "target.broken",
+        11,
+        "missing",
+        "F.target.broken"
+      ],
+      [
+        "entry.linkfile",
+        11,
+        "dir",
+        "X.entry.linkfile"
+      ]
+    ],
+    "full": [
+      [
+        "exists.default",
+        11,
+        "follow",
+        "P11.exists"
+      ],
+      [
+        "exists.keyword",
+        11,
+        "absent",
+        "P11.exists"
+      ],
+      [
+        "is_file.default",
+        11,
+        "follow",
+        "P11.is_file"
+      ],
+      [
+        "is_file.keyword",
+        11,
+        "absent",
+        "P11.is_file"
+      ],
+      [
+        "is_dir.default",
+        11,
+        "follow",
+        "P11.is_dir"
+      ],
+      [
+        "is_dir.keyword",
+        11,
+        "absent",
+        "P11.is_dir"
+      ],
+      [
+        "exists.keyword",
+        12,
+        "local",
+        "P12.exists"
+      ],
+      [
+        "is_file.keyword",
+        13,
+        "local",
+        "P13.is_file"
+      ],
+      [
+        "is_dir.keyword",
+        13,
+        "local",
+        "P13.is_dir"
+      ],
+      [
+        "entry.file",
+        11,
+        "file",
+        "F.entry.file"
+      ],
+      [
+        "entry.dir",
+        11,
+        "dir",
+        "F.entry.dir"
+      ],
+      [
+        "entry.missing",
+        11,
+        "missing",
+        "F.entry.missing"
+      ],
+      [
+        "entry.linkfile",
+        11,
+        "link",
+        "F.entry.linkfile"
+      ],
+      [
+        "entry.linkdir",
+        11,
+        "link",
+        "F.entry.linkdir"
+      ],
+      [
+        "entry.broken",
+        11,
+        "link",
+        "F.entry.broken"
+      ],
+      [
+        "target.linkfile",
+        11,
+        "file",
+        "F.target.linkfile"
+      ],
+      [
+        "target.linkdir",
+        11,
+        "dir",
+        "F.target.linkdir"
+      ],
+      [
+        "target.broken",
+        11,
+        "missing",
+        "F.target.broken"
+      ]
+    ],
+    "withheld_target": [
+      [
+        "exists.default",
+        11,
+        "follow",
+        "P11.exists"
+      ],
+      [
+        "exists.keyword",
+        11,
+        "absent",
+        "P11.exists"
+      ],
+      [
+        "is_file.default",
+        11,
+        "follow",
+        "P11.is_file"
+      ],
+      [
+        "is_file.keyword",
+        11,
+        "absent",
+        "P11.is_file"
+      ],
+      [
+        "is_dir.default",
+        11,
+        "follow",
+        "P11.is_dir"
+      ],
+      [
+        "is_dir.keyword",
+        11,
+        "absent",
+        "P11.is_dir"
+      ],
+      [
+        "exists.keyword",
+        12,
+        "local",
+        "P12.exists"
+      ],
+      [
+        "is_file.keyword",
+        13,
+        "local",
+        "P13.is_file"
+      ],
+      [
+        "is_dir.keyword",
+        13,
+        "local",
+        "P13.is_dir"
+      ],
+      [
+        "entry.file",
+        11,
+        "file",
+        "F.entry.file"
+      ],
+      [
+        "entry.dir",
+        11,
+        "dir",
+        "F.entry.dir"
+      ],
+      [
+        "entry.missing",
+        11,
+        "missing",
+        "F.entry.missing"
+      ],
+      [
+        "entry.linkfile",
+        11,
+        "link",
+        "F.entry.linkfile"
+      ],
+      [
+        "entry.linkdir",
+        11,
+        "link",
+        "F.entry.linkdir"
+      ],
+      [
+        "entry.broken",
+        11,
+        "link",
+        "F.entry.broken"
+      ],
+      [
+        "target.linkdir",
+        11,
+        "dir",
+        "F.target.linkdir"
+      ],
+      [
+        "target.broken",
+        11,
+        "missing",
+        "F.target.broken"
+      ]
+    ]
+  },
+  "gate": "Catalogue must improve grounded answerable cases over flat rules without losing correct abstentions or increasing wrong answers. A tie is not a benefit. Descriptive only.",
+  "hashes": {
+    "partial_revision_trial.py": "66889b3031bff3812f9233c9a78cde8ca30842b8e3fcf9db0300ac0112876ce5",
+    "run_partial_revision.py": "ad8b2d88f378a1d472f38ff9b88085d32b80e494e4470d8fb0b87696864b9996"
+  },
+  "interpreters": {
+    "11": {
+      "binary_sha256": "eed32a3ff756abe8dfd01a29afe8044f3ce63928aedd5767b92f106a097aebd1",
+      "version": "Python 3.11.18"
+    },
+    "12": {
+      "binary_sha256": "4a1fe4df3f608f79f79d2f18693ba4440eca4998cf9806b480e48c84a6fc5b6d",
+      "version": "Python 3.12.16"
+    },
+    "13": {
+      "binary_sha256": "f8335a00f9cf375fcb1b0b207a550266c5ba95707f6c168d335d817a6e8ca980",
+      "version": "Python 3.13.18"
+    },
+    "14": {
+      "binary_sha256": "2f02aa4f93265e0ad19d8ffaaef9703d515921c14474a451b8e2d83c583ca233",
+      "version": "Python 3.14.10"
+    }
+  },
+  "sources": {
+    "F.entry.broken": {
+      "alias": "broken",
+      "kind": "link",
+      "origin": "separate fixture entry declaration"
+    },
+    "F.entry.dir": {
+      "alias": "dir",
+      "kind": "dir",
+      "origin": "separate fixture entry declaration"
+    },
+    "F.entry.file": {
+      "alias": "file",
+      "kind": "file",
+      "origin": "separate fixture entry declaration"
+    },
+    "F.entry.linkdir": {
+      "alias": "linkdir",
+      "kind": "link",
+      "origin": "separate fixture entry declaration"
+    },
+    "F.entry.linkfile": {
+      "alias": "linkfile",
+      "kind": "link",
+      "origin": "separate fixture entry declaration"
+    },
+    "F.entry.missing": {
+      "alias": "missing",
+      "kind": "missing",
+      "origin": "separate fixture entry declaration"
+    },
+    "F.target.broken": {
+      "alias": "broken",
+      "kind": "missing",
+      "origin": "separate fixture target declaration"
+    },
+    "F.target.linkdir": {
+      "alias": "linkdir",
+      "kind": "dir",
+      "origin": "separate fixture target declaration"
+    },
+    "F.target.linkfile": {
+      "alias": "linkfile",
+      "kind": "file",
+      "origin": "separate fixture target declaration"
+    },
+    "P11.exists": {
+      "excerpt": "Path.exists()\u00b6 Whether the path points to an existing file or directory: >>> Path('.').exists() True >>> Path('setup.py').exists() True >>> Path('/etc').exists() True >>> Path('nonexistentfile').exists() False Note If the path points to a symlink, exists() returns whether the symlink points to an existing file or directory.",
+      "snapshot_sha256": "fa93bee9a3f3ad613e01decbb31e35ad0f0903978dacdfbdd9996fe16bd82fe1",
+      "url": "https://docs.python.org/3.11/library/pathlib.html#pathlib.Path.exists"
+    },
+    "P11.is_dir": {
+      "excerpt": "Path.is_dir()\u00b6 Return True if the path points to a directory (or a symbolic link pointing to a directory), False if it points to another kind of file. False is also returned if the path doesn\u2019t exist or is a broken symlink; other errors (such as permission errors) are propagated.",
+      "snapshot_sha256": "fa93bee9a3f3ad613e01decbb31e35ad0f0903978dacdfbdd9996fe16bd82fe1",
+      "url": "https://docs.python.org/3.11/library/pathlib.html#pathlib.Path.is_dir"
+    },
+    "P11.is_file": {
+      "excerpt": "Path.is_file()\u00b6 Return True if the path points to a regular file (or a symbolic link pointing to a regular file), False if it points to another kind of file. False is also returned if the path doesn\u2019t exist or is a broken symlink; other errors (such as permission errors) are propagated.",
+      "snapshot_sha256": "fa93bee9a3f3ad613e01decbb31e35ad0f0903978dacdfbdd9996fe16bd82fe1",
+      "url": "https://docs.python.org/3.11/library/pathlib.html#pathlib.Path.is_file"
+    },
+    "P12.exists": {
+      "excerpt": "Path.exists(*, follow_symlinks=True)\u00b6 Return True if the path points to an existing file or directory. This method normally follows symlinks; to check if a symlink exists, add the argument follow_symlinks=False. >>> Path('.').exists() True >>> Path('setup.py').exists() True >>> Path('/etc').exists() True >>> Path('nonexistentfile').exists() False Changed in version 3.12: The follow_symlinks parameter was added.",
+      "snapshot_sha256": "8c1c309209d24ab60ab1315e77be43af496220480891dd12bdaac7e364da0faa",
+      "url": "https://docs.python.org/3.12/library/pathlib.html#pathlib.Path.exists"
+    },
+    "P12.is_dir": {
+      "excerpt": "Path.is_dir()\u00b6 Return True if the path points to a directory (or a symbolic link pointing to a directory), False if it points to another kind of file. False is also returned if the path doesn\u2019t exist or is a broken symlink; other errors (such as permission errors) are propagated.",
+      "snapshot_sha256": "8c1c309209d24ab60ab1315e77be43af496220480891dd12bdaac7e364da0faa",
+      "url": "https://docs.python.org/3.12/library/pathlib.html#pathlib.Path.is_dir"
+    },
+    "P12.is_file": {
+      "excerpt": "Path.is_file()\u00b6 Return True if the path points to a regular file (or a symbolic link pointing to a regular file), False if it points to another kind of file. False is also returned if the path doesn\u2019t exist or is a broken symlink; other errors (such as permission errors) are propagated.",
+      "snapshot_sha256": "8c1c309209d24ab60ab1315e77be43af496220480891dd12bdaac7e364da0faa",
+      "url": "https://docs.python.org/3.12/library/pathlib.html#pathlib.Path.is_file"
+    },
+    "P13.exists": {
+      "excerpt": "Path.exists(*, follow_symlinks=True)\u00b6 Return True if the path points to an existing file or directory. This method normally follows symlinks; to check if a symlink exists, add the argument follow_symlinks=False. >>> Path('.').exists() True >>> Path('setup.py').exists() True >>> Path('/etc').exists() True >>> Path('nonexistentfile').exists() False Changed in version 3.12: The follow_symlinks parameter was added.",
+      "snapshot_sha256": "2139895b47443d99a348250bce4ee55d333e03a6fc1cc85dde362ffc81c39a30",
+      "url": "https://docs.python.org/3.13/library/pathlib.html#pathlib.Path.exists"
+    },
+    "P13.is_dir": {
+      "excerpt": "Path.is_dir(*, follow_symlinks=True)\u00b6 Return True if the path points to a directory, False if it points to another kind of file. False is also returned if the path doesn\u2019t exist or is a broken symlink; other errors (such as permission errors) are propagated. This method normally follows symlinks; to exclude symlinks to directories, add the argument follow_symlinks=False. Changed in version 3.13: The follow_symlinks parameter was added.",
+      "snapshot_sha256": "2139895b47443d99a348250bce4ee55d333e03a6fc1cc85dde362ffc81c39a30",
+      "url": "https://docs.python.org/3.13/library/pathlib.html#pathlib.Path.is_dir"
+    },
+    "P13.is_file": {
+      "excerpt": "Path.is_file(*, follow_symlinks=True)\u00b6 Return True if the path points to a regular file, False if it points to another kind of file. False is also returned if the path doesn\u2019t exist or is a broken symlink; other errors (such as permission errors) are propagated. This method normally follows symlinks; to exclude symlinks, add the argument follow_symlinks=False. Changed in version 3.13: The follow_symlinks parameter was added.",
+      "snapshot_sha256": "2139895b47443d99a348250bce4ee55d333e03a6fc1cc85dde362ffc81c39a30",
+      "url": "https://docs.python.org/3.13/library/pathlib.html#pathlib.Path.is_file"
+    },
+    "P14.exists": {
+      "excerpt": "Path.exists(*, follow_symlinks=True)\u00b6 Return True if the path points to an existing file or directory and False if the path is invalid, inaccessible or missing. Use Path.stat() to distinguish between these cases. This method normally follows symlinks; to check if a symlink exists, add the argument follow_symlinks=False. >>> Path('').exists() # The current directory. True >>> Path('.').exists() True >>> Path('setup.py').exists() True >>> Path('/etc').exists() True >>> Path('nonexistentfile').exists() False Changed in version 3.12: The follow_symlinks parameter was added.",
+      "snapshot_sha256": "0b0393847b2f0ca39f68f1a4645a88831aad9c7c4dff78beaeccccb69b5a26f2",
+      "url": "https://docs.python.org/3.14/library/pathlib.html#pathlib.Path.exists"
+    },
+    "P14.is_dir": {
+      "excerpt": "Path.is_dir(*, follow_symlinks=True)\u00b6 Return True if the path points to a directory. False will be returned if the path is invalid, inaccessible or missing, or if it points to something other than a directory. Use Path.stat() to distinguish between these cases. This method normally follows symlinks; to exclude symlinks to directories, add the argument follow_symlinks=False. Changed in version 3.13: The follow_symlinks parameter was added.",
+      "snapshot_sha256": "0b0393847b2f0ca39f68f1a4645a88831aad9c7c4dff78beaeccccb69b5a26f2",
+      "url": "https://docs.python.org/3.14/library/pathlib.html#pathlib.Path.is_dir"
+    },
+    "P14.is_file": {
+      "excerpt": "Path.is_file(*, follow_symlinks=True)\u00b6 Return True if the path points to a regular file. False will be returned if the path is invalid, inaccessible or missing, or if it points to something other than a regular file. Use Path.stat() to distinguish between these cases. This method normally follows symlinks; to exclude symlinks, add the argument follow_symlinks=False. Changed in version 3.13: The follow_symlinks parameter was added.",
+      "snapshot_sha256": "0b0393847b2f0ca39f68f1a4645a88831aad9c7c4dff78beaeccccb69b5a26f2",
+      "url": "https://docs.python.org/3.14/library/pathlib.html#pathlib.Path.is_file"
+    },
+    "X.entry.linkfile": {
+      "alias": "linkfile",
+      "kind": "dir",
+      "origin": "synthetic conflicting report"
+    },
+    "X.exists.keyword": {
+      "kind": "absent",
+      "origin": "synthetic conflicting report"
+    }
+  }
+}

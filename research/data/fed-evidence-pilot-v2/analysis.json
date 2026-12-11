@@ -1,0 +1,43 @@
+{
+  "qwen3.5:2b": {
+    "documents": {
+      "invalid": 16
+    },
+    "rules_plus_model": {
+      "invalid": 6,
+      "grounded": 8,
+      "unsupported": 2
+    },
+    "catalog_guarded": {
+      "grounded": 14,
+      "guard_corrections": 8,
+      "abstained": 2
+    },
+    "standalone_rules": {
+      "grounded": 14,
+      "abstained": 2
+    }
+  },
+  "twil-8b-balanced:latest": {
+    "documents": {
+      "invalid": 7,
+      "grounded": 4,
+      "unsupported": 5
+    },
+    "rules_plus_model": {
+      "grounded": 9,
+      "unsupported": 5,
+      "invalid": 1,
+      "abstained": 1
+    },
+    "catalog_guarded": {
+      "grounded": 14,
+      "guard_corrections": 6,
+      "abstained": 2
+    },
+    "standalone_rules": {
+      "grounded": 14,
+      "abstained": 2
+    }
+  }
+}

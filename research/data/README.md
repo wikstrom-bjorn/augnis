@@ -1,6 +1,6 @@
-# Published synthetic experiment data
+# Published experiment data
 
-This directory contains immutable copies of completed runs. It is **released evaluation data**, no longer a blind reserve. Do not tune against it and then report the same cases as held out. The original cases, prompts and model responses concern synthetic tasks only. Private working archives, SQLite databases and any future sealed cases are not included.
+This directory contains immutable copies of completed runs. It is **released evaluation data**, no longer a blind reserve. Do not tune against it and then report the same cases as held out. Private working archives, SQLite databases and any future sealed cases are not included.
 
 | Run | Records | Scoring and interpretation |
 |---|---:|---|
@@ -9,6 +9,13 @@ This directory contains immutable copies of completed runs. It is **released eva
 | [Symbolic execution](transfer-execution-v1/) | 12 | [Report](../TRANSFER-EXECUTION-RESULT.md) |
 | [Hidden graph mapping](transfer-mapping-v1/) | 36 | [Report](../TRANSFER-MAPPING-RESULT.md) |
 | [Evidence-gated revision](evidence-revision-v1/) | 10 | [Report](../REVISION-TEST-RESULT.md) |
+| [Evidence composition](evidence-composition-v1/) | 24 | [Report](../COMPOSITION-RESULT.md) |
+| [Programmatic handoff](programmatic-handoff-v1/) | 48 | [Report](../HANDOFF-RESULT.md) |
+| [PrOntoQA-OOD certificates](prontoqa-ood-pilot-v1/) | 48 | [Report](../PRONTOQA-RESULT.md) — external benchmark; tied a standalone rule engine |
+| [Federal Reserve temporal grounding](fed-evidence-pilot-v2/) | 128 | [Report](../FED-EVIDENCE-RESULT.md) — real sources; tied a standalone date rule |
+| [pathlib partial revision](pathlib-partial-v1/) | 304 | [Report](../PARTIAL-REVISION-RESULT.md) — pre-registered; exact tie, no language model |
+
+The last three runs use real external sources rather than synthetic tasks. The PrOntoQA archive carries a `source-manifest.json` and model certificates instead of upstream question text, which stays with its original project.
 
 `attempts.jsonl` contains the exact prompts and raw responses where a language model was called, plus the forecasts and scoring references. A record is not always a model call: some runs log separate deterministic arms or put several arms in one record. `lock.json` is the frozen input bundle in runs that had a lock; the development smoke run has a `manifest.json` instead. The run summaries are included and different studies do not necessarily use comparable metrics.
 
@@ -27,6 +34,10 @@ python -m benchmarks.transfer_mapping freeze --dir research/runs/mapping-repeat
 python -m benchmarks.transfer_mapping run --dir research/runs/mapping-repeat
 python -m benchmarks.evidence_revision freeze --dir research/runs/revision-repeat
 python -m benchmarks.evidence_revision run --dir research/runs/revision-repeat
+python -m benchmarks.fed_evidence_trial score --dir research/data/fed-evidence-pilot-v2
+python -m benchmarks.run_partial_revision score --dir research/data/pathlib-partial-v1
 ```
+
+The two `score` commands above recompute published summaries from stored artifacts without any inference. Re-running the Federal Reserve pilot end to end additionally needs its archived source documents, whose URLs and hashes are in that run's `lock.json`.
 
 A reproduction against published cases checks the pipeline; it is not new independent evidence. Runtime/model changes can affect language-model output. The original model identity and settings are in each archive.

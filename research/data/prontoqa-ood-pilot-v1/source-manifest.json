@@ -1,0 +1,226 @@
+{
+  "archive_sha256": "0becba04e1e1eb80593709c6a3db2a46badd5587a29587ffaeb68ed5068c9de9",
+  "source_commit": "0a6412b6fddf46324a1cb96e066dd7b3d89b87d6",
+  "local_lock_sha256": "8d13e902c58c490946b46e769bc34f53fdb6f446e14f4837577cca9a49b23586",
+  "models": {
+    "qwen3.5:2b": {
+      "digest": "0689d44085e06d165161a8a9a1731344278cfb5aade63a3c3dbdb48ab54b130a",
+      "ollama_version": "0.40.21",
+      "request": {
+        "format": {
+          "additionalProperties": false,
+          "properties": {
+            "premise_ids": {
+              "items": {
+                "minimum": 1,
+                "type": "integer"
+              },
+              "maxItems": 6,
+              "minItems": 1,
+              "type": "array"
+            }
+          },
+          "required": [
+            "premise_ids"
+          ],
+          "type": "object"
+        },
+        "model": "qwen3.5:2b",
+        "options": {
+          "num_predict": 128,
+          "seed": 17,
+          "temperature": 0
+        },
+        "stream": false,
+        "think": false
+      }
+    },
+    "twil-8b-balanced:latest": {
+      "digest": "f3059e86a9a5b17bae1f63bcb2ad3e19be022b0a13a137827604c699b2b61c97",
+      "ollama_version": "0.40.21",
+      "request": {
+        "format": {
+          "additionalProperties": false,
+          "properties": {
+            "premise_ids": {
+              "items": {
+                "minimum": 1,
+                "type": "integer"
+              },
+              "maxItems": 6,
+              "minItems": 1,
+              "type": "array"
+            }
+          },
+          "required": [
+            "premise_ids"
+          ],
+          "type": "object"
+        },
+        "model": "twil-8b-balanced:latest",
+        "options": {
+          "num_predict": 128,
+          "seed": 17,
+          "temperature": 0
+        },
+        "stream": false,
+        "think": false
+      }
+    }
+  },
+  "source_code_hashes": {
+    "augnis/graph.py": "1683d1aaf0771d3a4623b6071efff2735f9fd493ba855369d058fe22a9fa00ee",
+    "benchmarks/evidence_composition.py": "1088e0e2a53cab000c9b6c7b2d53c63f26675f48efdbc75b3121d62a31abd725",
+    "benchmarks/evidence_revision.py": "ec58ac0b9c4ddca6c52aae726432400c62ad3d50f0eddb5b0b4268070b24717b",
+    "benchmarks/forecast_contract.py": "600f78ba6fda04acef26513ad9aa909a694787d734a48d47ca7b6619aa6082b8",
+    "benchmarks/prontoqa_trial.py": "c0ab555b5eaba2d8dce44077a02b688c240c502c767b98dc3eb905cde5ebd9c2",
+    "benchmarks/transfer_smoke.py": "21615b903d2b23b8a1f4a1dc87362fc04f502723186f2400c4dd3d7123ed4a9a",
+    "research/PRONTOQA-PLAN.md": "0c13aca09605c7af1325b14bdf52924d8377ecf64f80e302f08eae1a0a875532"
+  },
+  "cases": [
+    {
+      "id": "3hop/example100",
+      "upstream_file": "1hop_ProofsOnly_3testhops_random_noadj.json",
+      "upstream_id": "example100",
+      "hops": 3
+    },
+    {
+      "id": "3hop/example73",
+      "upstream_file": "1hop_ProofsOnly_3testhops_random_noadj.json",
+      "upstream_id": "example73",
+      "hops": 3
+    },
+    {
+      "id": "3hop/example25",
+      "upstream_file": "1hop_ProofsOnly_3testhops_random_noadj.json",
+      "upstream_id": "example25",
+      "hops": 3
+    },
+    {
+      "id": "3hop/example75",
+      "upstream_file": "1hop_ProofsOnly_3testhops_random_noadj.json",
+      "upstream_id": "example75",
+      "hops": 3
+    },
+    {
+      "id": "3hop/example58",
+      "upstream_file": "1hop_ProofsOnly_3testhops_random_noadj.json",
+      "upstream_id": "example58",
+      "hops": 3
+    },
+    {
+      "id": "3hop/example32",
+      "upstream_file": "1hop_ProofsOnly_3testhops_random_noadj.json",
+      "upstream_id": "example32",
+      "hops": 3
+    },
+    {
+      "id": "3hop/example14",
+      "upstream_file": "1hop_ProofsOnly_3testhops_random_noadj.json",
+      "upstream_id": "example14",
+      "hops": 3
+    },
+    {
+      "id": "3hop/example54",
+      "upstream_file": "1hop_ProofsOnly_3testhops_random_noadj.json",
+      "upstream_id": "example54",
+      "hops": 3
+    },
+    {
+      "id": "3hop/example33",
+      "upstream_file": "1hop_ProofsOnly_3testhops_random_noadj.json",
+      "upstream_id": "example33",
+      "hops": 3
+    },
+    {
+      "id": "3hop/example29",
+      "upstream_file": "1hop_ProofsOnly_3testhops_random_noadj.json",
+      "upstream_id": "example29",
+      "hops": 3
+    },
+    {
+      "id": "3hop/example96",
+      "upstream_file": "1hop_ProofsOnly_3testhops_random_noadj.json",
+      "upstream_id": "example96",
+      "hops": 3
+    },
+    {
+      "id": "3hop/example53",
+      "upstream_file": "1hop_ProofsOnly_3testhops_random_noadj.json",
+      "upstream_id": "example53",
+      "hops": 3
+    },
+    {
+      "id": "5hop/example97",
+      "upstream_file": "1hop_ProofsOnly_5testhops_random_noadj.json",
+      "upstream_id": "example97",
+      "hops": 5
+    },
+    {
+      "id": "5hop/example48",
+      "upstream_file": "1hop_ProofsOnly_5testhops_random_noadj.json",
+      "upstream_id": "example48",
+      "hops": 5
+    },
+    {
+      "id": "5hop/example77",
+      "upstream_file": "1hop_ProofsOnly_5testhops_random_noadj.json",
+      "upstream_id": "example77",
+      "hops": 5
+    },
+    {
+      "id": "5hop/example64",
+      "upstream_file": "1hop_ProofsOnly_5testhops_random_noadj.json",
+      "upstream_id": "example64",
+      "hops": 5
+    },
+    {
+      "id": "5hop/example25",
+      "upstream_file": "1hop_ProofsOnly_5testhops_random_noadj.json",
+      "upstream_id": "example25",
+      "hops": 5
+    },
+    {
+      "id": "5hop/example76",
+      "upstream_file": "1hop_ProofsOnly_5testhops_random_noadj.json",
+      "upstream_id": "example76",
+      "hops": 5
+    },
+    {
+      "id": "5hop/example43",
+      "upstream_file": "1hop_ProofsOnly_5testhops_random_noadj.json",
+      "upstream_id": "example43",
+      "hops": 5
+    },
+    {
+      "id": "5hop/example47",
+      "upstream_file": "1hop_ProofsOnly_5testhops_random_noadj.json",
+      "upstream_id": "example47",
+      "hops": 5
+    },
+    {
+      "id": "5hop/example32",
+      "upstream_file": "1hop_ProofsOnly_5testhops_random_noadj.json",
+      "upstream_id": "example32",
+      "hops": 5
+    },
+    {
+      "id": "5hop/example90",
+      "upstream_file": "1hop_ProofsOnly_5testhops_random_noadj.json",
+      "upstream_id": "example90",
+      "hops": 5
+    },
+    {
+      "id": "5hop/example46",
+      "upstream_file": "1hop_ProofsOnly_5testhops_random_noadj.json",
+      "upstream_id": "example46",
+      "hops": 5
+    },
+    {
+      "id": "5hop/example37",
+      "upstream_file": "1hop_ProofsOnly_5testhops_random_noadj.json",
+      "upstream_id": "example37",
+      "hops": 5
+    }
+  ]
+}
