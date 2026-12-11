@@ -14,6 +14,7 @@ This directory contains immutable copies of completed runs. It is **released eva
 | [PrOntoQA-OOD certificates](prontoqa-ood-pilot-v1/) | 48 | [Report](../PRONTOQA-RESULT.md) — external benchmark; tied a standalone rule engine |
 | [Federal Reserve temporal grounding](fed-evidence-pilot-v2/) | 128 | [Report](../FED-EVIDENCE-RESULT.md) — real sources; tied a standalone date rule |
 | [pathlib partial revision](pathlib-partial-v1/) | 304 | [Report](../PARTIAL-REVISION-RESULT.md) — pre-registered; exact tie, no language model |
+| [Single-delta propagation](propagation-v1/) | 60 | [Report](../PROPAGATION-RESULT.md) — double lock; structure led on F1, declared gate not met |
 
 The last three runs use real external sources rather than synthetic tasks. The PrOntoQA archive carries a `source-manifest.json` and model certificates instead of upstream question text, which stays with its original project.
 

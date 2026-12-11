@@ -1,0 +1,217 @@
+{
+  "engines": {
+    "all": {
+      "by_cohort": {
+        "case_sensitive": {
+          "f1": 0.0053,
+          "false_negative": 0,
+          "false_positive": 2247,
+          "precision": 0.0027,
+          "recall": 1.0,
+          "true_positive": 6
+        },
+        "follow_symlinks": {
+          "f1": 0.0132,
+          "false_negative": 0,
+          "false_positive": 4476,
+          "precision": 0.0067,
+          "recall": 1.0,
+          "true_positive": 30
+        },
+        "other": {
+          "f1": 0.0027,
+          "false_negative": 0,
+          "false_positive": 1500,
+          "precision": 0.0013,
+          "recall": 1.0,
+          "true_positive": 2
+        },
+        "recurse_symlinks": {
+          "f1": 0.0027,
+          "false_negative": 0,
+          "false_positive": 1500,
+          "precision": 0.0013,
+          "recall": 1.0,
+          "true_positive": 2
+        },
+        "show_group": {
+          "f1": 0.0027,
+          "false_negative": 0,
+          "false_positive": 1500,
+          "precision": 0.0013,
+          "recall": 1.0,
+          "true_positive": 2
+        }
+      },
+      "micro": {
+        "f1": 0.0074,
+        "false_negative": 0,
+        "false_positive": 11223,
+        "precision": 0.0037,
+        "recall": 1.0,
+        "true_positive": 42
+      }
+    },
+    "graph": {
+      "by_cohort": {
+        "case_sensitive": {
+          "f1": 0.5,
+          "false_negative": 4,
+          "false_positive": 0,
+          "precision": 1.0,
+          "recall": 0.3333,
+          "true_positive": 2
+        },
+        "follow_symlinks": {
+          "f1": 0.3478,
+          "false_negative": 10,
+          "false_positive": 65,
+          "precision": 0.2353,
+          "recall": 0.6667,
+          "true_positive": 20
+        },
+        "other": {
+          "f1": 0.2857,
+          "false_negative": 0,
+          "false_positive": 10,
+          "precision": 0.1667,
+          "recall": 1.0,
+          "true_positive": 2
+        },
+        "recurse_symlinks": {
+          "f1": 1.0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "true_positive": 2
+        },
+        "show_group": {
+          "f1": 0.0,
+          "false_negative": 2,
+          "false_positive": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "true_positive": 0
+        }
+      },
+      "micro": {
+        "f1": 0.3636,
+        "false_negative": 16,
+        "false_positive": 75,
+        "precision": 0.2574,
+        "recall": 0.619,
+        "true_positive": 26
+      }
+    },
+    "keyword": {
+      "by_cohort": {
+        "case_sensitive": {
+          "f1": 0.3636,
+          "false_negative": 4,
+          "false_positive": 3,
+          "precision": 0.4,
+          "recall": 0.3333,
+          "true_positive": 2
+        },
+        "follow_symlinks": {
+          "f1": 0.2,
+          "false_negative": 22,
+          "false_positive": 42,
+          "precision": 0.16,
+          "recall": 0.2667,
+          "true_positive": 8
+        },
+        "other": {
+          "f1": 0.4444,
+          "false_negative": 0,
+          "false_positive": 5,
+          "precision": 0.2857,
+          "recall": 1.0,
+          "true_positive": 2
+        },
+        "recurse_symlinks": {
+          "f1": 0.8,
+          "false_negative": 0,
+          "false_positive": 1,
+          "precision": 0.6667,
+          "recall": 1.0,
+          "true_positive": 2
+        },
+        "show_group": {
+          "f1": 0.5,
+          "false_negative": 0,
+          "false_positive": 4,
+          "precision": 0.3333,
+          "recall": 1.0,
+          "true_positive": 2
+        }
+      },
+      "micro": {
+        "f1": 0.2832,
+        "false_negative": 26,
+        "false_positive": 55,
+        "precision": 0.2254,
+        "recall": 0.381,
+        "true_positive": 16
+      }
+    },
+    "none": {
+      "by_cohort": {
+        "case_sensitive": {
+          "f1": 0.0,
+          "false_negative": 6,
+          "false_positive": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "true_positive": 0
+        },
+        "follow_symlinks": {
+          "f1": 0.0,
+          "false_negative": 30,
+          "false_positive": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "true_positive": 0
+        },
+        "other": {
+          "f1": 0.0,
+          "false_negative": 2,
+          "false_positive": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "true_positive": 0
+        },
+        "recurse_symlinks": {
+          "f1": 0.0,
+          "false_negative": 2,
+          "false_positive": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "true_positive": 0
+        },
+        "show_group": {
+          "f1": 0.0,
+          "false_negative": 2,
+          "false_positive": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "true_positive": 0
+        }
+      },
+      "micro": {
+        "f1": 0.0,
+        "false_negative": 42,
+        "false_positive": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "true_positive": 0
+      }
+    }
+  },
+  "gate": {
+    "graph_micro_f1_beats_all_baselines": true,
+    "no_cohort_recall_loss_against_keyword": false,
+    "passed": false
+  }
+}

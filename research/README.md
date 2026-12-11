@@ -4,7 +4,7 @@ Start here when taking over the research project. This is the working index, not
 
 ## Research question
 
-Can an explicit, revisable world model help a fixed language model transfer a mechanism across domains? Bisociation proposes a relation to transfer, prediction exposes it to a test, and the world model is revised when evidence contradicts it. AGI is the motivating question, not the outcome measure.
+Every model's knowledge is permanently stale relative to what has been published, and retraining only moves the cutoff. The thesis under test is the loop that follows: use the model's knowledge, verify it against a newer source, and store the difference as a durable, cited delta so any model can reuse it without retraining. The world model's job in that loop is propagation — given one verified delta, decide what else is now suspect. Propagation raises doubt; asserting a fact always requires its own verified source. Bisociation and cross-domain mechanism transfer are the original framing and remain unsupported hypotheses, kept separate from this loop.
 
 ## Sources of record
 
@@ -34,6 +34,9 @@ The [PrOntoQA-OOD pilot](PRONTOQA-RESULT.md) used 24 official examples. Augnis a
 - [x] Return the authoritative result and provenance programmatically, then test cross-model explanation fidelity on a new reserve. See the [handoff result](HANDOFF-RESULT.md): field protection held for both models, with no numerical gain over direct regeneration.
 - [x] Test real, time-stamped sources where the answer depends on the date. See the [Federal Reserve result](FED-EVIDENCE-RESULT.md).
 - [x] Pre-register and run a partial-revision comparison with both arms equally guarded. See the [partial revision result](PARTIAL-REVISION-RESULT.md).
+- [x] Test whether one verified delta predicts what else went stale, against flag-nothing, flag-everything and keyword baselines under a double lock. See the [propagation result](PROPAGATION-RESULT.md): typed structure led on micro F1 but missed a cross-container cohort, so the declared gate was not met.
+- [ ] Re-run propagation with pre-declared relation types that cross container boundaries, and check that the gap closes without inflating false flags.
+- [ ] Build the missing step of the loop: actually verify a model's claim against a live source and store the delta, then measure network calls per correct answer across a long series.
 - [ ] Open items for a confirmatory study: independent adjudication of answer keys, prospective forecasts with future resolution dates, effect sizes with uncertainty that respect clustering, and replication by someone outside this project.
 
 Run the local tests from the repo root: `python -m unittest discover -s tests -v`.
