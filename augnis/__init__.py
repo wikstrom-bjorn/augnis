@@ -41,13 +41,27 @@ from .classifier import (
     ClassifiedQuery,
     SmartSubstrate,
 )
+from .causal import (
+    CausalDAG,
+    CausalNode,
+    CausalEdge,
+    CausalType,
+)
+from .validator import (
+    Validator,
+    SmartValidator,
+    ValidationResult,
+    ValidationIssue,
+    ValidationSeverity,
+)
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"
 
 __all__ = [
     # Main interface
     "Substrate",
     "SmartSubstrate",
+    "SmartValidator",
     # Graph
     "KnowledgeGraph",
     "Concept",
@@ -62,6 +76,16 @@ __all__ = [
     "QueryClassifier",
     "QueryType",
     "ClassifiedQuery",
+    # Causal
+    "CausalDAG",
+    "CausalNode",
+    "CausalEdge",
+    "CausalType",
+    # Validation
+    "Validator",
+    "ValidationResult",
+    "ValidationIssue",
+    "ValidationSeverity",
     # Utilities
     "ollama",
 ]

@@ -32,6 +32,8 @@
 | `predict.py` | StructuralPredictor, τ-likhet för analogier, viktade prediktioner | ✓ Klar |
 | `substrate.py` | Substrate API — `context_for()`, `predict()`, `ask()`, `learn()` | ✓ Klar |
 | `classifier.py` | QueryClassifier — PREDICTION/KNOWLEDGE/FACT routing | ✓ Klar |
+| `causal.py` | CausalDAG — do-calculus, counterfactuals, Bayesian update | ✓ Ny |
+| `validator.py` | Validator/SmartValidator — för stora modeller | ✓ Ny |
 | `__init__.py` | Public exports | ✓ Klar |
 
 ### Exempel (`augnis/examples/`)
@@ -105,6 +107,19 @@ Slutsats: 2.7GB + substrat > 7.9GB utan substrat
    - [ ] Tracka prediktioner över tid
    - [ ] Beräkna Brier score när utfall är kända
    - [ ] Jämföra med Metaculus community prediction
+
+### Nyligen slutfört
+
+4. **Kausalmodul** ✓
+   - [x] CausalDAG med typade kausala kanter
+   - [x] do-calculus: P(Y | do(X))
+   - [x] Counterfactual reasoning
+   - [x] Bayesiansk uppdatering med evidens
+
+5. **Validator-läge** ✓
+   - [x] Validator för att granska modellsvar
+   - [x] SmartValidator: auto-väljer context vs validator
+   - [x] Flaggar överkonfidens, saknad CI, etc.
 
 ### Medelprioritet
 
