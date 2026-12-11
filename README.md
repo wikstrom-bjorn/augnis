@@ -204,7 +204,9 @@ For the full theoretical framework, see: [The Larynx Problem](link-to-paper)
 
 ## License
 
-Apache 2.0
+The Augnis research core, including original source code, examples, and benchmark tooling, is licensed under the [Apache License 2.0](LICENSE).
+
+Third-party material, including externally sourced datasets, benchmark questions, and source documents, is not relicensed by this repository. Check the original source and its terms before redistributing such material.
 
 ## Citation
 
