@@ -35,7 +35,7 @@ The [PrOntoQA-OOD pilot](PRONTOQA-RESULT.md) used 24 official examples. Augnis a
 - [x] Test real, time-stamped sources where the answer depends on the date. See the [Federal Reserve result](FED-EVIDENCE-RESULT.md).
 - [x] Pre-register and run a partial-revision comparison with both arms equally guarded. See the [partial revision result](PARTIAL-REVISION-RESULT.md).
 - [x] Test whether one verified delta predicts what else went stale, against flag-nothing, flag-everything and keyword baselines under a double lock. See the [propagation result](PROPAGATION-RESULT.md): typed structure led on micro F1 but missed a cross-container cohort, so the declared gate was not met.
-- [ ] Re-run propagation with pre-declared relation types that cross container boundaries, and check that the gap closes without inflating false flags.
+- [x] Re-run propagation with pre-declared relation types that cross container boundaries on a disjoint corpus. See the [cross-container result](PROPAGATION-V2-RESULT.md): the repair was strictly worse than plain containment, the earlier blind spot proved corpus-specific, and the declared stopping rule now applies — no further relation types are added to this design.
 - [ ] Build the missing step of the loop: actually verify a model's claim against a live source and store the delta, then measure network calls per correct answer across a long series.
 - [ ] Open items for a confirmatory study: independent adjudication of answer keys, prospective forecasts with future resolution dates, effect sizes with uncertainty that respect clustering, and replication by someone outside this project.
 

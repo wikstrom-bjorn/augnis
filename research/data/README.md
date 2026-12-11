@@ -15,6 +15,7 @@ This directory contains immutable copies of completed runs. It is **released eva
 | [Federal Reserve temporal grounding](fed-evidence-pilot-v2/) | 128 | [Report](../FED-EVIDENCE-RESULT.md) — real sources; tied a standalone date rule |
 | [pathlib partial revision](pathlib-partial-v1/) | 304 | [Report](../PARTIAL-REVISION-RESULT.md) — pre-registered; exact tie, no language model |
 | [Single-delta propagation](propagation-v1/) | 60 | [Report](../PROPAGATION-RESULT.md) — double lock; structure led on F1, declared gate not met |
+| [Cross-container propagation](propagation-v2/) | 50 | [Report](../PROPAGATION-V2-RESULT.md) — disjoint corpus; the added relations were worse than containment |
 
 The last three runs use real external sources rather than synthetic tasks. The PrOntoQA archive carries a `source-manifest.json` and model certificates instead of upstream question text, which stays with its original project.
 
