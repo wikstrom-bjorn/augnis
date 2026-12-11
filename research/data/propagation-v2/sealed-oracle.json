@@ -1,0 +1,27 @@
+{
+  "baseline": 11,
+  "cohorts": {
+    "aware_datetime": {
+      "plistlib.dump": 13,
+      "plistlib.dumps": 13,
+      "plistlib.load": 13,
+      "plistlib.loads": 13
+    },
+    "echo_char": {
+      "getpass.fallback_getpass": 14,
+      "getpass.getpass": 14,
+      "getpass.unix_getpass": 14,
+      "getpass.win_getpass": 14
+    },
+    "keepends": {
+      "codecs.StreamReaderWriter.readline": 13,
+      "codecs.StreamReaderWriter.readlines": 13
+    }
+  },
+  "runtimes": {
+    "11": "Python 3.11.18",
+    "12": "Python 3.12.16",
+    "13": "Python 3.13.18",
+    "14": "Python 3.14.10"
+  }
+}

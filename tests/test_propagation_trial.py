@@ -47,6 +47,19 @@ class PropagationTest(unittest.TestCase):
         self.assertIn('m.C.is_file', ENGINES['keyword'](UNIVERSE, 'm.C.exists'))
         self.assertNotIn('n.D.loads', ENGINES['keyword'](UNIVERSE, 'm.C.exists'))
 
+    def test_crossing_relations_reach_other_containers_without_dropping_containment(self):
+        universe = dict(UNIVERSE,
+                        **{'n.D.exists': {'container': 'n.D', 'params': ['p'], 'doc': 'unrelated wording here'},
+                           'n.D.stat_user': {'container': 'n.D', 'params': ['p'], 'doc': 'calls os.lstat on path'},
+                           'm.C.lstat_user': {'container': 'm.C', 'params': ['a', 'b'],
+                                              'doc': 'wraps os.lstat for callers'}})
+        flagged = ENGINES['graph_crossing'](universe, 'm.C.lstat_user')
+        self.assertIn('n.D.stat_user', flagged, 'shared dotted operation must cross containers')
+        self.assertNotIn('m.C.lstat_user', flagged)
+        crossing = ENGINES['graph_crossing'](universe, 'm.C.exists')
+        self.assertIn('n.D.exists', crossing, 'identical leaf name must cross containers')
+        self.assertLessEqual(ENGINES['graph'](universe, 'm.C.exists'), crossing)
+
     def test_score_counts_precision_recall_against_sealed_truth(self):
         self.assertEqual(score_trial({'b', 'c'}, {'b', 'x'}), dict(true_positive=1, false_positive=1, false_negative=1))
         self.assertEqual(score_trial({'b'}, set()), dict(true_positive=0, false_positive=0, false_negative=1))

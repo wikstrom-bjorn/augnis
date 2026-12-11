@@ -16,9 +16,21 @@ from benchmarks import propagation_trial as engine
 
 BASELINE = 11
 VERSIONS = (11, 12, 13, 14)
-MODULES = ['pathlib', 'os', 'shutil', 'zipfile', 'tarfile', 'subprocess', 'socket', 'json', 'sqlite3',
-           'inspect', 'traceback', 'ast', 'gzip', 'bz2', 'lzma', 'tempfile', 'glob', 'stat',
-           'datetime', 'random', 'itertools', 'functools', 're', 'math', 'csv', 'configparser', 'logging']
+MODULE_SETS = {
+    'set-a': ['pathlib', 'os', 'shutil', 'zipfile', 'tarfile', 'subprocess', 'socket', 'json', 'sqlite3',
+              'inspect', 'traceback', 'ast', 'gzip', 'bz2', 'lzma', 'tempfile', 'glob', 'stat',
+              'datetime', 'random', 'itertools', 'functools', 're', 'math', 'csv', 'configparser', 'logging'],
+    # Disjoint from set-a so that cohorts are unseen when a relation hypothesis is carried over.
+    'set-b': ['http.client', 'http.cookiejar', 'urllib.request', 'urllib.parse', 'smtplib', 'ftplib',
+              'email.message', 'email.utils', 'xml.etree.ElementTree', 'html.parser', 'unittest',
+              'unittest.mock', 'doctest', 'pdb', 'dataclasses', 'enum', 'typing', 'collections', 'heapq',
+              'bisect', 'struct', 'pickle', 'copy', 'textwrap', 'string', 'difflib', 'filecmp', 'fnmatch',
+              'shlex', 'pprint', 'codecs', 'locale', 'calendar', 'zoneinfo', 'decimal', 'fractions',
+              'statistics', 'hashlib', 'hmac', 'secrets', 'base64', 'binascii', 'uuid', 'ipaddress',
+              'selectors', 'signal', 'threading', 'queue', 'multiprocessing', 'concurrent.futures',
+              'asyncio', 'contextlib', 'abc', 'operator', 'warnings', 'weakref', 'importlib.metadata',
+              'sysconfig', 'mimetypes', 'platform', 'getpass', 'plistlib', 'graphlib', 'tomllib', 'zipapp'],
+}
 INTROSPECT = '''
 import importlib, inspect, json, sys
 
@@ -55,11 +67,11 @@ print(json.dumps(out, sort_keys=True))
 '''
 
 
-def introspect(executable, version):
+def introspect(executable, version, modules):
     text = subprocess.check_output([executable, '--version'], text=True).strip()
     assert text.startswith(f'Python 3.{version}.'), text
     members = json.loads(subprocess.check_output(
-        [executable, '-I', '-c', INTROSPECT, json.dumps(MODULES)], text=True, timeout=120))
+        [executable, '-I', '-c', INTROSPECT, json.dumps(modules)], text=True, timeout=180))
     return text, members
 
 
@@ -82,10 +94,11 @@ def trials(key):
             for name, group in sorted(key.items()) for member in sorted(group)]
 
 
-def freeze(out, interpreters):
+def freeze(out, interpreters, module_set, primary):
+    modules = MODULE_SETS[module_set]
     runtimes, signatures, universe = {}, {}, None
     for version, executable in zip(VERSIONS, interpreters, strict=True):
-        text, members = introspect(executable, version)
+        text, members = introspect(executable, version, modules)
         runtimes[version] = text
         signatures[version] = {m: f['params'] for m, f in members.items()}
         if version == BASELINE:
@@ -97,12 +110,13 @@ def freeze(out, interpreters):
     sealed = dict(cohorts=key, runtimes=runtimes, baseline=BASELINE)
     dump(out / 'sealed-oracle.json', sealed)
     dump(out / 'lock.json', dict(
-        universe=universe, modules=MODULES, versions=list(VERSIONS), baseline_runtime=runtimes[BASELINE],
-        engines=sorted(engine.ENGINES), hashes=code_hashes(), oracle_sha256=sha256(canonical(sealed)).hexdigest(),
+        universe=universe, module_set=module_set, modules=modules, versions=list(VERSIONS),
+        baseline_runtime=runtimes[BASELINE], engines=sorted(engine.ENGINES), primary=primary,
+        hashes=code_hashes(), oracle_sha256=sha256(canonical(sealed)).hexdigest(),
         thresholds=dict(keyword=engine.KEYWORD_THRESHOLD, parameters=engine.PARAM_THRESHOLD),
         trial_rule='One trial per cohort member: reveal that member only, flag any other universe member as '
                    'possibly stale, and score against the cohort\'s remaining members.',
-        gate='The graph engine must reach a strictly higher micro F1 than none, all and keyword, and must not '
+        gate=f'The {primary} engine must reach a strictly higher micro F1 than every other engine, and must not '
              'have lower recall than keyword in any cohort. A tie or any cohort recall loss is a negative '
              'result and is reported as such. Members and trials within a cohort are not independent.'))
     print('lock.json      ', sha256((out / 'lock.json').read_bytes()).hexdigest())
@@ -122,14 +136,18 @@ def score(lock, key, attempts):
             by_cohort.setdefault(t['cohort'], Counter()).update(counts)
         metrics[name] = dict(micro=engine.rates(dict(micro)),
                              by_cohort={c: engine.rates(dict(v)) for c, v in sorted(by_cohort.items())})
-    graph, keyword = metrics['graph'], metrics['keyword']
-    checks = dict(
-        graph_micro_f1_beats_all_baselines=all(graph['micro']['f1'] > metrics[n]['micro']['f1']
-                                               for n in metrics if n != 'graph'),
-        no_cohort_recall_loss_against_keyword=all(
-            graph['by_cohort'][c]['recall'] >= keyword['by_cohort'][c]['recall'] for c in graph['by_cohort']),
-    )
-    return dict(engines=metrics, gate=dict(checks, passed=all(checks.values())))
+    # Locks written before the primary engine was configurable keep their original analysis shape,
+    # so already published artifacts continue to verify byte for byte.
+    legacy = 'primary' not in lock
+    primary = lock.get('primary', 'graph')
+    under_test, keyword = metrics[primary], metrics['keyword']
+    beats = all(under_test['micro']['f1'] > metrics[n]['micro']['f1'] for n in metrics if n != primary)
+    checks = {'graph_micro_f1_beats_all_baselines' if legacy else 'primary_micro_f1_beats_every_other_engine': beats,
+              'no_cohort_recall_loss_against_keyword': all(
+                  under_test['by_cohort'][c]['recall'] >= keyword['by_cohort'][c]['recall']
+                  for c in under_test['by_cohort'])}
+    result = dict(engines=metrics, gate=dict(checks, passed=all(checks.values())))
+    return result if legacy else dict(result, primary=primary)
 
 
 def run(out):
@@ -157,11 +175,13 @@ def main():
     p.add_argument('action', choices=['freeze', 'run', 'score'])
     p.add_argument('--dir', type=Path, required=True)
     p.add_argument('--interpreters', nargs=4)
+    p.add_argument('--modules', choices=sorted(MODULE_SETS), default='set-a')
+    p.add_argument('--primary', choices=sorted(engine.ENGINES), default='graph')
     a = p.parse_args()
     if a.action == 'freeze':
         if a.interpreters is None:
             p.error('freeze needs four --interpreters in 3.11 to 3.14 order')
-        freeze(a.dir, a.interpreters)
+        freeze(a.dir, a.interpreters, a.modules, a.primary)
     elif a.action == 'run':
         run(a.dir)
     else:

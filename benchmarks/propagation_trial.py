@@ -11,6 +11,7 @@ STOPWORDS = frozenset('''a an and are as at be been but by can for from has have
 under up use used uses using was were when where which while who with within without you your'''.split())
 KEYWORD_THRESHOLD = 0.2
 PARAM_THRESHOLD = 0.5
+DOTTED = re.compile(r'[a-z_]{2,}\.[a-z_]{2,}')
 
 
 def tokens(text):
@@ -63,7 +64,35 @@ def _flag_graph(universe, revealed):
             and jaccard(set(anchor['params']), set(f['params'])) >= PARAM_THRESHOLD}
 
 
-ENGINES = {'none': _flag_none, 'all': _flag_all, 'keyword': _flag_keyword, 'graph': _flag_graph}
+def leaf(member):
+    return member.rsplit('.', 1)[-1]
+
+
+def operations(text):
+    return set(DOTTED.findall(text.lower()))
+
+
+def _flag_graph_crossing(universe, revealed):
+    """Containment plus two declared relations that cross container boundaries.
+
+    same_leaf: an identically named member declared elsewhere.
+    shared_operation: both docstrings name the same dotted underlying operation.
+    """
+    anchor = universe[revealed]
+    anchor_ops = operations(anchor['doc'])
+    flagged = _flag_graph(universe, revealed)
+    for m, f in universe.items():
+        if m == revealed:
+            continue
+        if leaf(m) == leaf(revealed) and f['container'] != anchor['container']:
+            flagged.add(m)
+        elif anchor_ops and anchor_ops & operations(f['doc']):
+            flagged.add(m)
+    return flagged
+
+
+ENGINES = {'none': _flag_none, 'all': _flag_all, 'keyword': _flag_keyword, 'graph': _flag_graph,
+           'graph_crossing': _flag_graph_crossing}
 
 
 def score_trial(truth, flagged):
