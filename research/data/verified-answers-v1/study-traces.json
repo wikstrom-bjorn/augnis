@@ -1,0 +1,88 @@
+{
+  "abstain_only": [],
+  "model_only": [],
+  "verified_store": [
+    {
+      "fetched_at": "2026-12-11T17:57:46+00:00",
+      "model_claim": "v2.4.0",
+      "question": "What is the tag name of the latest release of the GitHub repository \"encode/httpx\"? Answer from your own knowledge, for example \"v1.2.3\". Output JSON only, with exactly one key \"answer\": the value as a string, or null if you do not know.",
+      "response_sha256": "485fd47fdba18ee9eb6c5cd733a5a9cada745ff81c053ab9ae9be2b267f90789",
+      "source_url": "https://api.github.com/repos/encode/httpx/releases/latest",
+      "verified": "0.29.0"
+    },
+    {
+      "fetched_at": "2026-12-11T17:57:50+00:00",
+      "model_claim": "v1.4.42",
+      "question": "What is the tag name of the latest release of the GitHub repository \"sqlalchemy/sqlalchemy\"? Answer from your own knowledge, for example \"v1.2.3\". Output JSON only, with exactly one key \"answer\": the value as a string, or null if you do not know.",
+      "response_sha256": "e82ce9ceb1a81552ec3d0df92d7db29d89bb13795b7b051da3e6a652de5b5616",
+      "source_url": "https://api.github.com/repos/sqlalchemy/sqlalchemy/releases/latest",
+      "verified": "rel_2_1_10"
+    },
+    {
+      "fetched_at": "2026-12-11T17:57:51+00:00",
+      "model_claim": "v1.3.5",
+      "question": "What is the tag name of the latest release of the GitHub repository \"pandas-dev/pandas\"? Answer from your own knowledge, for example \"v1.2.3\". Output JSON only, with exactly one key \"answer\": the value as a string, or null if you do not know.",
+      "response_sha256": "89e7d3553c6dd056d6b7cbaba0485edf7a631b5a2bf5ec326f1d8120477b11aa",
+      "source_url": "https://api.github.com/repos/pandas-dev/pandas/releases/latest",
+      "verified": "3.1.2"
+    },
+    {
+      "fetched_at": "2026-12-11T17:57:53+00:00",
+      "model_claim": "v3.0.0",
+      "question": "What is the tag name of the latest release of the GitHub repository \"pydantic/pydantic\"? Answer from your own knowledge, for example \"v1.2.3\". Output JSON only, with exactly one key \"answer\": the value as a string, or null if you do not know.",
+      "response_sha256": "ca949c33805430a34c3ac14e2c7f5d069b44f6f3ff57b10e86320abfb758f258",
+      "source_url": "https://api.github.com/repos/pydantic/pydantic/releases/latest",
+      "verified": "2.14.4"
+    },
+    {
+      "fetched_at": "2026-12-11T17:57:54+00:00",
+      "model_claim": "v1.26.6",
+      "question": "What is the tag name of the latest release of the GitHub repository \"urllib3/urllib3\"? Answer from your own knowledge, for example \"v1.2.3\". Output JSON only, with exactly one key \"answer\": the value as a string, or null if you do not know.",
+      "response_sha256": "3468a92c9bf69cbd74e24ee5edb9a467e735362549eb6ea8663eb4908167deb3",
+      "source_url": "https://api.github.com/repos/urllib3/urllib3/releases/latest",
+      "verified": "2.8.0"
+    }
+  ],
+  "verify_every_answer": [
+    {
+      "fetched_at": "2026-12-11T17:57:25+00:00",
+      "model_claim": "v2.4.0",
+      "question": "What is the tag name of the latest release of the GitHub repository \"encode/httpx\"? Answer from your own knowledge, for example \"v1.2.3\". Output JSON only, with exactly one key \"answer\": the value as a string, or null if you do not know.",
+      "response_sha256": "485fd47fdba18ee9eb6c5cd733a5a9cada745ff81c053ab9ae9be2b267f90789",
+      "source_url": "https://api.github.com/repos/encode/httpx/releases/latest",
+      "verified": "0.29.0"
+    },
+    {
+      "fetched_at": "2026-12-11T17:57:29+00:00",
+      "model_claim": "v1.4.42",
+      "question": "What is the tag name of the latest release of the GitHub repository \"sqlalchemy/sqlalchemy\"? Answer from your own knowledge, for example \"v1.2.3\". Output JSON only, with exactly one key \"answer\": the value as a string, or null if you do not know.",
+      "response_sha256": "e82ce9ceb1a81552ec3d0df92d7db29d89bb13795b7b051da3e6a652de5b5616",
+      "source_url": "https://api.github.com/repos/sqlalchemy/sqlalchemy/releases/latest",
+      "verified": "rel_2_1_10"
+    },
+    {
+      "fetched_at": "2026-12-11T17:57:31+00:00",
+      "model_claim": "v1.3.5",
+      "question": "What is the tag name of the latest release of the GitHub repository \"pandas-dev/pandas\"? Answer from your own knowledge, for example \"v1.2.3\". Output JSON only, with exactly one key \"answer\": the value as a string, or null if you do not know.",
+      "response_sha256": "89e7d3553c6dd056d6b7cbaba0485edf7a631b5a2bf5ec326f1d8120477b11aa",
+      "source_url": "https://api.github.com/repos/pandas-dev/pandas/releases/latest",
+      "verified": "3.1.2"
+    },
+    {
+      "fetched_at": "2026-12-11T17:57:33+00:00",
+      "model_claim": "v3.0.0",
+      "question": "What is the tag name of the latest release of the GitHub repository \"pydantic/pydantic\"? Answer from your own knowledge, for example \"v1.2.3\". Output JSON only, with exactly one key \"answer\": the value as a string, or null if you do not know.",
+      "response_sha256": "ca949c33805430a34c3ac14e2c7f5d069b44f6f3ff57b10e86320abfb758f258",
+      "source_url": "https://api.github.com/repos/pydantic/pydantic/releases/latest",
+      "verified": "2.14.4"
+    },
+    {
+      "fetched_at": "2026-12-11T17:57:35+00:00",
+      "model_claim": "v1.26.6",
+      "question": "What is the tag name of the latest release of the GitHub repository \"urllib3/urllib3\"? Answer from your own knowledge, for example \"v1.2.3\". Output JSON only, with exactly one key \"answer\": the value as a string, or null if you do not know.",
+      "response_sha256": "3468a92c9bf69cbd74e24ee5edb9a467e735362549eb6ea8663eb4908167deb3",
+      "source_url": "https://api.github.com/repos/urllib3/urllib3/releases/latest",
+      "verified": "2.8.0"
+    }
+  ]
+}

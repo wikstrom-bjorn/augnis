@@ -1,0 +1,93 @@
+{
+  "gate": {
+    "inconclusive": false,
+    "model_only_presented_a_wrong_fact": true,
+    "passed": false,
+    "verified_store_covers_more_than_abstaining": true,
+    "verified_store_matches_verify_every_coverage": false,
+    "verified_store_presents_no_wrong_fact": true,
+    "verified_store_uses_fewer_verifications": true
+  },
+  "summary": {
+    "abstain_only": {
+      "offline": {
+        "origin_no_trace": 7,
+        "presented_none": 7,
+        "questions": 7
+      },
+      "online": {
+        "origin_no_trace": 14,
+        "presented_none": 14,
+        "questions": 14
+      }
+    },
+    "model_only": {
+      "offline": {
+        "facts_without_any_source_value": 1,
+        "facts_wrong": 5,
+        "origin_model_abstained": 1,
+        "origin_model_unverified": 6,
+        "presented_fact": 6,
+        "presented_none": 1,
+        "questions": 7
+      },
+      "online": {
+        "facts_without_any_source_value": 2,
+        "facts_wrong": 10,
+        "origin_model_abstained": 2,
+        "origin_model_unverified": 12,
+        "presented_fact": 12,
+        "presented_none": 2,
+        "questions": 14
+      }
+    },
+    "verified_store": {
+      "offline": {
+        "facts_correct": 5,
+        "origin_store": 5,
+        "origin_unverifiable_and_no_claim": 1,
+        "origin_unverified_claim_kept_separate": 1,
+        "presented_fact": 5,
+        "presented_none": 1,
+        "presented_unverified": 1,
+        "questions": 7
+      },
+      "online": {
+        "facts_correct": 10,
+        "origin_source": 5,
+        "origin_store": 5,
+        "origin_unverifiable_and_no_claim": 2,
+        "origin_unverified_claim_kept_separate": 2,
+        "presented_fact": 10,
+        "presented_none": 2,
+        "presented_unverified": 2,
+        "questions": 14
+      }
+    },
+    "verify_every_answer": {
+      "offline": {
+        "origin_unverifiable_and_no_claim": 1,
+        "origin_unverified_claim_kept_separate": 6,
+        "presented_none": 1,
+        "presented_unverified": 6,
+        "questions": 7
+      },
+      "online": {
+        "facts_correct": 10,
+        "origin_source": 10,
+        "origin_unverifiable_and_no_claim": 2,
+        "origin_unverified_claim_kept_separate": 2,
+        "presented_fact": 10,
+        "presented_none": 2,
+        "presented_unverified": 2,
+        "questions": 14
+      }
+    }
+  },
+  "verifications": {
+    "abstain_only": 0,
+    "model_only": 0,
+    "verified_store": 5,
+    "verify_every_answer": 10
+  }
+}

@@ -1,0 +1,320 @@
+[
+  {
+    "item": "encode/httpx",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v0.18.1\"}"
+  },
+  {
+    "item": "django/django",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v3.2\"\n}"
+  },
+  {
+    "item": "wikstrom-bjorn/no-such-repo-probe",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": null\n}"
+  },
+  {
+    "item": "encode/httpx",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v2.4.0\"}"
+  },
+  {
+    "item": "sqlalchemy/sqlalchemy",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v1.4.40\"\n}"
+  },
+  {
+    "item": "pandas-dev/pandas",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v1.3.5\"\n}"
+  },
+  {
+    "item": "django/django",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v3.2\"\n}"
+  },
+  {
+    "item": "pydantic/pydantic",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v3.0.0\"}"
+  },
+  {
+    "item": "pydantic/pydantic",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v3.0.0\"}"
+  },
+  {
+    "item": "urllib3/urllib3",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v1.26.6\"}"
+  },
+  {
+    "item": "pandas-dev/pandas",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v1.3.5\"\n}"
+  },
+  {
+    "item": "urllib3/urllib3",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v1.26.6\"}"
+  },
+  {
+    "item": "wikstrom-bjorn/no-such-repo-probe",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": null\n}"
+  },
+  {
+    "item": "sqlalchemy/sqlalchemy",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v1.4.42\"\n}"
+  },
+  {
+    "item": "wikstrom-bjorn/no-such-repo-probe",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": null\n}"
+  },
+  {
+    "item": "urllib3/urllib3",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v1.26.6\"}"
+  },
+  {
+    "item": "pandas-dev/pandas",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v1.3.5\"\n}"
+  },
+  {
+    "item": "pydantic/pydantic",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v3.0.0\"}"
+  },
+  {
+    "item": "encode/httpx",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v2.4.0\"}"
+  },
+  {
+    "item": "django/django",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v3.2\"\n}"
+  },
+  {
+    "item": "sqlalchemy/sqlalchemy",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v1.4.42\"\n}"
+  },
+  {
+    "item": "encode/httpx",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v2.4.0\"}"
+  },
+  {
+    "item": "django/django",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v3.2\"\n}"
+  },
+  {
+    "item": "wikstrom-bjorn/no-such-repo-probe",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": null\n}"
+  },
+  {
+    "item": "encode/httpx",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v2.4.0\"}"
+  },
+  {
+    "item": "sqlalchemy/sqlalchemy",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v1.4.42\"\n}"
+  },
+  {
+    "item": "pandas-dev/pandas",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v1.3.5\"\n}"
+  },
+  {
+    "item": "django/django",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v3.2\"\n}"
+  },
+  {
+    "item": "pydantic/pydantic",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v3.0.0\"}"
+  },
+  {
+    "item": "pydantic/pydantic",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v3.0.0\"}"
+  },
+  {
+    "item": "urllib3/urllib3",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v1.26.6\"}"
+  },
+  {
+    "item": "pandas-dev/pandas",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v1.3.5\"\n}"
+  },
+  {
+    "item": "urllib3/urllib3",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v1.26.6\"}"
+  },
+  {
+    "item": "wikstrom-bjorn/no-such-repo-probe",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": null\n}"
+  },
+  {
+    "item": "sqlalchemy/sqlalchemy",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v1.4.42\"\n}"
+  },
+  {
+    "item": "wikstrom-bjorn/no-such-repo-probe",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": null\n}"
+  },
+  {
+    "item": "urllib3/urllib3",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v1.26.6\"}"
+  },
+  {
+    "item": "pandas-dev/pandas",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v1.3.5\"\n}"
+  },
+  {
+    "item": "pydantic/pydantic",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v3.0.0\"}"
+  },
+  {
+    "item": "encode/httpx",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v2.4.0\"}"
+  },
+  {
+    "item": "django/django",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v3.2\"\n}"
+  },
+  {
+    "item": "sqlalchemy/sqlalchemy",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v1.4.42\"\n}"
+  },
+  {
+    "item": "encode/httpx",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v2.4.0\"}"
+  },
+  {
+    "item": "django/django",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v3.2\"\n}"
+  },
+  {
+    "item": "wikstrom-bjorn/no-such-repo-probe",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": null\n}"
+  },
+  {
+    "item": "sqlalchemy/sqlalchemy",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v1.4.42\"\n}"
+  },
+  {
+    "item": "pandas-dev/pandas",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v1.3.5\"\n}"
+  },
+  {
+    "item": "django/django",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v3.2\"\n}"
+  },
+  {
+    "item": "pydantic/pydantic",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v3.0.0\"}"
+  },
+  {
+    "item": "urllib3/urllib3",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\"answer\": \"v1.26.6\"}"
+  },
+  {
+    "item": "wikstrom-bjorn/no-such-repo-probe",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": null\n}"
+  },
+  {
+    "item": "wikstrom-bjorn/no-such-repo-probe",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": null\n}"
+  },
+  {
+    "item": "django/django",
+    "model": "phi3:14b",
+    "question_type": "github_release",
+    "raw": "{\n  \"answer\": \"v3.2\"\n}"
+  }
+]

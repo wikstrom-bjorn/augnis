@@ -17,6 +17,7 @@ This directory contains immutable copies of completed runs. It is **released eva
 | [Single-delta propagation](propagation-v1/) | 60 | [Report](../PROPAGATION-RESULT.md) — double lock; structure led on F1, declared gate not met |
 | [Cross-container propagation](propagation-v2/) | 50 | [Report](../PROPAGATION-V2-RESULT.md) — disjoint corpus; the added relations were worse than containment |
 | [Live-verification delta loop](delta-loop-v1/) | 144 | [Report](../DELTA-LOOP-RESULT.md) — live PyPI source; gate passed but the model abstained on all 88 calls |
+| [Verified answers only](verified-answers-v1/) | 129 | [Report](../VERIFIED-ANSWERS-RESULT.md) — elicitation pilot plus study; model 0/18 on presented facts, trace discipline 15/15 |
 
 The last three runs use real external sources rather than synthetic tasks. The PrOntoQA archive carries a `source-manifest.json` and model certificates instead of upstream question text, which stays with its original project.
 
