@@ -1,0 +1,303 @@
+{
+  "costs": {
+    "delta_loop": {
+      "offline": {
+        "fetches": 0,
+        "model_calls": 4
+      },
+      "online": {
+        "fetches": 12,
+        "model_calls": 12
+      }
+    },
+    "model_only": {
+      "offline": {
+        "fetches": 0,
+        "model_calls": 12
+      },
+      "online": {
+        "fetches": 0,
+        "model_calls": 24
+      }
+    },
+    "plain_cache": {
+      "offline": {
+        "fetches": 0,
+        "model_calls": 0
+      },
+      "online": {
+        "fetches": 12,
+        "model_calls": 0
+      }
+    },
+    "verify_always": {
+      "offline": {
+        "fetches": 0,
+        "model_calls": 12
+      },
+      "online": {
+        "fetches": 24,
+        "model_calls": 24
+      }
+    }
+  },
+  "gate": {
+    "no_stored_record_disagrees": true,
+    "offline_at_least_plain_cache": true,
+    "offline_beats_model_only": true,
+    "online_correct_matches_verify_always": true,
+    "online_uses_fewer_fetches": true,
+    "passed": true
+  },
+  "source_drift": [],
+  "stored": {
+    "delta_loop": {
+      "django": {
+        "model_claim": null,
+        "source": "https://pypi.org/pypi/django/json",
+        "verified": "6.1.4"
+      },
+      "fastapi": {
+        "model_claim": null,
+        "source": "https://pypi.org/pypi/fastapi/json",
+        "verified": "0.167.0"
+      },
+      "flask": {
+        "model_claim": null,
+        "source": "https://pypi.org/pypi/flask/json",
+        "verified": "3.1.3"
+      },
+      "httpx": {
+        "model_claim": null,
+        "source": "https://pypi.org/pypi/httpx/json",
+        "verified": "0.29.0"
+      },
+      "numpy": {
+        "model_claim": null,
+        "source": "https://pypi.org/pypi/numpy/json",
+        "verified": "2.5.5"
+      },
+      "pandas": {
+        "model_claim": null,
+        "source": "https://pypi.org/pypi/pandas/json",
+        "verified": "3.1.2"
+      },
+      "pydantic": {
+        "model_claim": null,
+        "source": "https://pypi.org/pypi/pydantic/json",
+        "verified": "2.14.4"
+      },
+      "pytest": {
+        "model_claim": null,
+        "source": "https://pypi.org/pypi/pytest/json",
+        "verified": "9.2.0"
+      },
+      "requests": {
+        "model_claim": null,
+        "source": "https://pypi.org/pypi/requests/json",
+        "verified": "2.34.2"
+      },
+      "rich": {
+        "model_claim": null,
+        "source": "https://pypi.org/pypi/rich/json",
+        "verified": "15.0.0"
+      },
+      "sqlalchemy": {
+        "model_claim": null,
+        "source": "https://pypi.org/pypi/sqlalchemy/json",
+        "verified": "2.1.10"
+      },
+      "urllib3": {
+        "model_claim": null,
+        "source": "https://pypi.org/pypi/urllib3/json",
+        "verified": "2.8.0"
+      }
+    },
+    "model_only": {},
+    "plain_cache": {
+      "django": {
+        "model_claim": null,
+        "source": "https://pypi.org/pypi/django/json",
+        "verified": "6.1.4"
+      },
+      "fastapi": {
+        "model_claim": null,
+        "source": "https://pypi.org/pypi/fastapi/json",
+        "verified": "0.167.0"
+      },
+      "flask": {
+        "model_claim": null,
+        "source": "https://pypi.org/pypi/flask/json",
+        "verified": "3.1.3"
+      },
+      "httpx": {
+        "model_claim": null,
+        "source": "https://pypi.org/pypi/httpx/json",
+        "verified": "0.29.0"
+      },
+      "numpy": {
+        "model_claim": null,
+        "source": "https://pypi.org/pypi/numpy/json",
+        "verified": "2.5.5"
+      },
+      "pandas": {
+        "model_claim": null,
+        "source": "https://pypi.org/pypi/pandas/json",
+        "verified": "3.1.2"
+      },
+      "pydantic": {
+        "model_claim": null,
+        "source": "https://pypi.org/pypi/pydantic/json",
+        "verified": "2.14.4"
+      },
+      "pytest": {
+        "model_claim": null,
+        "source": "https://pypi.org/pypi/pytest/json",
+        "verified": "9.2.0"
+      },
+      "requests": {
+        "model_claim": null,
+        "source": "https://pypi.org/pypi/requests/json",
+        "verified": "2.34.2"
+      },
+      "rich": {
+        "model_claim": null,
+        "source": "https://pypi.org/pypi/rich/json",
+        "verified": "15.0.0"
+      },
+      "sqlalchemy": {
+        "model_claim": null,
+        "source": "https://pypi.org/pypi/sqlalchemy/json",
+        "verified": "2.1.10"
+      },
+      "urllib3": {
+        "model_claim": null,
+        "source": "https://pypi.org/pypi/urllib3/json",
+        "verified": "2.8.0"
+      }
+    },
+    "verify_always": {
+      "django": {
+        "model_claim": null,
+        "source": "https://pypi.org/pypi/django/json",
+        "verified": "6.1.4"
+      },
+      "fastapi": {
+        "model_claim": null,
+        "source": "https://pypi.org/pypi/fastapi/json",
+        "verified": "0.167.0"
+      },
+      "flask": {
+        "model_claim": null,
+        "source": "https://pypi.org/pypi/flask/json",
+        "verified": "3.1.3"
+      },
+      "httpx": {
+        "model_claim": null,
+        "source": "https://pypi.org/pypi/httpx/json",
+        "verified": "0.29.0"
+      },
+      "numpy": {
+        "model_claim": null,
+        "source": "https://pypi.org/pypi/numpy/json",
+        "verified": "2.5.5"
+      },
+      "pandas": {
+        "model_claim": null,
+        "source": "https://pypi.org/pypi/pandas/json",
+        "verified": "3.1.2"
+      },
+      "pydantic": {
+        "model_claim": null,
+        "source": "https://pypi.org/pypi/pydantic/json",
+        "verified": "2.14.4"
+      },
+      "pytest": {
+        "model_claim": null,
+        "source": "https://pypi.org/pypi/pytest/json",
+        "verified": "9.2.0"
+      },
+      "requests": {
+        "model_claim": null,
+        "source": "https://pypi.org/pypi/requests/json",
+        "verified": "2.34.2"
+      },
+      "rich": {
+        "model_claim": null,
+        "source": "https://pypi.org/pypi/rich/json",
+        "verified": "15.0.0"
+      },
+      "sqlalchemy": {
+        "model_claim": null,
+        "source": "https://pypi.org/pypi/sqlalchemy/json",
+        "verified": "2.1.10"
+      },
+      "urllib3": {
+        "model_claim": null,
+        "source": "https://pypi.org/pypi/urllib3/json",
+        "verified": "2.8.0"
+      }
+    }
+  },
+  "stored_records_disagreeing_with_truth": 0,
+  "summary": {
+    "delta_loop": {
+      "offline": {
+        "abstained": 4,
+        "correct": 8,
+        "from_model": 4,
+        "from_store": 8,
+        "questions": 12
+      },
+      "online": {
+        "correct": 24,
+        "from_model": 0,
+        "from_store": 12,
+        "questions": 24
+      }
+    },
+    "model_only": {
+      "offline": {
+        "abstained": 12,
+        "from_model": 12,
+        "from_store": 0,
+        "questions": 12
+      },
+      "online": {
+        "abstained": 24,
+        "from_model": 24,
+        "from_store": 0,
+        "questions": 24
+      }
+    },
+    "plain_cache": {
+      "offline": {
+        "abstained": 4,
+        "correct": 8,
+        "from_model": 0,
+        "from_store": 8,
+        "questions": 12
+      },
+      "online": {
+        "correct": 24,
+        "from_model": 0,
+        "from_store": 12,
+        "questions": 24
+      }
+    },
+    "verify_always": {
+      "offline": {
+        "from_model": 0,
+        "from_store": 0,
+        "questions": 12,
+        "unavailable": 12
+      },
+      "online": {
+        "correct": 24,
+        "from_model": 0,
+        "from_store": 0,
+        "questions": 24
+      }
+    }
+  }
+}

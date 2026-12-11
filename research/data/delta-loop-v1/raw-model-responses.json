@@ -1,0 +1,354 @@
+[
+  {
+    "item": "pydantic",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "httpx",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "numpy",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "urllib3",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "requests",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "httpx",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "pydantic",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "pytest",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "sqlalchemy",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "flask",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "fastapi",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "pytest",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "pandas",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "requests",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "numpy",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "pandas",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "fastapi",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "django",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "django",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "rich",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "sqlalchemy",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "rich",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "urllib3",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "flask",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "requests",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "certifi",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "flask",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "pytest",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "six",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "click",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "jinja2",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "pandas",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "django",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "pydantic",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "urllib3",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "numpy",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "pydantic",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "httpx",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "numpy",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "urllib3",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "requests",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "httpx",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "pydantic",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "pytest",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "sqlalchemy",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "flask",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "fastapi",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "pytest",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "pandas",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "requests",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "numpy",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "pandas",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "fastapi",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "django",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "django",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "rich",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "sqlalchemy",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "rich",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "urllib3",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "flask",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "requests",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "certifi",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "flask",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "pytest",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "six",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "click",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "jinja2",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "pandas",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "django",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "pydantic",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "urllib3",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "numpy",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "pydantic",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "httpx",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "numpy",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "urllib3",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "requests",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "pytest",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "sqlalchemy",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "flask",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "fastapi",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "pandas",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "django",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "rich",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "certifi",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "six",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "click",
+    "raw": "{\n  \"version\": null\n}"
+  },
+  {
+    "item": "jinja2",
+    "raw": "{\n  \"version\": null\n}"
+  }
+]
