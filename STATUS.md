@@ -52,6 +52,10 @@
 
 ## Testresultat
 
+För att ta vid i forskningsprojektet, börja med [research/README.md](research/README.md).
+
+> **Forskningsrevision:** Resultaten nedan är explorativa. Parsern kan tolka `0–100%` som en prognos på 99 %, och råsvaren sparades inte. Piloten fastställer inte kalibrering eller bisociationens effekt. Se [granskningen och nästa experiment](research/AGI-GAP.md).
+
 ### Forecasting Benchmark (Metaculus-stil)
 
 **7 resolved questions, 2 models:**
@@ -69,8 +73,7 @@
 | UK AI Safety Bill 2024 | Nej | 99% (0.98) | 30% (0.09) | **-91%** |
 | GPT-5 2024 | Nej | 99% (0.98) | 40% (0.16) | **-84%** |
 
-**Nyckelinsikt:** Utan substrat svarar modeller "99%" på allt (extrem överkonfidens).
-Med Augnis blir de kalibrerade.
+**Tolkning:** De sparade parserutdata gav lägre Brier med kontext i piloten. Utan råsvaren går det inte att avgöra om de extrema värdena kom från modellerna eller parsern.
 
 ### AI Act Prediction Benchmark
 
@@ -95,16 +98,9 @@ WITH Augnis:
 | China AI Regulation 2024 | Ja | 99% (0.000) | 70% (0.090) | - |
 | EU AI Office 2024 | Ja | 99% (0.000) | 65% (0.122) | - |
 
-**Huvudfynd:** Utan substrat svarar modeller "99%" på allt (överkonfidens). Med Augnis blir de kalibrerade.
+### Modellstorlek
 
-### Modellstorlek vs Augnis
-
-```
-qwen3.5:2b (2.7GB) + Augnis  →  82/100
-phi3:14b (7.9GB) utan Augnis →  40/100
-
-Slutsats: 2.7GB + substrat > 7.9GB utan substrat
-```
+De explorativa försöken ger inget underlag för en generell jämförelse mellan modellstorlekar. Det kräver en kontrollerad jämförelse på samma uppgifter och med robust tolkning av modellsvaren.
 
 ---
 

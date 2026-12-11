@@ -34,17 +34,11 @@ LLMs are **larynxes, not brains**. They model the *output channel* of intelligen
 | **Explicit world model** | Knowledge graph with typed relations |
 | **Query routing** | Automatically detect prediction vs knowledge vs fact |
 
-## Results
+## Research and evidence
 
-Benchmark on prediction tasks (higher is better):
+Augnis tests whether an explicit, revisable world model helps the same language model transfer mechanisms across domains. The first planned study compares facts alone with the same facts plus either a correct or a deliberately incorrect mapping. See the [research plan and pilot audit](research/README.md).
 
-| Model | Without Augnis | With Augnis | Δ |
-|-------|----------------|-------------|---|
-| twil-8b (5.3GB) | 35 | 92 | **+57** |
-| qwen3.5:2b (2.7GB) | 25 | 82 | **+57** |
-| phi3:14b (7.9GB) | 40 | 85 | **+45** |
-
-A **2.7GB model with Augnis outperforms the 7.9GB model without it.**
+Earlier benchmark scores are exploratory. In the forecasting pilot, the parser could read an echoed `0–100%` range as a forecast of 99%, and raw responses were not retained. The pilot does not establish improved calibration, an advantage over larger models, or a specific benefit from structural analogy.
 
 ## Quick Start
 
