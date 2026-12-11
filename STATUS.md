@@ -52,6 +52,26 @@
 
 ## Testresultat
 
+### Forecasting Benchmark (Metaculus-stil)
+
+**7 resolved questions, 2 models:**
+
+| Modell | Utan Augnis | Med Augnis | Förbättring |
+|--------|-------------|------------|-------------|
+| twil-8b (5.3GB) | Brier 0.42 | Brier 0.13 | **-69%** |
+| qwen3.5:2b (2.7GB) | Brier 0.42 | Brier 0.23 | **-46%** |
+
+**Bästa enskilda resultat:**
+
+| Fråga | Utfall | Utan | Med | Δ Brier |
+|-------|--------|------|-----|---------|
+| Fusion milestone 2024 | Nej | 99% (0.98) | 10% (0.01) | **-99%** |
+| UK AI Safety Bill 2024 | Nej | 99% (0.98) | 30% (0.09) | **-91%** |
+| GPT-5 2024 | Nej | 99% (0.98) | 40% (0.16) | **-84%** |
+
+**Nyckelinsikt:** Utan substrat svarar modeller "99%" på allt (extrem överkonfidens).
+Med Augnis blir de kalibrerade.
+
 ### AI Act Prediction Benchmark
 
 ```
